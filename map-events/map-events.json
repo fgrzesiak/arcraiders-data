@@ -60,6 +60,34 @@
       },
       "category": "minor"
     },
+    "ceasefire": {
+      "displayName": "Ceasefire",
+      "icon": "https://cdn.arctracker.io/map-events/ceasefire.png",
+      "translationKey": "ceasefire",
+      "localizations": {
+        "da": "Våbenhvile",
+        "de": "Waffenstillstand",
+        "en": "Ceasefire",
+        "es": "Tregua",
+        "fr": "Cessez-le-feu",
+        "he": "הפסקת אש",
+        "hr": "Primirje",
+        "it": "Cessate il fuoco",
+        "ja": "停戦",
+        "ko": "휴전",
+        "no": "Våpenhvile",
+        "pl": "Rozejm",
+        "pt": "Cessar-fogo",
+        "pt-BR": "Cessar-fogo",
+        "ru": "Прекращение огня",
+        "sr": "Primirje",
+        "tr": "Ateşkes",
+        "uk": "Припинення вогню",
+        "zh-CN": "停火",
+        "zh-TW": "停戰"
+      },
+      "category": "major"
+    },
     "close-scrutiny": {
       "displayName": "Close Scrutiny",
       "icon": "https://cdn.arctracker.io/map-events/close-scrutiny.png",
@@ -652,6 +680,34 @@
       },
       "category": "minor"
     },
+    "snowblind": {
+      "displayName": "Snowblind",
+      "icon": "https://cdn.arctracker.io/map-events/snowblind.png",
+      "translationKey": "snowblind",
+      "localizations": {
+        "da": "Sneblændet",
+        "de": "Schneeblind",
+        "en": "Snowblind",
+        "es": "Ventisca cegadora",
+        "fr": "Aveuglement",
+        "he": "עיוורון שלג",
+        "hr": "Snježno sljepilo",
+        "it": "Invisibilità nevosa",
+        "ja": "猛吹雪",
+        "ko": "설맹",
+        "no": "Snøblind",
+        "pl": "Zamieć śnieżna",
+        "pt": "Cegueira de Neve",
+        "pt-BR": "Fotoceratite",
+        "ru": "Буран",
+        "sr": "Snežna slepoća",
+        "tr": "Karkörü",
+        "uk": "Засліплені снігом",
+        "zh-CN": "雪盲",
+        "zh-TW": "雪盲"
+      },
+      "category": "major"
+    },
     "special-delivery": {
       "displayName": "Special Delivery",
       "icon": "https://cdn.arctracker.io/map-events/redirection.png",
@@ -758,142 +814,173 @@
   "schedule": {
     "blue-gate": {
       "major": {
-        "5": "frigate",
-        "6": "locked-gate",
-        "8": "hurricane",
-        "15": "cold-snap",
-        "16": "frigate",
-        "17": "locked-gate"
+        "4": "ceasefire",
+        "6": "frigate",
+        "7": "locked-gate",
+        "9": "hurricane",
+        "12": "ceasefire",
+        "15": "ceasefire",
+        "16": "cold-snap",
+        "17": "electromagnetic-storm",
+        "18": "locked-gate",
+        "23": "ceasefire"
       },
       "minor": {
-        "0": "harvester",
-        "1": "matriarch",
-        "3": "lush-blooms",
-        "4": "harvester",
-        "7": "matriarch",
-        "10": "prospecting-probes",
-        "12": "harvester",
-        "13": "matriarch",
-        "18": "matriarch",
-        "19": "harvester",
-        "23": "lush-blooms"
+        "0": "lush-blooms",
+        "1": "harvester",
+        "2": "matriarch",
+        "4": "lush-blooms",
+        "5": "harvester",
+        "8": "matriarch",
+        "11": "prospecting-probes",
+        "13": "harvester",
+        "14": "matriarch",
+        "19": "matriarch",
+        "20": "harvester"
       }
     },
     "buried-city": {
       "major": {
-        "1": "frigate",
-        "6": "night-raid",
-        "7": "cold-snap",
-        "15": "hurricane",
-        "17": "night-raid",
-        "20": "frigate",
-        "21": "close-scrutiny",
-        "22": "close-scrutiny",
-        "23": "cold-snap"
+        "0": "cold-snap",
+        "2": "frigate",
+        "3": "ceasefire",
+        "7": "night-raid",
+        "8": "cold-snap",
+        "14": "ceasefire",
+        "16": "hurricane",
+        "18": "night-raid",
+        "20": "ceasefire",
+        "21": "frigate",
+        "22": "frigate",
+        "23": "close-scrutiny"
       },
       "minor": {
-        "0": "bird-city",
-        "2": "bird-city",
-        "4": "bird-city",
-        "6": "bird-city",
-        "8": "bird-city",
-        "10": "bird-city",
-        "12": "bird-city",
-        "14": "bird-city",
+        "1": "bird-city",
+        "3": "bird-city",
+        "5": "bird-city",
+        "7": "bird-city",
+        "9": "bird-city",
+        "11": "bird-city",
+        "13": "bird-city",
+        "15": "bird-city",
         "17": "bird-city",
-        "18": "lush-blooms",
-        "19": "bird-city",
-        "21": "bird-city",
-        "22": "bird-city"
+        "18": "bird-city",
+        "19": "lush-blooms",
+        "20": "bird-city",
+        "23": "bird-city"
       }
     },
     "dam-battleground": {
       "major": {
-        "0": "electromagnetic-storm",
-        "3": "frigate",
-        "10": "night-raid",
-        "11": "cold-snap",
-        "12": "hurricane",
-        "13": "frigate",
-        "18": "frigate",
-        "21": "night-raid",
-        "22": "night-raid"
+        "1": "electromagnetic-storm",
+        "4": "frigate",
+        "6": "ceasefire",
+        "9": "ceasefire",
+        "11": "night-raid",
+        "12": "cold-snap",
+        "13": "hurricane",
+        "14": "frigate",
+        "16": "ceasefire",
+        "19": "frigate",
+        "21": "ceasefire",
+        "22": "ceasefire",
+        "23": "night-raid"
       },
       "minor": {
-        "2": "harvester",
-        "3": "matriarch",
-        "6": "prospecting-probes",
-        "7": "lush-blooms",
-        "8": "harvester",
-        "9": "matriarch",
-        "14": "harvester",
-        "15": "matriarch",
-        "17": "prospecting-probes",
-        "20": "matriarch"
+        "3": "harvester",
+        "4": "matriarch",
+        "7": "prospecting-probes",
+        "8": "lush-blooms",
+        "9": "harvester",
+        "10": "matriarch",
+        "15": "harvester",
+        "16": "matriarch",
+        "17": "harvester",
+        "18": "prospecting-probes",
+        "21": "matriarch",
+        "22": "matriarch"
       }
     },
     "pendola-pass": {
       "major": {
-        "11": "frigate"
+        "2": "snowblind",
+        "5": "ceasefire",
+        "8": "ceasefire",
+        "10": "snowblind",
+        "12": "frigate",
+        "14": "snowblind",
+        "17": "ceasefire",
+        "21": "snowblind",
+        "22": "snowblind"
       },
       "minor": {
-        "3": "redirection",
-        "7": "redirection",
-        "11": "redirection",
-        "15": "redirection",
-        "18": "redirection",
-        "22": "redirection"
+        "0": "redirection",
+        "4": "redirection",
+        "8": "redirection",
+        "12": "redirection",
+        "16": "redirection",
+        "19": "redirection",
+        "23": "redirection"
       }
     },
     "riven-tides": {
       "major": {
-        "2": "night-raid",
-        "4": "cold-snap",
-        "14": "night-raid",
-        "18": "cold-snap"
+        "1": "ceasefire",
+        "3": "night-raid",
+        "5": "cold-snap",
+        "15": "night-raid",
+        "18": "ceasefire",
+        "19": "cold-snap"
       },
       "minor": {
-        "2": "prospecting-probes",
-        "11": "lush-blooms",
-        "21": "prospecting-probes",
-        "22": "prospecting-probes"
+        "3": "prospecting-probes",
+        "12": "lush-blooms",
+        "23": "prospecting-probes"
       }
     },
     "stella-montis": {
       "major": {
-        "0": "night-raid",
-        "4": "night-raid",
-        "8": "night-raid",
-        "12": "night-raid",
-        "19": "night-raid"
+        "1": "night-raid",
+        "2": "ceasefire",
+        "5": "night-raid",
+        "9": "night-raid",
+        "10": "ceasefire",
+        "11": "ceasefire",
+        "13": "night-raid",
+        "17": "night-raid",
+        "20": "night-raid"
       },
       "minor": {}
     },
     "the-spaceport": {
       "major": {
-        "2": "cold-snap",
-        "3": "hurricane",
-        "10": "close-scrutiny",
-        "14": "hidden-bunker",
-        "20": "electromagnetic-storm"
+        "0": "ceasefire",
+        "3": "cold-snap",
+        "4": "hurricane",
+        "7": "ceasefire",
+        "11": "close-scrutiny",
+        "13": "ceasefire",
+        "15": "hidden-bunker",
+        "19": "ceasefire",
+        "21": "electromagnetic-storm",
+        "22": "electromagnetic-storm"
       },
       "minor": {
-        "0": "launch-tower-loot",
-        "4": "launch-tower-loot",
-        "5": "matriarch",
-        "6": "harvester",
-        "8": "launch-tower-loot",
-        "10": "harvester",
-        "11": "matriarch",
-        "12": "launch-tower-loot",
-        "14": "prospecting-probes",
-        "15": "lush-blooms",
-        "16": "matriarch",
-        "17": "harvester",
-        "19": "launch-tower-loot",
-        "21": "harvester",
-        "22": "harvester",
-        "23": "matriarch"
+        "0": "matriarch",
+        "1": "launch-tower-loot",
+        "5": "launch-tower-loot",
+        "6": "matriarch",
+        "7": "harvester",
+        "9": "launch-tower-loot",
+        "11": "harvester",
+        "12": "matriarch",
+        "13": "launch-tower-loot",
+        "15": "prospecting-probes",
+        "16": "lush-blooms",
+        "17": "launch-tower-loot",
+        "18": "harvester",
+        "20": "launch-tower-loot",
+        "23": "harvester"
       }
     }
   }
