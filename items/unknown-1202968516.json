@@ -1,0 +1,43 @@
+{
+  "id": "unknown-1202968516",
+  "name": {
+    "da": "Unknown item 1202968516",
+    "de": "Unknown item 1202968516",
+    "en": "Unknown item 1202968516",
+    "es": "Unknown item 1202968516",
+    "fr": "Unknown item 1202968516",
+    "he": "Unknown item 1202968516",
+    "hr": "Unknown item 1202968516",
+    "it": "Unknown item 1202968516",
+    "ja": "Unknown item 1202968516",
+    "ko-KR": "Unknown item 1202968516",
+    "no": "Unknown item 1202968516",
+    "pl": "Unknown item 1202968516",
+    "pt": "Unknown item 1202968516",
+    "pt-BR": "Unknown item 1202968516",
+    "ru": "Unknown item 1202968516",
+    "sr": "Unknown item 1202968516",
+    "tr": "Unknown item 1202968516",
+    "uk": "Unknown item 1202968516",
+    "zh-CN": "Unknown item 1202968516",
+    "zh-TW": "Unknown item 1202968516"
+  },
+  "type": "Outpost Furniture",
+  "rarity": "Common",
+  "stackSize": 1,
+  "recyclesInto": {
+    "planks": 10
+  },
+  "imageFilename": "/images/placeholder-item.png",
+  "_placeholder": {
+    "name": "none: the game data does not name it",
+    "rarity": "default: the game data has none",
+    "category": "outpost-furniture",
+    "dataset": "game-data.json sha256:748ab8cbea78",
+    "gameAssetId": "1202968516",
+    "hint": "reward of Chamber offer \"Outpost AntiqueItalianSofa_01_A Craft\"",
+    "image": "/images/placeholder-item.png",
+    "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+  },
+  "addedIn": "2.9"
+}

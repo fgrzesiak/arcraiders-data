@@ -1,0 +1,43 @@
+{
+  "id": "unknown-1420429334",
+  "name": {
+    "da": "Unknown item 1420429334",
+    "de": "Unknown item 1420429334",
+    "en": "Unknown item 1420429334",
+    "es": "Unknown item 1420429334",
+    "fr": "Unknown item 1420429334",
+    "he": "Unknown item 1420429334",
+    "hr": "Unknown item 1420429334",
+    "it": "Unknown item 1420429334",
+    "ja": "Unknown item 1420429334",
+    "ko-KR": "Unknown item 1420429334",
+    "no": "Unknown item 1420429334",
+    "pl": "Unknown item 1420429334",
+    "pt": "Unknown item 1420429334",
+    "pt-BR": "Unknown item 1420429334",
+    "ru": "Unknown item 1420429334",
+    "sr": "Unknown item 1420429334",
+    "tr": "Unknown item 1420429334",
+    "uk": "Unknown item 1420429334",
+    "zh-CN": "Unknown item 1420429334",
+    "zh-TW": "Unknown item 1420429334"
+  },
+  "type": "Outpost Furniture",
+  "rarity": "Common",
+  "stackSize": 1,
+  "recyclesInto": {
+    "sheetmetal": 15
+  },
+  "imageFilename": "/images/placeholder-item.png",
+  "_placeholder": {
+    "name": "none: the game data does not name it",
+    "rarity": "default: the game data has none",
+    "category": "outpost-furniture",
+    "dataset": "game-data.json sha256:748ab8cbea78",
+    "gameAssetId": "1420429334",
+    "hint": "reward of Chamber offer \"Outpost Cast Iron Stove Craft\"",
+    "image": "/images/placeholder-item.png",
+    "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+  },
+  "addedIn": "2.9"
+}

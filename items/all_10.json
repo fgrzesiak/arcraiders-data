@@ -1,15 +1,406 @@
 [
   {
+    "id": "tagging_grenade",
+    "name": {
+      "da": "Markeringsgranат",
+      "de": "Markierungsgranate",
+      "en": "Tagging Grenade",
+      "es": "Granada de marcaje",
+      "fr": "Grenade de marquage",
+      "he": "רימון סימון",
+      "hr": "Granata za Označavanje",
+      "it": "Granata di marcatura",
+      "ja": "タグ・グレネード",
+      "ko-KR": "표식 수류탄",
+      "no": "Merkegranат",
+      "pl": "Granat znakujący",
+      "pt": "Granada marcadora",
+      "pt-BR": "Granada de Marcação",
+      "ru": "Маркирующая граната",
+      "sr": "Granata za Označavanje",
+      "tr": "İşaretleme Bombası",
+      "uk": "Маркувальна граната",
+      "zh-CN": "标记手雷",
+      "zh-TW": "標記手榴彈"
+    },
+    "description": {
+      "da": "En granат der detonerer efter en forsinkelse, markerer Raiders og ARC-fjender i et område, så du kan spore deres position kortvarigt.",
+      "de": "Eine Granate, die nach einer Verzögerung explodiert und Raider sowie ARC-Gegner in ihrem Bereich markiert, damit du ihre Bewegungen für kurze Zeit verfolgen kannst.",
+      "en": "A grenade that detonates after a delay, tagging Raiders and ARC enemies in an area, allowing you to briefly track their location.",
+      "es": "Una granada que detona tras un pequeño retardo y que marca a los Raiders y a los enemigos ARC que haya en la zona, lo que te permite rastrear su ubicación durante un breve lapso.",
+      "fr": "Une grenade qui explose après un certain délai, marquant les Raiders et les ennemis ARC dans une zone et vous permettant de les localiser brièvement.",
+      "he": "רימון שמתפוצץ לאחר השהייה, מסמן ריידרים ואויבי ARC באזור ומאפשר לעקוב אחר מיקומם לזמן קצר.",
+      "hr": "Granata koja detonira nakon odgode, označavajući Razbojnike i ARC neprijatelje u području, omogućujući vam da kratko pratite njihovu lokaciju.",
+      "it": "Una granata che esplode dopo un certo ritardo, marcando i Raider e i nemici ARC in un'area, consentendoti di tracciare per un breve lasso di tempo la loro posizione.",
+      "ja": "時間差で爆発するグレネード。範囲内のレイダーまたはARCエネミーにタグをつけ、その人の位置を短時間追跡できるようになる。",
+      "ko-KR": "잠시 후 폭발해 범위 내 레이더 및 아크 머신에게 표식을 남기고 일시적으로 위치를 추적하는 수류탄입니다.",
+      "no": "En granат som detonerer etter en forsinkelse, merker Raiders og ARC-fiender i et område, slik at du kan spore deres posisjon kort.",
+      "pl": "Granat, który wybucha z opóźnieniem, oznaczając łupieżców i wrogie maszyny ARC na obszarze oraz ujawniając ich lokalizację na krótki czas.",
+      "pt": "Uma granada que detona após um atraso, marcando saqueadores e inimigos ARC em uma área, permitindo rastrear brevemente sua localização.",
+      "pt-BR": "Granada que detona após um intervalo, marcando Raiders e inimigos ARC em uma área, permitindo que você rastreie a localização deles por um breve período.",
+      "ru": "Граната, которая взрывается после задержки и помечает рейдеров и машины ARC в радиусе действия, позволяя ненадолго отследить их местоположение.",
+      "sr": "Granata koja detonira nakon odlaganja, označavajući Razbojnike i ARC neprijatelje u području, omogućavajući vam da kratko pratite njihovu lokaciju.",
+      "tr": "Bir gecikmenin ardından patlayıp bir bölgedeki Raider'ları ve ARC düşmanlarını işaretleyerek kısa bir süreliğine konumlarını takip etmeni sağlayan bir bomba.",
+      "uk": "Граната, що вибухає із затримкою, позначаючи рейдерів і ворогів ARC у зоні, даючи змогу короткочасно відстежити їх розташування.",
+      "zh-CN": "延迟爆炸的手雷，会标记爆炸范围内的奇袭者和ARC敌人，让你可以短暂追踪他们的位置。",
+      "zh-TW": "一種手榴彈，會在一小段延遲後爆炸，標記範圍內的掠手和ARC敵人，讓您能短暫追蹤其位置。"
+    },
+    "type": "Quick Use",
+    "rarity": "Rare",
+    "value": 1000,
+    "weightKg": 0.4,
+    "stackSize": 3,
+    "blueprintLocked": true,
+    "effects": {
+      "Duration": {
+        "value": "30s",
+        "da": "Varighed",
+        "de": "Dauer",
+        "en": "Duration",
+        "es": "Duración",
+        "fr": "Durée",
+        "he": "משך זמן",
+        "hr": "Trajanje",
+        "it": "Durata",
+        "ja": "持続時間",
+        "ko-KR": "지속 시간",
+        "no": "Varighet",
+        "pl": "Czas trwania",
+        "pt": "Duração",
+        "pt-BR": "Duração",
+        "ru": "Длительность",
+        "sr": "Trajanje",
+        "tr": "Süre",
+        "uk": "Тривалість",
+        "zh-CN": "持续时间",
+        "zh-TW": "持續時間"
+      },
+      "Radius": {
+        "value": "6m",
+        "da": "Radius",
+        "de": "Radius",
+        "en": "Radius",
+        "es": "Radio",
+        "fr": "Rayon",
+        "he": "רדיוס",
+        "hr": "Radijus",
+        "it": "Raggio",
+        "ja": "範囲",
+        "ko-KR": "반경",
+        "no": "Radius",
+        "pl": "Zasięg",
+        "pt": "Raio",
+        "pt-BR": "Raio",
+        "ru": "Радиус",
+        "sr": "Radijus",
+        "tr": "Yarıçap",
+        "uk": "Радіус",
+        "zh-CN": "半径",
+        "zh-TW": "半徑"
+      }
+    },
+    "craftBench": "utility_bench",
+    "stationLevelRequired": 3,
+    "recipe": {
+      "electrical_components": 1,
+      "sensors": 1
+    },
+    "recyclesInto": {
+      "plastic_parts": 1,
+      "sensors": 1
+    },
+    "salvagesInto": {
+      "sensors": 1
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/tagging_grenade.png",
+    "updatedAt": "11/10/2025",
+    "addedIn": "base",
+    "mechanics": {
+      "card": {
+        "durationSec": 30,
+        "radiusM": 6
+      },
+      "classification": {
+        "category": "Utility.Grenade",
+        "dropType": [
+          "Consumable.Throwable.Grenade"
+        ],
+        "itemType": [
+          "Throwable"
+        ],
+        "questGroups": [
+          "Items.Grenade"
+        ]
+      },
+      "throwable": {
+        "effectDurationSec": 10,
+        "tagRangeM": 15
+      }
+    },
+    "vendors": [
+      {
+        "cost": {
+          "coins": 3000
+        },
+        "limit": 3,
+        "refreshSeconds": 86400,
+        "requiredLevel": 12,
+        "trader": "Apollo"
+      }
+    ]
+  },
+  {
+    "id": "targeted_component_trial",
+    "name": {
+      "da": "Målrettet Komponenttest",
+      "de": "Gezielte Komponentenstudie",
+      "en": "Targeted Component Trial",
+      "es": "Prueba de componente específico",
+      "fr": "Essai sur les composants ciblés",
+      "he": "ניסוי רכיבים ממוקד",
+      "hr": "Ciljano ispitivanje komponenti",
+      "it": "Prova componente mirata",
+      "ja": "ターゲティング部品試験",
+      "ko-KR": "표적 부품 시험",
+      "no": "Målrettet Komponentprøve",
+      "pl": "Ukierunkowana próba elementu",
+      "pt": "Teste de Componente Alvo",
+      "pt-BR": "Desafio de Componente Visado",
+      "ru": "Таргетированные испытания",
+      "sr": "Testiranje ciljane komponente",
+      "tr": "Hedeflenmiş Bileşen Deneyi",
+      "uk": "Випробування окремих компонентів",
+      "zh-CN": "靶向部件试验",
+      "zh-TW": "針對性元件測試"
+    },
+    "description": {
+      "da": "Selv de sejeste maskiner har deres svage punkter. Vedvarende angreb mod sårbare komponenter kunne afsløre en måde at udvikle skud på, der rammer dem, hvor det gør mest ondt. Metaforisk talt.",
+      "de": "Selbst die robustesten Maschinen haben ihre Schwachstellen. Wiederholte Schläge gegen anfällige Bauteile könnten einen Weg aufzeigen, wie man Geschosse entwickelt, die sie dort treffen, wo es am meisten wehtut. Im übertragenen Sinne.",
+      "en": "Even the toughest machines have their weak spots. Consistent strikes against vulnerable components could reveal a way to develop rounds that hit them where it hurts most. Metaphorically speaking.",
+      "es": "Hasta las máquinas más duras de roer tienen puntos débiles. Atacar repetidamente a los componentes vulnerables podría ayudarnos a desarrollar munición que les dé donde más les duele, en sentido figurado.",
+      "fr": "Même les machines les plus résistantes ont leurs points faibles. Des tirs répétés sur des composants vulnérables pourraient permettre de développer des munitions qui les frappent là où ça fait le plus mal. Au sens figuré, bien sûr.",
+      "he": "אפילו למכונות העמידות ביותר יש נקודות תורפה. פגיעות עקביות ברכיבים פגיעים עשויות לחשוף דרך לפתח קליעים שיפגעו בהן היכן שכואב להן ביותר. באופן מטפורי, כמובן.",
+      "hr": "I najtvrđi strojevi imaju svoje slabe točke. Dosljedni pogoci u ranjive komponente mogli bi otkriti način za razvoj metaka koji ih pogađaju tamo gdje ih najviše boli. Metaforički govoreći.",
+      "it": "Anche le macchine più resistenti hanno i loro punti deboli. Colpi mirati contro i componenti vulnerabili potrebbero rivelare un modo per sviluppare proiettili capaci di colpirli dove fa più male. Metaforicamente parlando.",
+      "ja": "どんなに頑丈な機械にも弱点はある。脆弱な部品に対して繰り返し攻撃を加えることで、相手の急所を的確に突く弾薬を開発するための糸口が見えてくるかもしれない。",
+      "ko-KR": "아무리 튼튼한 머신에도 약점은 있습니다. 취약한 부품을 꾸준히 타격하면 가장 아픈 곳을 노리는 탄환을 개발할 방법을 알아낼 수 있을 겁니다. 물론 비유적인 의미입니다.",
+      "no": "Selv de tøffeste maskinene har sine svakheter. Vedvarende treff mot sårbare komponenter kan avsløre en måte å utvikle ammunisjon på som treffer dem der det gjør mest vondt. Metaforisk sett.",
+      "pl": "Nawet najmocniejsze maszyny mają słabe punkty. Konsekwentne trafienia we wrażliwe elementy mogą ujawnić sposób na to, jak stworzyć pociski o największej sile rażenia. Metaforycznie rzecz biorąc.",
+      "pt": "Até as máquinas mais resistentes têm seus pontos fracos. Golpes consistentes contra componentes vulneráveis podem revelar uma forma de desenvolver projéteis que os atinjam onde mais dói. Metaforicamente falando.",
+      "pt-BR": "Até as máquinas mais fortes têm seus pontos fracos. Ataques consistentes contra componentes vulneráveis podem revelar uma forma de desenvolver rajadas que as atingem onde mais dói. Digo, metaforicamente.",
+      "ru": "Даже у самых крепких машин есть слабые места. Многократные попадания по уязвимым компонентам могут подсказать, как разработать боеприпасы, которые будут бить прямо по больному месту. Ну, в переносном смысле.",
+      "sr": "Čak i najjače mašine imaju svoje slabe tačke. Dosledni udarci na ranjive komponente mogli bi otkriti način da se razviju meci koji ih pogađaju tamo gde najviše boli. Metaforički rečeno.",
+      "tr": "En zorlu makinelerin bile zayıf noktaları vardır. Savunmasız parçalara yapılan sürekli saldırılar onları canevlerinden vuracak mermiler geliştirmek için bir yol gösterebilir. Mecazen konuşuyoruz.",
+      "uk": "Навіть найміцніші машини мають слабкі місця. Послідовні удари по вразливих компонентах допоможуть створити набої, що б’ють по найболючішому. У переносному сенсі.",
+      "zh-CN": "再坚固的机械也有弱点。持续打击脆弱部件，或许能研发出专攻要害的弹药。这只是打个比方而已。",
+      "zh-TW": "再強韌的機器都有弱點。持續打擊弱點元件，也許就能找到方法開發出一種最能打中痛處的子彈。所謂痛處只是個比喻啦。"
+    },
+    "type": "Research",
+    "rarity": "Common",
+    "stackSize": 1,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/targeted_component_trial.png",
+    "updatedAt": "10/08/2026",
+    "addedIn": "2.0",
+    "mechanics": {
+      "classification": {
+        "category": "Research"
+      }
+    },
+    "research": [
+      {
+        "cost": {
+          "fireball_burner": 20
+        },
+        "level": 4,
+        "offerId": 714493913,
+        "points": 5000,
+        "requires": [
+          {
+            "questId": "targeted_component_trial"
+          }
+        ],
+        "station": "research_station"
+      }
+    ]
+  },
+  {
+    "id": "tattered_arc_lining",
+    "name": {
+      "da": "Lasket ARC-Foer",
+      "de": "Zerfetzte ARC-Fütterung",
+      "en": "Tattered ARC Lining",
+      "es": "Revestimiento ARC raído",
+      "fr": "Doublure ARC en lambeaux",
+      "he": "בטנת ARC בלויה",
+      "hr": "Poderana ARC Postava",
+      "it": "Fodera ARC sgualcita",
+      "ja": "ボロボロのARC裏地",
+      "ko-KR": "해진 아크 안감",
+      "no": "Fillete ARC-Fôr",
+      "pl": "Podarta wyściółka ARC",
+      "pt": "Revestimento ARC Esfarrapado",
+      "pt-BR": "Revestimento ARC Rasgado",
+      "ru": "Рваная подкладка ARC",
+      "sr": "Pocepana ARC Postava",
+      "tr": "Parçalanmış ARC Kaplaması",
+      "uk": "Пошарпана підкладка ARC",
+      "zh-CN": "破旧的ARC衬里",
+      "zh-TW": "破爛的ARC內襯"
+    },
+    "description": {
+      "da": "Kan genbruges til håndværksmaterialer.",
+      "de": "Kann zu Herstellungsmaterialien recycelt werden.",
+      "en": "Can be recycled into crafting materials.",
+      "es": "Se puede reciclar para obtener materiales de fabricación.",
+      "fr": "Peut être recyclé en matériaux d'artisanat.",
+      "he": "ניתן למחזר לחומרי יצירה.",
+      "hr": "Može se reciklirati u materijale za izradu.",
+      "it": "Si può riciclare in materiali da creazione.",
+      "ja": "リサイクルすると製作用素材になる。",
+      "ko-KR": "제작 재료로 재활용할 수 있습니다.",
+      "no": "Kan resirkuleres til håndverksmaterialer.",
+      "pl": "Można wykorzystać ponownie do wytworzenia materiałów.",
+      "pt": "Pode ser reciclado em materiais de fabricação.",
+      "pt-BR": "Pode ser reciclado em materiais de fabricação.",
+      "ru": "Можно переработать, чтобы получить материалы.",
+      "sr": "Može se reciklirati u materijale za izradu.",
+      "tr": "Üretim materyallerine geri dönüştürülebilir.",
+      "uk": "Можна переробити на матеріали для створення предметів.",
+      "zh-CN": "可回收为制作材料。",
+      "zh-TW": "可回收成製作材料。"
+    },
+    "type": "Recyclable",
+    "rarity": "Uncommon",
+    "foundIn": "ARC",
+    "value": 640,
+    "weightKg": 1,
+    "stackSize": 3,
+    "recyclesInto": {
+      "fabric": 12
+    },
+    "salvagesInto": {
+      "fabric": 5
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/tattered_arc_lining.png",
+    "updatedAt": "01/09/2026",
+    "_community": [
+      "foundIn"
+    ],
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "CraftingMaterial.Recyclable",
+        "itemType": [
+          "Misc"
+        ],
+        "theme": [
+          "ARC"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tattered_clothes",
+    "name": {
+      "da": "Pjaltede Tøj",
+      "de": "Zerfetzte Kleidung",
+      "en": "Tattered Clothes",
+      "es": "Ropas raídas",
+      "fr": "Habits en lambeaux",
+      "he": "בגדים בלויים",
+      "hr": "Pocijepana odjeća",
+      "it": "Vestiti sgualciti",
+      "ja": "ボロボロの服",
+      "ko-KR": "해진 옷",
+      "no": "Fillete Klær",
+      "pl": "Podarte ubrania",
+      "pt": "Roupas Esfarrapadas",
+      "pt-BR": "Roupas Rasgadas",
+      "ru": "Рваная одежда",
+      "sr": "Pocepana odeća",
+      "tr": "Yırtık Kıyafetler",
+      "uk": "Пошарпаний одяг",
+      "zh-CN": "破旧的衣物",
+      "zh-TW": "破爛的衣服"
+    },
+    "description": {
+      "da": "Kan genbruges til stof.",
+      "de": "Kann zu Stoff recycelt werden.",
+      "en": "Can be recycled into fabric.",
+      "es": "Se puede reciclar para obtener tela.",
+      "fr": "Peut être recyclé en tissu.",
+      "he": "ניתן למחזר לאריג.",
+      "hr": "Može se reciklirati u tkaninu.",
+      "it": "Si può riciclare in stoffa.",
+      "ja": "リサイクルすると布になる。",
+      "ko-KR": "직물로 재활용할 수 있습니다.",
+      "no": "Kan resirkuleres til stoff.",
+      "pl": "Można wykorzystać ponownie do wytworzenia tkanin.",
+      "pt": "Pode ser reciclado em tecido.",
+      "pt-BR": "Pode ser reciclado em tecido.",
+      "ru": "Можно переработать, чтобы получить ткань.",
+      "sr": "Može se reciklirati u tkaninu.",
+      "tr": "Kumaşa geri dönüştürülebilir.",
+      "uk": "Можна переробити на тканину.",
+      "zh-CN": "可回收为布料。",
+      "zh-TW": "可回收成布料。"
+    },
+    "type": "Recyclable",
+    "rarity": "Uncommon",
+    "foundIn": "Residential",
+    "value": 640,
+    "weightKg": 0.8,
+    "stackSize": 3,
+    "recyclesInto": {
+      "fabric": 11
+    },
+    "salvagesInto": {
+      "fabric": 5
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/tattered_clothes.png",
+    "updatedAt": "02/24/2026",
+    "_community": [
+      "foundIn"
+    ],
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "CraftingMaterial.Recyclable",
+        "dropType": [
+          "Salvage.Recyclables"
+        ],
+        "itemType": [
+          "Misc"
+        ],
+        "theme": [
+          "Residential"
+        ]
+      }
+    }
+  },
+  {
     "id": "taurus",
     "name": {
       "da": "Tyren",
+      "de": "Taurus",
       "en": "Taurus",
+      "es": "Taurus",
+      "fr": "Taureau",
       "he": "טאורוס",
       "hr": "Taurus",
+      "it": "Toro",
+      "ja": "タウルス",
+      "ko-KR": "타우루스",
       "no": "Taurus",
+      "pl": "Taurus",
       "pt": "Taurus",
+      "pt-BR": "Touro",
+      "ru": "Телец",
       "sr": "Taurus",
-      "uk": "Таурус"
+      "tr": "Boğa",
+      "uk": "Телець",
+      "zh-CN": "金牛座",
+      "zh-TW": "金牛座"
     },
     "type": "Stencil",
     "rarity": "Epic",
@@ -3223,6 +3614,38 @@
         ]
       }
     }
+  },
+  {
+    "id": "tiger_iron",
+    "name": {
+      "da": "Tigerjern",
+      "de": "Tigereisen",
+      "en": "Tiger Iron",
+      "es": "Hierro tigre",
+      "fr": "Fer tigré",
+      "he": "ברזל נמר",
+      "hr": "Tigrovo željezo",
+      "it": "Ferro tigrato",
+      "ja": "タイガーアイアン",
+      "ko-KR": "타이거 아이언",
+      "no": "Tigerjern",
+      "pl": "Żelazny tygrys",
+      "pt": "Ferro Tigre",
+      "pt-BR": "Ferro Tigre",
+      "ru": "Железный тигровый глаз",
+      "sr": "Tigrovo gvožđe",
+      "tr": "Kaplan Demiri",
+      "uk": "Тигрове залізо",
+      "zh-CN": "虎纹铁",
+      "zh-TW": "虎鐵"
+    },
+    "type": "Stencil",
+    "rarity": "Epic",
+    "value": 5000,
+    "stackSize": 1,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/tiger_iron.png",
+    "updatedAt": "12/08/2026",
+    "addedIn": "2.9"
   },
   {
     "id": "timeless_room",
@@ -6928,6 +7351,173 @@
         ]
       }
     }
+  },
+  {
+    "id": "unknown-1202968516",
+    "name": {
+      "da": "Unknown item 1202968516",
+      "de": "Unknown item 1202968516",
+      "en": "Unknown item 1202968516",
+      "es": "Unknown item 1202968516",
+      "fr": "Unknown item 1202968516",
+      "he": "Unknown item 1202968516",
+      "hr": "Unknown item 1202968516",
+      "it": "Unknown item 1202968516",
+      "ja": "Unknown item 1202968516",
+      "ko-KR": "Unknown item 1202968516",
+      "no": "Unknown item 1202968516",
+      "pl": "Unknown item 1202968516",
+      "pt": "Unknown item 1202968516",
+      "pt-BR": "Unknown item 1202968516",
+      "ru": "Unknown item 1202968516",
+      "sr": "Unknown item 1202968516",
+      "tr": "Unknown item 1202968516",
+      "uk": "Unknown item 1202968516",
+      "zh-CN": "Unknown item 1202968516",
+      "zh-TW": "Unknown item 1202968516"
+    },
+    "type": "Outpost Furniture",
+    "rarity": "Common",
+    "stackSize": 1,
+    "recyclesInto": {
+      "planks": 10
+    },
+    "imageFilename": "/images/placeholder-item.png",
+    "_placeholder": {
+      "name": "none: the game data does not name it",
+      "rarity": "default: the game data has none",
+      "category": "outpost-furniture",
+      "dataset": "game-data.json sha256:748ab8cbea78",
+      "gameAssetId": "1202968516",
+      "hint": "reward of Chamber offer \"Outpost AntiqueItalianSofa_01_A Craft\"",
+      "image": "/images/placeholder-item.png",
+      "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+    },
+    "addedIn": "2.9"
+  },
+  {
+    "id": "unknown-1420429334",
+    "name": {
+      "da": "Unknown item 1420429334",
+      "de": "Unknown item 1420429334",
+      "en": "Unknown item 1420429334",
+      "es": "Unknown item 1420429334",
+      "fr": "Unknown item 1420429334",
+      "he": "Unknown item 1420429334",
+      "hr": "Unknown item 1420429334",
+      "it": "Unknown item 1420429334",
+      "ja": "Unknown item 1420429334",
+      "ko-KR": "Unknown item 1420429334",
+      "no": "Unknown item 1420429334",
+      "pl": "Unknown item 1420429334",
+      "pt": "Unknown item 1420429334",
+      "pt-BR": "Unknown item 1420429334",
+      "ru": "Unknown item 1420429334",
+      "sr": "Unknown item 1420429334",
+      "tr": "Unknown item 1420429334",
+      "uk": "Unknown item 1420429334",
+      "zh-CN": "Unknown item 1420429334",
+      "zh-TW": "Unknown item 1420429334"
+    },
+    "type": "Outpost Furniture",
+    "rarity": "Common",
+    "stackSize": 1,
+    "recyclesInto": {
+      "sheetmetal": 15
+    },
+    "imageFilename": "/images/placeholder-item.png",
+    "_placeholder": {
+      "name": "none: the game data does not name it",
+      "rarity": "default: the game data has none",
+      "category": "outpost-furniture",
+      "dataset": "game-data.json sha256:748ab8cbea78",
+      "gameAssetId": "1420429334",
+      "hint": "reward of Chamber offer \"Outpost Cast Iron Stove Craft\"",
+      "image": "/images/placeholder-item.png",
+      "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+    },
+    "addedIn": "2.9"
+  },
+  {
+    "id": "unknown-1827167600",
+    "name": {
+      "da": "Unknown item 1827167600",
+      "de": "Unknown item 1827167600",
+      "en": "Unknown item 1827167600",
+      "es": "Unknown item 1827167600",
+      "fr": "Unknown item 1827167600",
+      "he": "Unknown item 1827167600",
+      "hr": "Unknown item 1827167600",
+      "it": "Unknown item 1827167600",
+      "ja": "Unknown item 1827167600",
+      "ko-KR": "Unknown item 1827167600",
+      "no": "Unknown item 1827167600",
+      "pl": "Unknown item 1827167600",
+      "pt": "Unknown item 1827167600",
+      "pt-BR": "Unknown item 1827167600",
+      "ru": "Unknown item 1827167600",
+      "sr": "Unknown item 1827167600",
+      "tr": "Unknown item 1827167600",
+      "uk": "Unknown item 1827167600",
+      "zh-CN": "Unknown item 1827167600",
+      "zh-TW": "Unknown item 1827167600"
+    },
+    "type": "Design",
+    "rarity": "Common",
+    "stackSize": 1,
+    "imageFilename": "/images/placeholder-item.png",
+    "_placeholder": {
+      "name": "none: the game data does not name it",
+      "rarity": "default: the game data has none",
+      "category": "item",
+      "dataset": "game-data.json sha256:748ab8cbea78",
+      "gameAssetId": "1827167600",
+      "hint": "cost of Chamber offer \"Unlock Cast Iron Stove Craft\"",
+      "image": "/images/placeholder-item.png",
+      "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+    },
+    "addedIn": "2.9"
+  },
+  {
+    "id": "unknown-neg159256070",
+    "name": {
+      "da": "Unknown item -159256070",
+      "de": "Unknown item -159256070",
+      "en": "Unknown item -159256070",
+      "es": "Unknown item -159256070",
+      "fr": "Unknown item -159256070",
+      "he": "Unknown item -159256070",
+      "hr": "Unknown item -159256070",
+      "it": "Unknown item -159256070",
+      "ja": "Unknown item -159256070",
+      "ko-KR": "Unknown item -159256070",
+      "no": "Unknown item -159256070",
+      "pl": "Unknown item -159256070",
+      "pt": "Unknown item -159256070",
+      "pt-BR": "Unknown item -159256070",
+      "ru": "Unknown item -159256070",
+      "sr": "Unknown item -159256070",
+      "tr": "Unknown item -159256070",
+      "uk": "Unknown item -159256070",
+      "zh-CN": "Unknown item -159256070",
+      "zh-TW": "Unknown item -159256070"
+    },
+    "type": "Design",
+    "rarity": "Common",
+    "value": 5000,
+    "stackSize": 1,
+    "imageFilename": "/images/placeholder-item.png",
+    "_placeholder": {
+      "name": "none: the game data does not name it",
+      "rarity": "default: the game data has none",
+      "category": "item",
+      "dataset": "game-data.json sha256:748ab8cbea78",
+      "gameAssetId": "-159256070",
+      "hint": "cost of Chamber offer \"Unlock AntiqueItalianSofa_01_A Craft\"",
+      "image": "/images/placeholder-item.png",
+      "note": "A placeholder: the build's client files are not out yet. Patch day replaces it when the client has the item (embark/scripts/import-pak-items.mjs --apply, matched by gameAssetId)."
+    },
+    "addedIn": "2.9"
   },
   {
     "id": "unusable_weapon",
@@ -10850,7 +11440,7 @@
       "ru": "Чертеж — Витаминная сыворотка",
       "sr": "Nacrt Vita Injekcije",
       "tr": "Sağlık İğnesi Taslağı",
-      "uk": "Креслення інʼєкції Віта",
+      "uk": "Креслення вітамінної інʼєкції",
       "zh-CN": "生命针剂蓝图",
       "zh-TW": "維生劑注射藍圖"
     },
@@ -10872,7 +11462,7 @@
       "ru": "Позволяет создать витаминную сыворотку.",
       "sr": "Omogućava izradu Vita injekcije",
       "tr": "Sağlık İğnesi üretmeni sağlar",
-      "uk": "Дає змогу створити ін’єкцію Віта",
+      "uk": "Дає змогу створити вітамінну ін’єкцію",
       "zh-CN": "可以制作生命针剂",
       "zh-TW": "可製作維生劑注射"
     },
@@ -10928,7 +11518,7 @@
       "ru": "Витаминная сыворотка",
       "sr": "Vita Injekcija",
       "tr": "Sağlık İğnesi",
-      "uk": "Ін’єкція Віта",
+      "uk": "Вітамінна ін’єкція",
       "zh-CN": "生命针剂",
       "zh-TW": "維生劑注射"
     },
@@ -11069,7 +11659,7 @@
       "ru": "Чертеж — Витаминный спрей",
       "sr": "Nacrt za Vita sprej",
       "tr": "Sağlık Spreyi Taslağı",
-      "uk": "Креслення спрею Віта",
+      "uk": "Креслення вітамінного спрею",
       "zh-CN": "补水喷雾蓝图",
       "zh-TW": "維生劑噴霧藍圖"
     },
@@ -11091,7 +11681,7 @@
       "ru": "Позволяет создать витаминный спрей.",
       "sr": "Omogućava ti da izradiš Vita sprej",
       "tr": "Sağlık Spreyi üretmeni sağlar",
-      "uk": "Дає змогу створити спрей Віта",
+      "uk": "Дає змогу створити вітамінний спрей",
       "zh-CN": "可以制作补水喷雾",
       "zh-TW": "可製作維生劑噴霧"
     },
@@ -11147,7 +11737,7 @@
       "ru": "Витаминный спрей",
       "sr": "Vita Sprej",
       "tr": "Sağlık Spreyi",
-      "uk": "Спрей Віта",
+      "uk": "Вітамінний спрей",
       "zh-CN": "补水喷雾",
       "zh-TW": "維生劑噴霧"
     },
@@ -11524,7 +12114,7 @@
       "ru": "Позволяет создать Вулкан.",
       "sr": "Omogućava ti da izradiš Vulcano",
       "tr": "Yanardağ üretmeni sağlar",
-      "uk": "Дає змогу створити Вулкано",
+      "uk": "Дає змогу створити Вулкан",
       "zh-CN": "可以制作火山",
       "zh-TW": "可製作火山"
     },
@@ -11568,7 +12158,7 @@
       "ru": "Вулкан I",
       "sr": "Vulcano I",
       "tr": "Yanardağ I",
-      "uk": "Вулкано I",
+      "uk": "Вулкан I",
       "zh-CN": "火山 I",
       "zh-TW": "火山 I"
     },
@@ -12182,7 +12772,7 @@
       "ru": "Вулкан II",
       "sr": "Vulcano II",
       "tr": "Yanardağ II",
-      "uk": "Вулкано II",
+      "uk": "Вулкан II",
       "zh-CN": "火山 II",
       "zh-TW": "火山 II"
     },
@@ -12834,7 +13424,7 @@
       "ru": "Вулкан III",
       "sr": "Vulcano III",
       "tr": "Yanardağ III",
-      "uk": "Вулкано III",
+      "uk": "Вулкан III",
       "zh-CN": "火山 III",
       "zh-TW": "火山 III"
     },
@@ -13471,7 +14061,7 @@
       "ru": "Вулкан IV",
       "sr": "Vulcano IV",
       "tr": "Yanardağ IV",
-      "uk": "Вулкано IV",
+      "uk": "Вулкан IV",
       "zh-CN": "火山 IV",
       "zh-TW": "火山 IV"
     },
@@ -15956,7 +16546,7 @@
       "ru": "Зиплайн",
       "sr": "Užad",
       "tr": "Halat Makarası",
-      "uk": "Тролей",
+      "uk": "Зіплайн",
       "zh-CN": "滑索",
       "zh-TW": "溜索"
     },
@@ -15978,7 +16568,7 @@
       "ru": "Размещаемый зиплайн, позволяющий быстро переместиться из одного места в другое.",
       "sr": "Postavljiva užad koja vam omogućava brzo kretanje između dve lokacije.",
       "tr": "İki konum arasında hızlıca hareket etmeni sağlayan kurulabilir bir halat makarası.",
-      "uk": "Тролей, щоб швидко переміщатися між двома точками.",
+      "uk": "Зіплайн, щоб швидко переміщатися між двома точками.",
       "zh-CN": "一种可部署滑索，用于在两个位置之间快速移动。",
       "zh-TW": "一種部署式溜索，可讓您在兩個地點之間快速移動。"
     },
