@@ -1,5 +1,269 @@
 [
   {
+    "id": "recorder",
+    "name": {
+      "da": "Blokfløjte",
+      "de": "Spielbare Flöte",
+      "en": "Recorder",
+      "es": "Flauta",
+      "fr": "Flûte jouable",
+      "he": "חלילית",
+      "hr": "Blok flauta",
+      "it": "Flauto suonabile",
+      "ja": "リコーダー",
+      "ko-KR": "리코더",
+      "no": "Blokkfløyte",
+      "pl": "Flet",
+      "pt": "Flauta doce",
+      "pt-BR": "Flauta Funcional",
+      "ru": "Флейта",
+      "sr": "Blok flauta",
+      "tr": "Çalınabilen Flüt",
+      "uk": "Флейта",
+      "zh-CN": "可演奏长笛",
+      "zh-TW": "可吹奏的長笛"
+    },
+    "description": {
+      "da": "En spillelig blokfløjte brugt til at tiltrække ARCs opmærksomhed og imponere andre Raiders.",
+      "de": "Eine spielbare Flöte, mit der ARC angelockt oder andere Raider beeindruckt werden können.",
+      "en": "A playable recorder used to attract ARC's attention, and impress other Raiders.",
+      "es": "Una flauta que puedes tocar para atraer ARC o impresionar a otros Raiders.",
+      "fr": "Une flûte jouable pour attirer les ARC ou impressionner les autres Raiders.",
+      "he": "חלילית שניתן לנגן בה כדי למשוך את תשומת הלב של ARC ולהרשים ריידרים אחרים.",
+      "hr": "Blok flauta koja se može svirati za privlačenje pažnje ARC-a i impresioniranje drugih Rejdera.",
+      "it": "Un flauto suonabile per attirare ARC o fare una buona impressione su altri Raider.",
+      "ja": "演奏可能なリコーダー。ARCを引きつけたり、レイダーを楽しませたりすることができる。",
+      "ko-KR": "아크를 유인하거나 다른 레이더를 감동하게 할 연주 가능 플루트입니다.",
+      "no": "En spillbar blokkfløyte brukt til å tiltrekke ARCs oppmerksomhet og imponere andre Raiders.",
+      "pl": "Flet, na którym możesz zagrać, aby zwrócić uwagę maszyn ARC lub zaimponować innym łupieżcom.",
+      "pt": "Uma flauta doce tocável usada para atrair a atenção da ARC e impressionar outros Invasores.",
+      "pt-BR": "Flauta funcional para atrair ARC ou impressionar outros Raiders.",
+      "ru": "Сыграйте на этой флейте, чтобы привлечь машины ARC или впечатлить других рейдеров.",
+      "sr": "Blok flauta koja se može svirati da privuče pažnju ARC-a i impresionira druge Rejdere.",
+      "tr": "ARC'ı çekmek veya diğer Raider'ları etkilemek için çalınabilen bir flüt.",
+      "uk": "Флейта, якою можна привернути увагу машин ARC або справити враження на інших рейдерів.",
+      "zh-CN": "一支可演奏的长笛，用来吸引ARC，或者打动其他奇袭者。",
+      "zh-TW": "可吹奏的長笛，用於吸引ARC或讓其他掠手刮目相看。"
+    },
+    "type": "Quick Use",
+    "rarity": "Uncommon",
+    "foundIn": "Residential",
+    "value": 1000,
+    "weightKg": 0.2,
+    "stackSize": 1,
+    "effects": {
+      "Durability": {
+        "value": "100/100",
+        "da": "Holdbarhed",
+        "de": "Haltbarkeit",
+        "en": "Durability",
+        "es": "Durabilidad",
+        "fr": "Durabilité",
+        "he": "עמידות",
+        "hr": "Izdržljivost",
+        "it": "Tenuta",
+        "ja": "耐久性",
+        "ko-KR": "내구성",
+        "no": "Holdbarhet",
+        "pl": "Wytrzymałość",
+        "pt": "Durabilidade",
+        "pt-BR": "Durabilidade",
+        "ru": "Прочность",
+        "sr": "Izdržljivost",
+        "tr": "Dayanıklılık",
+        "uk": "Міцність",
+        "zh-CN": "耐久度",
+        "zh-TW": "耐久度"
+      }
+    },
+    "recyclesInto": {
+      "plastic_parts": 10
+    },
+    "salvagesInto": {
+      "plastic_parts": 4
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/recorder.png",
+    "updatedAt": "03/22/2026",
+    "_community": [
+      "foundIn"
+    ],
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Gadget",
+        "dropType": [
+          "QuestItem",
+          "Salvage.Trinket"
+        ],
+        "itemType": [
+          "Gadget"
+        ],
+        "theme": [
+          "Residential"
+        ]
+      },
+      "gadget": {
+        "noiseRangeM": 7
+      }
+    },
+    "repairCost": {
+      "plastic_parts": 4
+    },
+    "repairDurability": 0.5,
+    "vendors": [
+      {
+        "cost": {
+          "coins": 3000
+        },
+        "limit": 6,
+        "refreshSeconds": 86400,
+        "requiredLevel": 7,
+        "trader": "Apollo"
+      }
+    ]
+  },
+  {
+    "id": "red_coral_jewelry",
+    "name": {
+      "da": "Rød koralsmykker",
+      "de": "Korallenschmuck",
+      "en": "Red Coral Jewelry",
+      "es": "Joya de coral rojo",
+      "fr": "Bijoux en corail rouge",
+      "he": "תכשיטי אלמוג אדום",
+      "hr": "Nakit od Crvenog Koralja",
+      "it": "Gioiello di corallo rosso",
+      "ja": "アカサンゴのアクセサリー",
+      "ko-KR": "붉은 산홋빛 보석",
+      "no": "Rød korallsmykker",
+      "pl": "Biżuteria z czerwonego koralowca",
+      "pt": "Joias de coral vermelho",
+      "pt-BR": "Joia vermelha coral",
+      "ru": "Украшение из красного коралла",
+      "sr": "Nakit od Crvenog Koralja",
+      "tr": "Kırmızı Mercan Mücevheratı",
+      "uk": "Прикраса з червоного корала",
+      "zh-CN": "红珊瑚首饰",
+      "zh-TW": "紅珊瑚珠寶"
+    },
+    "description": {
+      "da": "Værdsat for sit fine håndværk og ubesværede evne til at få dine øjne til at poppe.",
+      "de": "Wertgeschätzt wegen der feinen Handwerkskunst und seiner mühelosen Fähigkeit, deine Augen zum Strahlen zu bringen.",
+      "en": "Valued for its fine craftsmanship, and effortless ability to make your eyes pop.",
+      "es": "Una joya muy valiosa por su exquisita artesanía y por captar todas las miradas con su mera presencia.",
+      "fr": "Appréciés pour la qualité de leur fabrication et leur capacité naturelle à faire ressortir votre regard.",
+      "he": "מוערכים בזכות האומנות העדינה, והיכולת להבליט את העיניים ללא מאמץ.",
+      "hr": "Cijenjen zbog fine izrade i neprisilne sposobnosti da istakne vaše oči.",
+      "it": "Apprezzato per la sua raffinata fattura, e per la spontanea capacità di farti saltare gli occhi.",
+      "ja": "高度な職人技と、いつでも見た人の目を輝かせられる力が高く評価されている。",
+      "ko-KR": "섬세한 장인 정신과 힘들이지 않고도 눈 튀어나오게 하는 기능으로 높이 평가됩니다.",
+      "no": "Verdsatt for sitt fine håndverk og uanstrengte evne til å få øynene dine til å skinne.",
+      "pl": "Kunsztownie wykonana rzecz, na widok której zawsze wybałuszasz oczy.",
+      "pt": "Valorizado por seu artesanato refinado e capacidade sem esforço de fazer seus olhos brilharem.",
+      "pt-BR": "Valiosa pela sua beleza e habilidade inata de fazer seus olhos arregalarem.",
+      "ru": "Искусная работа, от одного взгляда на которую тут же глаза округляются.",
+      "sr": "Cenjen zbog fine izrade i neprisiljene sposobnosti da istakne vaše oči.",
+      "tr": "İnce işçiliği ve kolayca gözlerini alma yeteneğiyle oldukça kıymetlidir.",
+      "uk": "Високо ціниться за якість роботи ювеліра та здатність привертати увагу.",
+      "zh-CN": "因其精湛的工艺和瞩目吸睛的吸引力而备受珍视。",
+      "zh-TW": "因其精湛的工藝和毫不費力就讓人眼睛一亮的魅力而價值不菲。"
+    },
+    "type": "Trinket",
+    "rarity": "Rare",
+    "foundIn": "Residential, Old World, Commercial",
+    "value": 5000,
+    "weightKg": 0.3,
+    "stackSize": 3,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/red_coral_jewelry.png",
+    "updatedAt": "03/17/2026",
+    "_community": [
+      "foundIn"
+    ],
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Misc.Trinket",
+        "dropType": [
+          "Salvage.Trinket.Birdnest"
+        ],
+        "itemType": [
+          "Misc.Trinket"
+        ],
+        "theme": [
+          "Commercial",
+          "OldWorld",
+          "Residential"
+        ]
+      }
+    }
+  },
+  {
+    "id": "red_light_stick_blueprint",
+    "name": {
+      "da": "Rød lysstav-tegning",
+      "de": "Bauplan: Roter Leuchtstab",
+      "en": "Red Light Stick Blueprint",
+      "es": "Proyecto de la barra luminosa roja",
+      "fr": "Schéma de bâton lumineux rouge",
+      "he": "שרטוט למקלור אדום",
+      "hr": "Nacrt za Crvenu Svjetleću Štapić",
+      "it": "Progetto bastone luminoso rosso",
+      "ja": "ライトスティック（赤）の設計図",
+      "ko-KR": "빨간색 발광봉 설계도",
+      "no": "Rød lysstav-tegning",
+      "pl": "Plan: czerwone światło chemiczne",
+      "pt": "Projeto de bastão luminoso vermelho",
+      "pt-BR": "Esquema de Bastão Luminoso Vermelho",
+      "ru": "Чертеж — Красный химический фонарь",
+      "sr": "Nacrt za Crvenu Svetleću Štapić",
+      "tr": "Kırmızı Işık Çubuğu Taslağı",
+      "uk": "Креслення світлячка червоного",
+      "zh-CN": "红色荧光棒蓝图",
+      "zh-TW": "紅色螢光棒藍圖"
+    },
+    "description": {
+      "da": "Lader dig fremstille et rødt knæklys",
+      "de": "Damit stellst du einen Roten Leuchtstab her",
+      "en": "Lets you craft a Red Light Stick",
+      "es": "Te permite fabricar una barra luminosa roja.",
+      "fr": "Vous permet de fabriquer un bâton lumineux rouge",
+      "he": "מאפשר לך ליצור סטיקלייט אדום",
+      "hr": "Omogućuje izradu crvenog svjetlećeg štapića",
+      "it": "Ti permette di creare un bastone luminoso rosso",
+      "ja": "ライトスティック（赤）が製作可能になる",
+      "ko-KR": "빨간색 발광봉 제작법입니다.",
+      "no": "Lar deg lage en rød lysstav",
+      "pl": "Pozwala wytworzyć czerwone światło chemiczne",
+      "pt": "Permite fabricar um Bastão de Luz Vermelho",
+      "pt-BR": "Permite fabricar um Bastão Luminoso Vermelho",
+      "ru": "Позволяет создать красный химический фонарь.",
+      "sr": "Omogućava izradu crvenog svetlećeg štapića",
+      "tr": "Kırmızı Işık Çubuğu üretmeni sağlar",
+      "uk": "Дає змогу створити світлячок червоний",
+      "zh-CN": "可以制作红色荧光棒",
+      "zh-TW": "可製作紅色螢光棒"
+    },
+    "type": "Blueprint",
+    "rarity": "Common",
+    "value": 5000,
+    "weightKg": 0,
+    "stackSize": 1,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/red_light_stick_blueprint.png",
+    "updatedAt": "12/16/2025",
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Recipe",
+        "dropType": [
+          "Recipe"
+        ],
+        "itemType": [
+          "Recipe"
+        ]
+      }
+    }
+  },
+  {
     "id": "red_light_stick",
     "name": {
       "da": "Rød lysstav",
@@ -12167,379 +12431,5 @@
     "imageFilename": "https://cdn.arctracker.io/items/v2/small_lab_cabinet.png",
     "updatedAt": "10/08/2026",
     "addedIn": "2.0"
-  },
-  {
-    "id": "smoke_grenade_blueprint",
-    "name": {
-      "da": "Roggranat-tegning",
-      "de": "Bauplan: Rauchgranate",
-      "en": "Smoke Grenade Blueprint",
-      "es": "Proyecto de la granada de humo",
-      "fr": "Schéma de grenade fumigène",
-      "he": "שרטוט רימון עשן",
-      "hr": "Dimna granata Nacrt",
-      "it": "Progetto granata fumogena",
-      "ja": "スモーク・グレネード設計図",
-      "ko-KR": "연막 수류탄 설계도",
-      "no": "Roykgranat-tegning",
-      "pl": "Plan: granat dymny",
-      "pt": "Projeto de Granada de fumaca",
-      "pt-BR": "Esquema de Granada de Fumaça",
-      "ru": "Чертеж — дымовая граната",
-      "sr": "Dimna granata Nacrt",
-      "tr": "Sis Bombası Taslağı",
-      "uk": "Креслення димової гранати",
-      "zh-CN": "烟雾手雷蓝图",
-      "zh-TW": "煙霧手榴彈藍圖"
-    },
-    "description": {
-      "da": "Lader dig fremstille en røggranat",
-      "de": "Damit stellst du eine Rauchgranate her",
-      "en": "Lets you craft a Smoke Grenade",
-      "es": "Te permite fabricar una granada de humo.",
-      "fr": "Vous permet de fabriquer une grenade fumigène",
-      "he": "מאפשר לך ליצור רימון עשן",
-      "hr": "Omogućuje izradu dimne granate",
-      "it": "Ti permette di creare una granata fumogena",
-      "ja": "スモークグレネードが製作可能になる",
-      "ko-KR": "연막 수류탄 제작법입니다.",
-      "no": "Lar deg lage en røykgranat",
-      "pl": "Pozwala wytworzyć granat dymny",
-      "pt": "Permite fabricar uma Granada de Fumaça",
-      "pt-BR": "Permite fabricar uma Granada de Fumaça",
-      "ru": "Позволяет создать дымовую гранату.",
-      "sr": "Omogućava izradu dimne granate",
-      "tr": "Sis Bombası üretmeni sağlar",
-      "uk": "Дає змогу створити димову гранату",
-      "zh-CN": "可以制作烟雾手雷",
-      "zh-TW": "可製作煙霧手榴彈"
-    },
-    "type": "Blueprint",
-    "rarity": "Common",
-    "value": 5000,
-    "weightKg": 0,
-    "stackSize": 1,
-    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade_blueprint.png",
-    "updatedAt": "01/13/2026",
-    "addedIn": "base",
-    "mechanics": {
-      "classification": {
-        "category": "Recipe",
-        "dropType": [
-          "Recipe"
-        ],
-        "itemType": [
-          "Recipe"
-        ]
-      }
-    },
-    "research": [
-      {
-        "cost": {
-          "gas_grenade": 3,
-          "household_cleaner": 1
-        },
-        "level": 2,
-        "offerId": 555549574,
-        "points": 2000,
-        "station": "research_station"
-      }
-    ]
-  },
-  {
-    "id": "smoke_grenade_trap",
-    "name": {
-      "da": "Røggranатfælde",
-      "de": "Laserfalle: Rauch",
-      "en": "Smoke Grenade Trap",
-      "es": "Trampa láser: humo",
-      "fr": "Piège laser - Fumigène",
-      "he": "מלכודת רימון עשן",
-      "hr": "Zamka s dimnom granatom",
-      "it": "Trappola laser: Fumogeno",
-      "ja": "レーザートラップ：スモーク",
-      "ko-KR": "연막 수류탄 함정",
-      "no": "Røykgranatfelle",
-      "pl": "Pułapka laserowa: dym",
-      "pt": "Armadilha de granada de fumaça",
-      "pt-BR": "Armadilha a laser: fumaça",
-      "ru": "Лазерная ловушка: дым",
-      "sr": "Zamka sa dimnom granatom",
-      "tr": "Lazer Tuzağı: Sis",
-      "uk": "Димова пастка-граната",
-      "zh-CN": "激光陷阱：烟雾",
-      "zh-TW": "雷射陷阱：煙霧"
-    },
-    "description": {
-      "da": "En lasertråd der detonerer en røggranат.",
-      "de": "Ein Laser-Stolperdraht, der eine Rauchgranate detonieren lässt.",
-      "en": "A laser trip wire that detonates a Smoke Grenade.",
-      "es": "Un cable trampa láser que detona una granada de humo.",
-      "fr": "Un piège à détection laser qui active une grenade fumigène.",
-      "he": "תיל ממעיד לייזר שמפוצץ רימון עשן.",
-      "hr": "Laserska žica zamka koja aktivira dimnu granatu.",
-      "it": "Un cavo d'innesco laser che fa detonare una granata fumogena.",
-      "ja": "スモーク・グレネードに取り付けて爆発させられる、レーザートリップワイヤー。",
-      "ko-KR": "연막 수류탄을 폭발시킬 수 있는 레이저 트립 와이어입니다.",
-      "no": "En lasertråd som detonerer en røykgranat.",
-      "pl": "Pułapka laserowa z granatem dymnym.",
-      "pt": "Um fio de disparo a laser que detona uma granada de fumaça.",
-      "pt-BR": "Armadilha a laser que detona uma Granada de Fumaça.",
-      "ru": "Лазерная растяжка, взрывающая дымовую гранату.",
-      "sr": "Laserska žica zamka koja aktivira dimnu granatu.",
-      "tr": "Sis Bombası patlatan bir lazer tuzağı.",
-      "uk": "Лазерна розтяжка, яка підриває димову гранату.",
-      "zh-CN": "用于引爆烟雾手雷的激光拌线。",
-      "zh-TW": "一種雷射絆索，可引爆煙霧手榴彈。"
-    },
-    "type": "Quick Use",
-    "rarity": "Rare",
-    "value": 640,
-    "weightKg": 0.3,
-    "stackSize": 3,
-    "blueprintLocked": true,
-    "effects": {
-      "Duration": {
-        "value": "20s",
-        "da": "Varighed",
-        "de": "Dauer",
-        "en": "Duration",
-        "es": "Duración",
-        "fr": "Durée",
-        "he": "משך זמן",
-        "hr": "Trajanje",
-        "it": "Durata",
-        "ja": "持続時間",
-        "ko-KR": "지속 시간",
-        "no": "Varighet",
-        "pl": "Czas trwania",
-        "pt": "Duração",
-        "pt-BR": "Duração",
-        "ru": "Длительность",
-        "sr": "Trajanje",
-        "tr": "Süre",
-        "uk": "Тривалість",
-        "zh-CN": "持续时间",
-        "zh-TW": "持續時間"
-      },
-      "Radius": {
-        "value": "7.5m",
-        "da": "Radius",
-        "de": "Radius",
-        "en": "Radius",
-        "es": "Radio",
-        "fr": "Rayon",
-        "he": "רדיוס",
-        "hr": "Radijus",
-        "it": "Raggio",
-        "ja": "範囲",
-        "ko-KR": "반경",
-        "no": "Radius",
-        "pl": "Zasięg",
-        "pt": "Raio",
-        "pt-BR": "Raio",
-        "ru": "Радиус",
-        "sr": "Radijus",
-        "tr": "Yarıçap",
-        "uk": "Радіус",
-        "zh-CN": "范围",
-        "zh-TW": "範圍"
-      }
-    },
-    "craftBench": [
-      "in_raid",
-      "workbench"
-    ],
-    "stationLevelRequired": 1,
-    "craftSkills": {
-      "in_raid": [
-        "surv_5c",
-        "surv_3r"
-      ],
-      "workbench": [
-        "surv_5c"
-      ]
-    },
-    "recipe": {
-      "smoke_grenade": 1,
-      "wires": 1
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade_trap.png",
-    "updatedAt": "05/30/2026",
-    "addedIn": "base",
-    "mechanics": {
-      "card": {
-        "durationSec": 20,
-        "radiusM": 7.5
-      },
-      "classification": {
-        "category": "Utility.Mine",
-        "dropType": [
-          "Consumable.Deployable"
-        ],
-        "itemType": [
-          "Deployable"
-        ],
-        "questGroups": [
-          "Items.Deployable.AllTrapsAndMines"
-        ]
-      },
-      "deployable": {
-        "deploymentTimeSec": 1,
-        "deployRangeM": 5,
-        "maxHealth": 5
-      }
-    }
-  },
-  {
-    "id": "smoke_grenade",
-    "name": {
-      "da": "Røggranat",
-      "de": "Rauchgranate",
-      "en": "Smoke Grenade",
-      "es": "Granada de humo",
-      "fr": "Grenade fumigène",
-      "he": "רימון עשן",
-      "hr": "Dimna granata",
-      "it": "Granata fumogena",
-      "ja": "スモーク・グレネード",
-      "ko-KR": "연막 수류탄",
-      "no": "Røykgranat",
-      "pl": "Granat dymny",
-      "pt": "Granada de fumaça",
-      "pt-BR": "Granada de Fumaça",
-      "ru": "Дымовая граната",
-      "sr": "Dimna granata",
-      "tr": "Sis Bombası",
-      "uk": "Димова граната",
-      "zh-CN": "烟雾手雷",
-      "zh-TW": "煙霧手榴彈"
-    },
-    "description": {
-      "da": "En granat, der skaber en vedvarende røgsky ved nedslag og blokerer sigt fra ARC og andre Raiders.",
-      "de": "Eine Granate, die beim Aufprall eine Rauchwolke zurücklässt, die die Sicht von ARC und anderen Raidern einschränkt.",
-      "en": "A grenade that creates a lingering smoke cloud on impact, blocking visibility from ARC and other Raiders.",
-      "es": "Una granada que crea una nube de humo persistente al impactar, lo que interfiere en la visibilidad de las ARC y de otros Raiders.",
-      "fr": "Une grenade qui génère un nuage de fumée persistant à l'impact, obstruant la visibilité des machines ARC et des autres Raiders.",
-      "he": "רימון שיוצר ענן עשן מתמשך בעת הפגיעה, וחוסם את הראות של ARC ו-Raiders אחרים.",
-      "hr": "Granata koja stvara dugotrajan oblak dima pri udaru, blokirajući vidljivost ARC-u i drugim Raiderima.",
-      "it": "Una granata che crea una nube di fumo persistente al momento dell'impatto, bloccando la visibilità da parte di ARC e altri Raider.",
-      "ja": "衝撃を与えると煙雲が発生するグレネード。煙は残り続け、他のレイダーやARCの視界を遮断する。",
-      "ko-KR": "충돌 시 연막을 피우는 수류탄으로, 아크와 다른 레이더의 시야를 가립니다.",
-      "no": "En granat som skaper en vedvarende røyksky ved treff, og blokkerer sikt fra ARC og andre Raiders.",
-      "pl": "Granat, który po uderzeniu tworzy utrzymującą się zasłonę dymną ograniczającą pole widzenia ARC i innych łupieżców.",
-      "pt": "Uma granada que cria uma nuvem de fumaça persistente no impacto, bloqueando a visibilidade de ARC e outros Saqueadores.",
-      "pt-BR": "Granada que cria uma nuvem de fumaça duradoura no impacto, bloqueando a visibilidade de ARCs e de outros Raiders.",
-      "ru": "Граната, которая при попадании образует густое облако дыма, закрывающее обзор машинам ARC и другим рейдерам.",
-      "sr": "Granata koja stvara dugotrajan oblak dima pri udaru, blokirajući vidljivost ARC-u i drugim Raiderima.",
-      "tr": "Temas hâlinde kalıcı bir sis bulutu oluşturarak ARC'ların ve diğer Raider'ların görüşünü engelleyen bir bomba.",
-      "uk": "Граната, що створює стійку димову хмару після удару, закриваючи огляд для ARC та інших рейдерів.",
-      "zh-CN": "撞击时会在爆炸范围内产生烟雾的手雷，可阻挡ARC及其他奇袭者的视线。",
-      "zh-TW": "一種手榴彈，在撞擊時會產生久久不散的煙霧，阻擋ARC和其他掠手的視線。"
-    },
-    "type": "Quick Use",
-    "rarity": "Rare",
-    "value": 1000,
-    "weightKg": 0.2,
-    "stackSize": 5,
-    "blueprintLocked": true,
-    "effects": {
-      "Duration": {
-        "value": "20s",
-        "da": "Varighed",
-        "de": "Dauer",
-        "en": "Duration",
-        "es": "Duración",
-        "fr": "Durée",
-        "he": "משך זמן",
-        "hr": "Trajanje",
-        "it": "Durata",
-        "ja": "持続時間",
-        "ko-KR": "지속 시간",
-        "no": "Varighet",
-        "pl": "Czas trwania",
-        "pt": "Duração",
-        "pt-BR": "Duração",
-        "ru": "Длительность",
-        "sr": "Trajanje",
-        "tr": "Süre",
-        "uk": "Тривалість",
-        "zh-CN": "持续时间",
-        "zh-TW": "持續時間"
-      },
-      "Radius": {
-        "value": "7.5m",
-        "da": "Radius",
-        "de": "Radius",
-        "en": "Radius",
-        "es": "Radio",
-        "fr": "Rayon",
-        "he": "רדיוס",
-        "hr": "Radijus",
-        "it": "Raggio",
-        "ja": "範囲",
-        "ko-KR": "반경",
-        "no": "Radius",
-        "pl": "Promień",
-        "pt": "Raio",
-        "pt-BR": "Raio",
-        "ru": "Радиус",
-        "sr": "Radijus",
-        "tr": "Yarıçap",
-        "uk": "Радіус",
-        "zh-CN": "范围",
-        "zh-TW": "範圍"
-      }
-    },
-    "craftBench": "utility_bench",
-    "stationLevelRequired": 2,
-    "recipe": {
-      "canister": 1,
-      "chemicals": 14
-    },
-    "recyclesInto": {
-      "canister": 1,
-      "chemicals": 2
-    },
-    "salvagesInto": {
-      "chemicals": 3
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade.png",
-    "updatedAt": "03/22/2026",
-    "addedIn": "base",
-    "mechanics": {
-      "card": {
-        "durationSec": 20,
-        "radiusM": 7.5
-      },
-      "classification": {
-        "category": "Utility.Grenade",
-        "dropType": [
-          "Consumable.Throwable.Grenade"
-        ],
-        "itemType": [
-          "Throwable"
-        ],
-        "questGroups": [
-          "Items.Grenade"
-        ]
-      },
-      "throwable": {
-        "chargeTimerSec": 3.5,
-        "effectDurationSec": 20,
-        "visionBlockRadiusM": 3.5
-      }
-    },
-    "vendors": [
-      {
-        "cost": {
-          "coins": 3000
-        },
-        "limit": 6,
-        "refreshSeconds": 86400,
-        "requiredLevel": 12,
-        "trader": "Apollo"
-      }
-    ]
   }
 ]

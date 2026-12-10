@@ -1,5 +1,379 @@
 [
   {
+    "id": "smoke_grenade_blueprint",
+    "name": {
+      "da": "Roggranat-tegning",
+      "de": "Bauplan: Rauchgranate",
+      "en": "Smoke Grenade Blueprint",
+      "es": "Proyecto de la granada de humo",
+      "fr": "Schéma de grenade fumigène",
+      "he": "שרטוט רימון עשן",
+      "hr": "Dimna granata Nacrt",
+      "it": "Progetto granata fumogena",
+      "ja": "スモーク・グレネード設計図",
+      "ko-KR": "연막 수류탄 설계도",
+      "no": "Roykgranat-tegning",
+      "pl": "Plan: granat dymny",
+      "pt": "Projeto de Granada de fumaca",
+      "pt-BR": "Esquema de Granada de Fumaça",
+      "ru": "Чертеж — дымовая граната",
+      "sr": "Dimna granata Nacrt",
+      "tr": "Sis Bombası Taslağı",
+      "uk": "Креслення димової гранати",
+      "zh-CN": "烟雾手雷蓝图",
+      "zh-TW": "煙霧手榴彈藍圖"
+    },
+    "description": {
+      "da": "Lader dig fremstille en røggranat",
+      "de": "Damit stellst du eine Rauchgranate her",
+      "en": "Lets you craft a Smoke Grenade",
+      "es": "Te permite fabricar una granada de humo.",
+      "fr": "Vous permet de fabriquer une grenade fumigène",
+      "he": "מאפשר לך ליצור רימון עשן",
+      "hr": "Omogućuje izradu dimne granate",
+      "it": "Ti permette di creare una granata fumogena",
+      "ja": "スモークグレネードが製作可能になる",
+      "ko-KR": "연막 수류탄 제작법입니다.",
+      "no": "Lar deg lage en røykgranat",
+      "pl": "Pozwala wytworzyć granat dymny",
+      "pt": "Permite fabricar uma Granada de Fumaça",
+      "pt-BR": "Permite fabricar uma Granada de Fumaça",
+      "ru": "Позволяет создать дымовую гранату.",
+      "sr": "Omogućava izradu dimne granate",
+      "tr": "Sis Bombası üretmeni sağlar",
+      "uk": "Дає змогу створити димову гранату",
+      "zh-CN": "可以制作烟雾手雷",
+      "zh-TW": "可製作煙霧手榴彈"
+    },
+    "type": "Blueprint",
+    "rarity": "Common",
+    "value": 5000,
+    "weightKg": 0,
+    "stackSize": 1,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade_blueprint.png",
+    "updatedAt": "01/13/2026",
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Recipe",
+        "dropType": [
+          "Recipe"
+        ],
+        "itemType": [
+          "Recipe"
+        ]
+      }
+    },
+    "research": [
+      {
+        "cost": {
+          "gas_grenade": 3,
+          "household_cleaner": 1
+        },
+        "level": 2,
+        "offerId": 555549574,
+        "points": 2000,
+        "station": "research_station"
+      }
+    ]
+  },
+  {
+    "id": "smoke_grenade_trap",
+    "name": {
+      "da": "Røggranатfælde",
+      "de": "Laserfalle: Rauch",
+      "en": "Smoke Grenade Trap",
+      "es": "Trampa láser: humo",
+      "fr": "Piège laser - Fumigène",
+      "he": "מלכודת רימון עשן",
+      "hr": "Zamka s dimnom granatom",
+      "it": "Trappola laser: Fumogeno",
+      "ja": "レーザートラップ：スモーク",
+      "ko-KR": "연막 수류탄 함정",
+      "no": "Røykgranatfelle",
+      "pl": "Pułapka laserowa: dym",
+      "pt": "Armadilha de granada de fumaça",
+      "pt-BR": "Armadilha a laser: fumaça",
+      "ru": "Лазерная ловушка: дым",
+      "sr": "Zamka sa dimnom granatom",
+      "tr": "Lazer Tuzağı: Sis",
+      "uk": "Димова пастка-граната",
+      "zh-CN": "激光陷阱：烟雾",
+      "zh-TW": "雷射陷阱：煙霧"
+    },
+    "description": {
+      "da": "En lasertråd der detonerer en røggranат.",
+      "de": "Ein Laser-Stolperdraht, der eine Rauchgranate detonieren lässt.",
+      "en": "A laser trip wire that detonates a Smoke Grenade.",
+      "es": "Un cable trampa láser que detona una granada de humo.",
+      "fr": "Un piège à détection laser qui active une grenade fumigène.",
+      "he": "תיל ממעיד לייזר שמפוצץ רימון עשן.",
+      "hr": "Laserska žica zamka koja aktivira dimnu granatu.",
+      "it": "Un cavo d'innesco laser che fa detonare una granata fumogena.",
+      "ja": "スモーク・グレネードに取り付けて爆発させられる、レーザートリップワイヤー。",
+      "ko-KR": "연막 수류탄을 폭발시킬 수 있는 레이저 트립 와이어입니다.",
+      "no": "En lasertråd som detonerer en røykgranat.",
+      "pl": "Pułapka laserowa z granatem dymnym.",
+      "pt": "Um fio de disparo a laser que detona uma granada de fumaça.",
+      "pt-BR": "Armadilha a laser que detona uma Granada de Fumaça.",
+      "ru": "Лазерная растяжка, взрывающая дымовую гранату.",
+      "sr": "Laserska žica zamka koja aktivira dimnu granatu.",
+      "tr": "Sis Bombası patlatan bir lazer tuzağı.",
+      "uk": "Лазерна розтяжка, яка підриває димову гранату.",
+      "zh-CN": "用于引爆烟雾手雷的激光拌线。",
+      "zh-TW": "一種雷射絆索，可引爆煙霧手榴彈。"
+    },
+    "type": "Quick Use",
+    "rarity": "Rare",
+    "value": 640,
+    "weightKg": 0.3,
+    "stackSize": 3,
+    "blueprintLocked": true,
+    "effects": {
+      "Duration": {
+        "value": "20s",
+        "da": "Varighed",
+        "de": "Dauer",
+        "en": "Duration",
+        "es": "Duración",
+        "fr": "Durée",
+        "he": "משך זמן",
+        "hr": "Trajanje",
+        "it": "Durata",
+        "ja": "持続時間",
+        "ko-KR": "지속 시간",
+        "no": "Varighet",
+        "pl": "Czas trwania",
+        "pt": "Duração",
+        "pt-BR": "Duração",
+        "ru": "Длительность",
+        "sr": "Trajanje",
+        "tr": "Süre",
+        "uk": "Тривалість",
+        "zh-CN": "持续时间",
+        "zh-TW": "持續時間"
+      },
+      "Radius": {
+        "value": "7.5m",
+        "da": "Radius",
+        "de": "Radius",
+        "en": "Radius",
+        "es": "Radio",
+        "fr": "Rayon",
+        "he": "רדיוס",
+        "hr": "Radijus",
+        "it": "Raggio",
+        "ja": "範囲",
+        "ko-KR": "반경",
+        "no": "Radius",
+        "pl": "Zasięg",
+        "pt": "Raio",
+        "pt-BR": "Raio",
+        "ru": "Радиус",
+        "sr": "Radijus",
+        "tr": "Yarıçap",
+        "uk": "Радіус",
+        "zh-CN": "范围",
+        "zh-TW": "範圍"
+      }
+    },
+    "craftBench": [
+      "in_raid",
+      "workbench"
+    ],
+    "stationLevelRequired": 1,
+    "craftSkills": {
+      "in_raid": [
+        "surv_5c",
+        "surv_3r"
+      ],
+      "workbench": [
+        "surv_5c"
+      ]
+    },
+    "recipe": {
+      "smoke_grenade": 1,
+      "wires": 1
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade_trap.png",
+    "updatedAt": "05/30/2026",
+    "addedIn": "base",
+    "mechanics": {
+      "card": {
+        "durationSec": 20,
+        "radiusM": 7.5
+      },
+      "classification": {
+        "category": "Utility.Mine",
+        "dropType": [
+          "Consumable.Deployable"
+        ],
+        "itemType": [
+          "Deployable"
+        ],
+        "questGroups": [
+          "Items.Deployable.AllTrapsAndMines"
+        ]
+      },
+      "deployable": {
+        "deploymentTimeSec": 1,
+        "deployRangeM": 5,
+        "maxHealth": 5
+      }
+    }
+  },
+  {
+    "id": "smoke_grenade",
+    "name": {
+      "da": "Røggranat",
+      "de": "Rauchgranate",
+      "en": "Smoke Grenade",
+      "es": "Granada de humo",
+      "fr": "Grenade fumigène",
+      "he": "רימון עשן",
+      "hr": "Dimna granata",
+      "it": "Granata fumogena",
+      "ja": "スモーク・グレネード",
+      "ko-KR": "연막 수류탄",
+      "no": "Røykgranat",
+      "pl": "Granat dymny",
+      "pt": "Granada de fumaça",
+      "pt-BR": "Granada de Fumaça",
+      "ru": "Дымовая граната",
+      "sr": "Dimna granata",
+      "tr": "Sis Bombası",
+      "uk": "Димова граната",
+      "zh-CN": "烟雾手雷",
+      "zh-TW": "煙霧手榴彈"
+    },
+    "description": {
+      "da": "En granat, der skaber en vedvarende røgsky ved nedslag og blokerer sigt fra ARC og andre Raiders.",
+      "de": "Eine Granate, die beim Aufprall eine Rauchwolke zurücklässt, die die Sicht von ARC und anderen Raidern einschränkt.",
+      "en": "A grenade that creates a lingering smoke cloud on impact, blocking visibility from ARC and other Raiders.",
+      "es": "Una granada que crea una nube de humo persistente al impactar, lo que interfiere en la visibilidad de las ARC y de otros Raiders.",
+      "fr": "Une grenade qui génère un nuage de fumée persistant à l'impact, obstruant la visibilité des machines ARC et des autres Raiders.",
+      "he": "רימון שיוצר ענן עשן מתמשך בעת הפגיעה, וחוסם את הראות של ARC ו-Raiders אחרים.",
+      "hr": "Granata koja stvara dugotrajan oblak dima pri udaru, blokirajući vidljivost ARC-u i drugim Raiderima.",
+      "it": "Una granata che crea una nube di fumo persistente al momento dell'impatto, bloccando la visibilità da parte di ARC e altri Raider.",
+      "ja": "衝撃を与えると煙雲が発生するグレネード。煙は残り続け、他のレイダーやARCの視界を遮断する。",
+      "ko-KR": "충돌 시 연막을 피우는 수류탄으로, 아크와 다른 레이더의 시야를 가립니다.",
+      "no": "En granat som skaper en vedvarende røyksky ved treff, og blokkerer sikt fra ARC og andre Raiders.",
+      "pl": "Granat, który po uderzeniu tworzy utrzymującą się zasłonę dymną ograniczającą pole widzenia ARC i innych łupieżców.",
+      "pt": "Uma granada que cria uma nuvem de fumaça persistente no impacto, bloqueando a visibilidade de ARC e outros Saqueadores.",
+      "pt-BR": "Granada que cria uma nuvem de fumaça duradoura no impacto, bloqueando a visibilidade de ARCs e de outros Raiders.",
+      "ru": "Граната, которая при попадании образует густое облако дыма, закрывающее обзор машинам ARC и другим рейдерам.",
+      "sr": "Granata koja stvara dugotrajan oblak dima pri udaru, blokirajući vidljivost ARC-u i drugim Raiderima.",
+      "tr": "Temas hâlinde kalıcı bir sis bulutu oluşturarak ARC'ların ve diğer Raider'ların görüşünü engelleyen bir bomba.",
+      "uk": "Граната, що створює стійку димову хмару після удару, закриваючи огляд для ARC та інших рейдерів.",
+      "zh-CN": "撞击时会在爆炸范围内产生烟雾的手雷，可阻挡ARC及其他奇袭者的视线。",
+      "zh-TW": "一種手榴彈，在撞擊時會產生久久不散的煙霧，阻擋ARC和其他掠手的視線。"
+    },
+    "type": "Quick Use",
+    "rarity": "Rare",
+    "value": 1000,
+    "weightKg": 0.2,
+    "stackSize": 5,
+    "blueprintLocked": true,
+    "effects": {
+      "Duration": {
+        "value": "20s",
+        "da": "Varighed",
+        "de": "Dauer",
+        "en": "Duration",
+        "es": "Duración",
+        "fr": "Durée",
+        "he": "משך זמן",
+        "hr": "Trajanje",
+        "it": "Durata",
+        "ja": "持続時間",
+        "ko-KR": "지속 시간",
+        "no": "Varighet",
+        "pl": "Czas trwania",
+        "pt": "Duração",
+        "pt-BR": "Duração",
+        "ru": "Длительность",
+        "sr": "Trajanje",
+        "tr": "Süre",
+        "uk": "Тривалість",
+        "zh-CN": "持续时间",
+        "zh-TW": "持續時間"
+      },
+      "Radius": {
+        "value": "7.5m",
+        "da": "Radius",
+        "de": "Radius",
+        "en": "Radius",
+        "es": "Radio",
+        "fr": "Rayon",
+        "he": "רדיוס",
+        "hr": "Radijus",
+        "it": "Raggio",
+        "ja": "範囲",
+        "ko-KR": "반경",
+        "no": "Radius",
+        "pl": "Promień",
+        "pt": "Raio",
+        "pt-BR": "Raio",
+        "ru": "Радиус",
+        "sr": "Radijus",
+        "tr": "Yarıçap",
+        "uk": "Радіус",
+        "zh-CN": "范围",
+        "zh-TW": "範圍"
+      }
+    },
+    "craftBench": "utility_bench",
+    "stationLevelRequired": 2,
+    "recipe": {
+      "canister": 1,
+      "chemicals": 14
+    },
+    "recyclesInto": {
+      "canister": 1,
+      "chemicals": 2
+    },
+    "salvagesInto": {
+      "chemicals": 3
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/smoke_grenade.png",
+    "updatedAt": "03/22/2026",
+    "addedIn": "base",
+    "mechanics": {
+      "card": {
+        "durationSec": 20,
+        "radiusM": 7.5
+      },
+      "classification": {
+        "category": "Utility.Grenade",
+        "dropType": [
+          "Consumable.Throwable.Grenade"
+        ],
+        "itemType": [
+          "Throwable"
+        ],
+        "questGroups": [
+          "Items.Grenade"
+        ]
+      },
+      "throwable": {
+        "chargeTimerSec": 3.5,
+        "effectDurationSec": 20,
+        "visionBlockRadiusM": 3.5
+      }
+    },
+    "vendors": [
+      {
+        "cost": {
+          "coins": 3000
+        },
+        "limit": 6,
+        "refreshSeconds": 86400,
+        "requiredLevel": 12,
+        "trader": "Apollo"
+      }
+    ]
+  },
+  {
     "id": "snap_blast_grenade",
     "name": {
       "da": "Lyneksplosionsgranat",
@@ -1379,7 +1753,7 @@
       "ru": "Надежный приклад I",
       "sr": "Stabilna Kundak I",
       "tr": "Dengeli Dipçik I",
-      "uk": "Стабільний приклад I",
+      "uk": "Стабілізувальний приклад I",
       "zh-CN": "稳定枪托 I",
       "zh-TW": "穩定槍托I"
     },
@@ -1551,7 +1925,7 @@
       "ru": "Чертеж — Надежный приклад II",
       "sr": "Stabilno Kundak II Nacrt",
       "tr": "Dengeli Dipçik II Taslağı",
-      "uk": "Креслення стабільного приклада II",
+      "uk": "Креслення стабілізувального приклада II",
       "zh-CN": "稳定枪托 II蓝图",
       "zh-TW": "穩定槍托II藍圖"
     },
@@ -1573,7 +1947,7 @@
       "ru": "Позволяет создать надежный приклад II.",
       "sr": "Omogućava izradu stabilnog kundaka II",
       "tr": "Dengeli Dipçik II üretmeni sağlar",
-      "uk": "Дає змогу створити стабільний приклад II",
+      "uk": "Дає змогу створити стабілізувальний приклад II",
       "zh-CN": "可以制作稳定枪托 II",
       "zh-TW": "可製作穩定槍托II"
     },
@@ -1629,7 +2003,7 @@
       "ru": "Надежный приклад II",
       "sr": "Stabilno Kundak II",
       "tr": "Dengeli Dipçik II",
-      "uk": "Стабільний приклад II",
+      "uk": "Стабілізувальний приклад II",
       "zh-CN": "稳定枪托 II",
       "zh-TW": "穩定槍托II"
     },
@@ -1822,7 +2196,7 @@
       "ru": "Чертеж — Надежный приклад III",
       "sr": "Stabilna Kundak III Nacrt",
       "tr": "Dengeli Dipçik III Taslağı",
-      "uk": "Креслення стабільного приклада III",
+      "uk": "Креслення стабілізувального приклада III",
       "zh-CN": "稳定枪托 III蓝图",
       "zh-TW": "穩定槍托III藍圖"
     },
@@ -1844,7 +2218,7 @@
       "ru": "Позволяет создать надежный приклад III.",
       "sr": "Omogućava izradu stabilnog kundaka III",
       "tr": "Dengeli Dipçik III üretmeni sağlar",
-      "uk": "Дає змогу створити стабільний приклад III",
+      "uk": "Дає змогу створити стабілізувальний приклад III",
       "zh-CN": "可以制作稳定枪托 III",
       "zh-TW": "可製作穩定槍托III"
     },
@@ -1888,7 +2262,7 @@
       "ru": "Надежный приклад III",
       "sr": "Stabilna Kundak III",
       "tr": "Dengeli Dipçik III",
-      "uk": "Стабільний приклад III",
+      "uk": "Стабілізувальний приклад III",
       "zh-CN": "稳定枪托 III",
       "zh-TW": "穩定槍托III"
     },
@@ -8085,6 +8459,60 @@
     "repairDurability": 0.5
   },
   {
+    "id": "storm_hut_override_code",
+    "name": {
+      "da": "Stormhytte-overstyringskode",
+      "de": "Sturmschutzhütte-Überbrückungscode",
+      "en": "Storm Hut Override Code",
+      "es": "Código de anulación de refugio para tormentas",
+      "fr": "Code de déverrouillage d'abri anti-tempête",
+      "he": "קוד עקיפה של בקתת הסערה",
+      "hr": "Kod za premošćenje Storm Hut",
+      "it": "Codice di sblocco rifugio anti-tempesta",
+      "ja": "嵐避難用の小屋の解除コード",
+      "ko-KR": "폭풍 대피소 강제 개방 코드",
+      "no": "Stormhytte-overstyringskode",
+      "pl": "Kod dostępu do schronu burzowego",
+      "pt": "Código de Anulação do Abrigo para Tempestade",
+      "pt-BR": "Código de Anulação de Abrigo para Tempestade",
+      "ru": "Код разблокировки укрытия от шторма",
+      "sr": "Storm Hut kod za nadjačavanje",
+      "tr": "Fırtına Barınağı Geçersiz Kılma Kodu",
+      "uk": "Код доступу до штормового укриття",
+      "zh-CN": "风暴小屋超控代码",
+      "zh-TW": "風暴小屋覆寫代碼"
+    },
+    "description": {
+      "da": "En nødoverstyringskode, der åbner låste stormhytter.",
+      "de": "Ein Notfall-Überbrückungscode, der verschlossene Sturmschutzhütten öffnet.",
+      "en": "An emergency override code that opens locked Storm Huts.",
+      "es": "Un código de anulación de emergencia que abre los refugios para tormentas cerrados.",
+      "fr": "Un code de déverrouillage d’urgence permettant d’ouvrir les abris anti-tempête verrouillés.",
+      "he": "קוד עקיפה לשעת חירום שפותח בקתות סערה נעולות.",
+      "hr": "Hitni kod za premošćenje koji otvara zaključane Storm Hut-ove.",
+      "it": "Un codice di sblocco di emergenza che apre i rifugi anti-tempesta chiusi a chiave.",
+      "ja": "施錠された嵐避難用の小屋を開けるための緊急解除コード。",
+      "ko-KR": "잠긴 폭풍 대피소를 열 수 있는 비상 잠금 해제 코드입니다.",
+      "no": "En nødoverstyringskode som åpner låste stormhytter.",
+      "pl": "Kod awaryjnego dostępu ręcznego otwierający zamknięte schrony burzowe.",
+      "pt": "Um código de anulação de emergência que abre os Abrigos para Tempestade bloqueados.",
+      "pt-BR": "Um código de anulação de emergência que abre Abrigos para Tempestade bloqueados.",
+      "ru": "Код экстренной разблокировки, который открывает запертые укрытия от шторма.",
+      "sr": "Hitni kod za nadjačavanje koji otvara zaključane Storm Hut-ove.",
+      "tr": "Kilitli Fırtına Barınaklarını açan bir acil durum geçersiz kılma kodu.",
+      "uk": "Аварійний код доступу, що відчиняє замкнені штормові укриття.",
+      "zh-CN": "可开启上锁风暴小屋的应急超控代码。",
+      "zh-TW": "能打開上鎖風暴小屋的緊急覆寫代碼。"
+    },
+    "type": "Key",
+    "rarity": "Rare",
+    "weightKg": 0.5,
+    "stackSize": 1,
+    "imageFilename": "https://cdn.arctracker.io/items/v2/storm_hut_override_code.png",
+    "updatedAt": "12/08/2026",
+    "addedIn": "2.9"
+  },
+  {
     "id": "studious_room",
     "name": {
       "da": "Studieværelse",
@@ -9604,13 +10032,25 @@
     "id": "sundog",
     "name": {
       "da": "Bisol",
+      "de": "Sundog",
       "en": "Sundog",
+      "es": "Cinosarges",
+      "fr": "Chien solaire",
       "he": "כלב שמש",
       "hr": "Sundog",
+      "it": "Parelio",
+      "ja": "サンドッグ",
+      "ko-KR": "선도그",
       "no": "Bisol",
+      "pl": "Szakal pustynny",
       "pt": "Sundog",
+      "pt-BR": "Parélio",
+      "ru": "Ложное солнце",
       "sr": "Sundog",
-      "uk": "Сандог"
+      "tr": "Sahte Güneş",
+      "uk": "Сонячний пес",
+      "zh-CN": "幻日",
+      "zh-TW": "太陽狗"
     },
     "type": "Stencil",
     "rarity": "Legendary",
@@ -13065,384 +13505,5 @@
         "station": "research_station"
       }
     ]
-  },
-  {
-    "id": "tagging_grenade",
-    "name": {
-      "da": "Markeringsgranат",
-      "de": "Markierungsgranate",
-      "en": "Tagging Grenade",
-      "es": "Granada de marcaje",
-      "fr": "Grenade de marquage",
-      "he": "רימון סימון",
-      "hr": "Granata za Označavanje",
-      "it": "Granata di marcatura",
-      "ja": "タグ・グレネード",
-      "ko-KR": "표식 수류탄",
-      "no": "Merkegranат",
-      "pl": "Granat znakujący",
-      "pt": "Granada marcadora",
-      "pt-BR": "Granada de Marcação",
-      "ru": "Маркирующая граната",
-      "sr": "Granata za Označavanje",
-      "tr": "İşaretleme Bombası",
-      "uk": "Маркувальна граната",
-      "zh-CN": "标记手雷",
-      "zh-TW": "標記手榴彈"
-    },
-    "description": {
-      "da": "En granат der detonerer efter en forsinkelse, markerer Raiders og ARC-fjender i et område, så du kan spore deres position kortvarigt.",
-      "de": "Eine Granate, die nach einer Verzögerung explodiert und Raider sowie ARC-Gegner in ihrem Bereich markiert, damit du ihre Bewegungen für kurze Zeit verfolgen kannst.",
-      "en": "A grenade that detonates after a delay, tagging Raiders and ARC enemies in an area, allowing you to briefly track their location.",
-      "es": "Una granada que detona tras un pequeño retardo y que marca a los Raiders y a los enemigos ARC que haya en la zona, lo que te permite rastrear su ubicación durante un breve lapso.",
-      "fr": "Une grenade qui explose après un certain délai, marquant les Raiders et les ennemis ARC dans une zone et vous permettant de les localiser brièvement.",
-      "he": "רימון שמתפוצץ לאחר השהייה, מסמן ריידרים ואויבי ARC באזור ומאפשר לעקוב אחר מיקומם לזמן קצר.",
-      "hr": "Granata koja detonira nakon odgode, označavajući Razbojnike i ARC neprijatelje u području, omogućujući vam da kratko pratite njihovu lokaciju.",
-      "it": "Una granata che esplode dopo un certo ritardo, marcando i Raider e i nemici ARC in un'area, consentendoti di tracciare per un breve lasso di tempo la loro posizione.",
-      "ja": "時間差で爆発するグレネード。範囲内のレイダーまたはARCエネミーにタグをつけ、その人の位置を短時間追跡できるようになる。",
-      "ko-KR": "잠시 후 폭발해 범위 내 레이더 및 아크 머신에게 표식을 남기고 일시적으로 위치를 추적하는 수류탄입니다.",
-      "no": "En granат som detonerer etter en forsinkelse, merker Raiders og ARC-fiender i et område, slik at du kan spore deres posisjon kort.",
-      "pl": "Granat, który wybucha z opóźnieniem, oznaczając łupieżców i wrogie maszyny ARC na obszarze oraz ujawniając ich lokalizację na krótki czas.",
-      "pt": "Uma granada que detona após um atraso, marcando saqueadores e inimigos ARC em uma área, permitindo rastrear brevemente sua localização.",
-      "pt-BR": "Granada que detona após um intervalo, marcando Raiders e inimigos ARC em uma área, permitindo que você rastreie a localização deles por um breve período.",
-      "ru": "Граната, которая взрывается после задержки и помечает рейдеров и машины ARC в радиусе действия, позволяя ненадолго отследить их местоположение.",
-      "sr": "Granata koja detonira nakon odlaganja, označavajući Razbojnike i ARC neprijatelje u području, omogućavajući vam da kratko pratite njihovu lokaciju.",
-      "tr": "Bir gecikmenin ardından patlayıp bir bölgedeki Raider'ları ve ARC düşmanlarını işaretleyerek kısa bir süreliğine konumlarını takip etmeni sağlayan bir bomba.",
-      "uk": "Граната, що вибухає із затримкою, позначаючи рейдерів і ворогів ARC у зоні, даючи змогу короткочасно відстежити їх розташування.",
-      "zh-CN": "延迟爆炸的手雷，会标记爆炸范围内的奇袭者和ARC敌人，让你可以短暂追踪他们的位置。",
-      "zh-TW": "一種手榴彈，會在一小段延遲後爆炸，標記範圍內的掠手和ARC敵人，讓您能短暫追蹤其位置。"
-    },
-    "type": "Quick Use",
-    "rarity": "Rare",
-    "value": 1000,
-    "weightKg": 0.4,
-    "stackSize": 3,
-    "blueprintLocked": true,
-    "effects": {
-      "Duration": {
-        "value": "30s",
-        "da": "Varighed",
-        "de": "Dauer",
-        "en": "Duration",
-        "es": "Duración",
-        "fr": "Durée",
-        "he": "משך זמן",
-        "hr": "Trajanje",
-        "it": "Durata",
-        "ja": "持続時間",
-        "ko-KR": "지속 시간",
-        "no": "Varighet",
-        "pl": "Czas trwania",
-        "pt": "Duração",
-        "pt-BR": "Duração",
-        "ru": "Длительность",
-        "sr": "Trajanje",
-        "tr": "Süre",
-        "uk": "Тривалість",
-        "zh-CN": "持续时间",
-        "zh-TW": "持續時間"
-      },
-      "Radius": {
-        "value": "6m",
-        "da": "Radius",
-        "de": "Radius",
-        "en": "Radius",
-        "es": "Radio",
-        "fr": "Rayon",
-        "he": "רדיוס",
-        "hr": "Radijus",
-        "it": "Raggio",
-        "ja": "範囲",
-        "ko-KR": "반경",
-        "no": "Radius",
-        "pl": "Zasięg",
-        "pt": "Raio",
-        "pt-BR": "Raio",
-        "ru": "Радиус",
-        "sr": "Radijus",
-        "tr": "Yarıçap",
-        "uk": "Радіус",
-        "zh-CN": "半径",
-        "zh-TW": "半徑"
-      }
-    },
-    "craftBench": "utility_bench",
-    "stationLevelRequired": 3,
-    "recipe": {
-      "electrical_components": 1,
-      "sensors": 1
-    },
-    "recyclesInto": {
-      "plastic_parts": 1,
-      "sensors": 1
-    },
-    "salvagesInto": {
-      "sensors": 1
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/tagging_grenade.png",
-    "updatedAt": "11/10/2025",
-    "addedIn": "base",
-    "mechanics": {
-      "card": {
-        "durationSec": 30,
-        "radiusM": 6
-      },
-      "classification": {
-        "category": "Utility.Grenade",
-        "dropType": [
-          "Consumable.Throwable.Grenade"
-        ],
-        "itemType": [
-          "Throwable"
-        ],
-        "questGroups": [
-          "Items.Grenade"
-        ]
-      },
-      "throwable": {
-        "effectDurationSec": 10,
-        "tagRangeM": 15
-      }
-    },
-    "vendors": [
-      {
-        "cost": {
-          "coins": 3000
-        },
-        "limit": 3,
-        "refreshSeconds": 86400,
-        "requiredLevel": 12,
-        "trader": "Apollo"
-      }
-    ]
-  },
-  {
-    "id": "targeted_component_trial",
-    "name": {
-      "da": "Målrettet Komponenttest",
-      "de": "Gezielte Komponentenstudie",
-      "en": "Targeted Component Trial",
-      "es": "Prueba de componente específico",
-      "fr": "Essai sur les composants ciblés",
-      "he": "ניסוי רכיבים ממוקד",
-      "hr": "Ciljano ispitivanje komponenti",
-      "it": "Prova componente mirata",
-      "ja": "ターゲティング部品試験",
-      "ko-KR": "표적 부품 시험",
-      "no": "Målrettet Komponentprøve",
-      "pl": "Ukierunkowana próba elementu",
-      "pt": "Teste de Componente Alvo",
-      "pt-BR": "Desafio de Componente Visado",
-      "ru": "Таргетированные испытания",
-      "sr": "Testiranje ciljane komponente",
-      "tr": "Hedeflenmiş Bileşen Deneyi",
-      "uk": "Випробування окремих компонентів",
-      "zh-CN": "靶向部件试验",
-      "zh-TW": "針對性元件測試"
-    },
-    "description": {
-      "da": "Selv de sejeste maskiner har deres svage punkter. Vedvarende angreb mod sårbare komponenter kunne afsløre en måde at udvikle skud på, der rammer dem, hvor det gør mest ondt. Metaforisk talt.",
-      "de": "Selbst die robustesten Maschinen haben ihre Schwachstellen. Wiederholte Schläge gegen anfällige Bauteile könnten einen Weg aufzeigen, wie man Geschosse entwickelt, die sie dort treffen, wo es am meisten wehtut. Im übertragenen Sinne.",
-      "en": "Even the toughest machines have their weak spots. Consistent strikes against vulnerable components could reveal a way to develop rounds that hit them where it hurts most. Metaphorically speaking.",
-      "es": "Hasta las máquinas más duras de roer tienen puntos débiles. Atacar repetidamente a los componentes vulnerables podría ayudarnos a desarrollar munición que les dé donde más les duele, en sentido figurado.",
-      "fr": "Même les machines les plus résistantes ont leurs points faibles. Des tirs répétés sur des composants vulnérables pourraient permettre de développer des munitions qui les frappent là où ça fait le plus mal. Au sens figuré, bien sûr.",
-      "he": "אפילו למכונות העמידות ביותר יש נקודות תורפה. פגיעות עקביות ברכיבים פגיעים עשויות לחשוף דרך לפתח קליעים שיפגעו בהן היכן שכואב להן ביותר. באופן מטפורי, כמובן.",
-      "hr": "I najtvrđi strojevi imaju svoje slabe točke. Dosljedni pogoci u ranjive komponente mogli bi otkriti način za razvoj metaka koji ih pogađaju tamo gdje ih najviše boli. Metaforički govoreći.",
-      "it": "Anche le macchine più resistenti hanno i loro punti deboli. Colpi mirati contro i componenti vulnerabili potrebbero rivelare un modo per sviluppare proiettili capaci di colpirli dove fa più male. Metaforicamente parlando.",
-      "ja": "どんなに頑丈な機械にも弱点はある。脆弱な部品に対して繰り返し攻撃を加えることで、相手の急所を的確に突く弾薬を開発するための糸口が見えてくるかもしれない。",
-      "ko-KR": "아무리 튼튼한 머신에도 약점은 있습니다. 취약한 부품을 꾸준히 타격하면 가장 아픈 곳을 노리는 탄환을 개발할 방법을 알아낼 수 있을 겁니다. 물론 비유적인 의미입니다.",
-      "no": "Selv de tøffeste maskinene har sine svakheter. Vedvarende treff mot sårbare komponenter kan avsløre en måte å utvikle ammunisjon på som treffer dem der det gjør mest vondt. Metaforisk sett.",
-      "pl": "Nawet najmocniejsze maszyny mają słabe punkty. Konsekwentne trafienia we wrażliwe elementy mogą ujawnić sposób na to, jak stworzyć pociski o największej sile rażenia. Metaforycznie rzecz biorąc.",
-      "pt": "Até as máquinas mais resistentes têm seus pontos fracos. Golpes consistentes contra componentes vulneráveis podem revelar uma forma de desenvolver projéteis que os atinjam onde mais dói. Metaforicamente falando.",
-      "pt-BR": "Até as máquinas mais fortes têm seus pontos fracos. Ataques consistentes contra componentes vulneráveis podem revelar uma forma de desenvolver rajadas que as atingem onde mais dói. Digo, metaforicamente.",
-      "ru": "Даже у самых крепких машин есть слабые места. Многократные попадания по уязвимым компонентам могут подсказать, как разработать боеприпасы, которые будут бить прямо по больному месту. Ну, в переносном смысле.",
-      "sr": "Čak i najjače mašine imaju svoje slabe tačke. Dosledni udarci na ranjive komponente mogli bi otkriti način da se razviju meci koji ih pogađaju tamo gde najviše boli. Metaforički rečeno.",
-      "tr": "En zorlu makinelerin bile zayıf noktaları vardır. Savunmasız parçalara yapılan sürekli saldırılar onları canevlerinden vuracak mermiler geliştirmek için bir yol gösterebilir. Mecazen konuşuyoruz.",
-      "uk": "Навіть найміцніші машини мають слабкі місця. Послідовні удари по вразливих компонентах допоможуть створити набої, що б’ють по найболючішому. У переносному сенсі.",
-      "zh-CN": "再坚固的机械也有弱点。持续打击脆弱部件，或许能研发出专攻要害的弹药。这只是打个比方而已。",
-      "zh-TW": "再強韌的機器都有弱點。持續打擊弱點元件，也許就能找到方法開發出一種最能打中痛處的子彈。所謂痛處只是個比喻啦。"
-    },
-    "type": "Research",
-    "rarity": "Common",
-    "stackSize": 1,
-    "imageFilename": "https://cdn.arctracker.io/items/v2/targeted_component_trial.png",
-    "updatedAt": "10/08/2026",
-    "addedIn": "2.0",
-    "mechanics": {
-      "classification": {
-        "category": "Research"
-      }
-    },
-    "research": [
-      {
-        "cost": {
-          "fireball_burner": 20
-        },
-        "level": 4,
-        "offerId": 714493913,
-        "points": 5000,
-        "requires": [
-          {
-            "questId": "targeted_component_trial"
-          }
-        ],
-        "station": "research_station"
-      }
-    ]
-  },
-  {
-    "id": "tattered_arc_lining",
-    "name": {
-      "da": "Lasket ARC-Foer",
-      "de": "Zerfetzte ARC-Fütterung",
-      "en": "Tattered ARC Lining",
-      "es": "Revestimiento ARC raído",
-      "fr": "Doublure ARC en lambeaux",
-      "he": "בטנת ARC בלויה",
-      "hr": "Poderana ARC Postava",
-      "it": "Fodera ARC sgualcita",
-      "ja": "ボロボロのARC裏地",
-      "ko-KR": "해진 아크 안감",
-      "no": "Fillete ARC-Fôr",
-      "pl": "Podarta wyściółka ARC",
-      "pt": "Revestimento ARC Esfarrapado",
-      "pt-BR": "Revestimento ARC Rasgado",
-      "ru": "Рваная подкладка ARC",
-      "sr": "Pocepana ARC Postava",
-      "tr": "Parçalanmış ARC Kaplaması",
-      "uk": "Пошарпана підкладка ARC",
-      "zh-CN": "破旧的ARC衬里",
-      "zh-TW": "破爛的ARC內襯"
-    },
-    "description": {
-      "da": "Kan genbruges til håndværksmaterialer.",
-      "de": "Kann zu Herstellungsmaterialien recycelt werden.",
-      "en": "Can be recycled into crafting materials.",
-      "es": "Se puede reciclar para obtener materiales de fabricación.",
-      "fr": "Peut être recyclé en matériaux d'artisanat.",
-      "he": "ניתן למחזר לחומרי יצירה.",
-      "hr": "Može se reciklirati u materijale za izradu.",
-      "it": "Si può riciclare in materiali da creazione.",
-      "ja": "リサイクルすると製作用素材になる。",
-      "ko-KR": "제작 재료로 재활용할 수 있습니다.",
-      "no": "Kan resirkuleres til håndverksmaterialer.",
-      "pl": "Można wykorzystać ponownie do wytworzenia materiałów.",
-      "pt": "Pode ser reciclado em materiais de fabricação.",
-      "pt-BR": "Pode ser reciclado em materiais de fabricação.",
-      "ru": "Можно переработать, чтобы получить материалы.",
-      "sr": "Može se reciklirati u materijale za izradu.",
-      "tr": "Üretim materyallerine geri dönüştürülebilir.",
-      "uk": "Можна переробити на матеріали для створення предметів.",
-      "zh-CN": "可回收为制作材料。",
-      "zh-TW": "可回收成製作材料。"
-    },
-    "type": "Recyclable",
-    "rarity": "Uncommon",
-    "foundIn": "ARC",
-    "value": 640,
-    "weightKg": 1,
-    "stackSize": 3,
-    "recyclesInto": {
-      "fabric": 12
-    },
-    "salvagesInto": {
-      "fabric": 5
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/tattered_arc_lining.png",
-    "updatedAt": "01/09/2026",
-    "_community": [
-      "foundIn"
-    ],
-    "addedIn": "base",
-    "mechanics": {
-      "classification": {
-        "category": "CraftingMaterial.Recyclable",
-        "itemType": [
-          "Misc"
-        ],
-        "theme": [
-          "ARC"
-        ]
-      }
-    }
-  },
-  {
-    "id": "tattered_clothes",
-    "name": {
-      "da": "Pjaltede Tøj",
-      "de": "Zerfetzte Kleidung",
-      "en": "Tattered Clothes",
-      "es": "Ropas raídas",
-      "fr": "Habits en lambeaux",
-      "he": "בגדים בלויים",
-      "hr": "Pocijepana odjeća",
-      "it": "Vestiti sgualciti",
-      "ja": "ボロボロの服",
-      "ko-KR": "해진 옷",
-      "no": "Fillete Klær",
-      "pl": "Podarte ubrania",
-      "pt": "Roupas Esfarrapadas",
-      "pt-BR": "Roupas Rasgadas",
-      "ru": "Рваная одежда",
-      "sr": "Pocepana odeća",
-      "tr": "Yırtık Kıyafetler",
-      "uk": "Пошарпаний одяг",
-      "zh-CN": "破旧的衣物",
-      "zh-TW": "破爛的衣服"
-    },
-    "description": {
-      "da": "Kan genbruges til stof.",
-      "de": "Kann zu Stoff recycelt werden.",
-      "en": "Can be recycled into fabric.",
-      "es": "Se puede reciclar para obtener tela.",
-      "fr": "Peut être recyclé en tissu.",
-      "he": "ניתן למחזר לאריג.",
-      "hr": "Može se reciklirati u tkaninu.",
-      "it": "Si può riciclare in stoffa.",
-      "ja": "リサイクルすると布になる。",
-      "ko-KR": "직물로 재활용할 수 있습니다.",
-      "no": "Kan resirkuleres til stoff.",
-      "pl": "Można wykorzystać ponownie do wytworzenia tkanin.",
-      "pt": "Pode ser reciclado em tecido.",
-      "pt-BR": "Pode ser reciclado em tecido.",
-      "ru": "Можно переработать, чтобы получить ткань.",
-      "sr": "Može se reciklirati u tkaninu.",
-      "tr": "Kumaşa geri dönüştürülebilir.",
-      "uk": "Можна переробити на тканину.",
-      "zh-CN": "可回收为布料。",
-      "zh-TW": "可回收成布料。"
-    },
-    "type": "Recyclable",
-    "rarity": "Uncommon",
-    "foundIn": "Residential",
-    "value": 640,
-    "weightKg": 0.8,
-    "stackSize": 3,
-    "recyclesInto": {
-      "fabric": 11
-    },
-    "salvagesInto": {
-      "fabric": 5
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/tattered_clothes.png",
-    "updatedAt": "02/24/2026",
-    "_community": [
-      "foundIn"
-    ],
-    "addedIn": "base",
-    "mechanics": {
-      "classification": {
-        "category": "CraftingMaterial.Recyclable",
-        "dropType": [
-          "Salvage.Recyclables"
-        ],
-        "itemType": [
-          "Misc"
-        ],
-        "theme": [
-          "Residential"
-        ]
-      }
-    }
   }
 ]

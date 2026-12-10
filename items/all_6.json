@@ -1,5 +1,1807 @@
 [
   {
+    "id": "kettle_amplified",
+    "name": {
+      "da": "Forstærket Kettle",
+      "de": "Verstärkter Kettle",
+      "en": "Amplified Kettle",
+      "es": "Caldero amplificado",
+      "fr": "Fondoir amplifié",
+      "he": "קטל מוגבר",
+      "hr": "Pojačani Kettle",
+      "it": "Stormo amplificato",
+      "ja": "強化版ケトル",
+      "ko-KR": "증폭된 케틀",
+      "no": "Forsterket Kettle",
+      "pl": "Wzmocniony Kociołek",
+      "pt": "Kettle Amplificado",
+      "pt-BR": "Chaleira Amplificada",
+      "ru": "Усовершенствованный Чайник",
+      "sr": "Pojačani Kettle",
+      "tr": "Güçlendirilmiş Isıtıcı",
+      "uk": "Посилений Казан",
+      "zh-CN": "增强型“水壶”",
+      "zh-TW": "增幅水壺"
+    },
+    "description": {
+      "da": "En forstærket variant af Kettle.",
+      "de": "Eine verstärkte Variante des Kettle.",
+      "en": "An amplified variant of the Kettle.",
+      "es": "Una variante amplificada del Caldero.",
+      "fr": "Une variante amplifiée du Fondoir.",
+      "he": "גרסה מוגברת של ה-Kettle.",
+      "hr": "Pojačana varijanta Kettlea.",
+      "it": "Una variante amplificata dello Stormo.",
+      "ja": "ケトルの強化版。",
+      "ko-KR": "증폭된 케틀입니다.",
+      "no": "En forsterket variant av Kettle.",
+      "pl": "Wzmocniony wariant Kociołka.",
+      "pt": "Uma variante amplificada da Kettle.",
+      "pt-BR": "Uma variante amplificada de Chaleira.",
+      "ru": "Усовершенствованная версия Чайника.",
+      "sr": "Pojačana varijanta Kettle-a.",
+      "tr": "Isıtıcı'nın güçlendirilmiş bir çeşidi.",
+      "uk": "Посилений варіант Казана.",
+      "zh-CN": "“水壶”的增强型变体。",
+      "zh-TW": "水壺的增幅版。"
+    },
+    "type": "Assault Rifle",
+    "rarity": "Legendary",
+    "value": 11200,
+    "weightKg": 7,
+    "stackSize": 1,
+    "isWeapon": true,
+    "effects": {
+      "Ammo Type": {
+        "value": "Light Ammo",
+        "da": "Ammunitionstype",
+        "de": "Munitionstyp",
+        "en": "Ammo Type",
+        "es": "Tipo de munición",
+        "fr": "Type de munitions",
+        "he": "סוג תחמושת",
+        "hr": "Vrsta streljiva",
+        "it": "Tipo di munizioni",
+        "ja": "弾薬タイプ",
+        "ko-KR": "탄약 유형",
+        "no": "Ammunisjonstype",
+        "pl": "Typ amunicji",
+        "pt": "Tipo de munição",
+        "pt-BR": "Tipo de munição",
+        "ru": "Тип патронов",
+        "sr": "Vrsta streljiva",
+        "tr": "Mermi Türü",
+        "uk": "Тип патронів",
+        "zh-CN": "弹药类型",
+        "zh-TW": "彈藥類型"
+      },
+      "ARC Armor Penetration": {
+        "value": "Very Weak",
+        "da": "ARC rustningspenetrering",
+        "de": "ARC-Panzerungsdurchdringung",
+        "en": "ARC Armor Penetration",
+        "es": "Penetración del blindaje de las ARC",
+        "fr": "Perforation du blindage ARC",
+        "he": "חדירת שריון ARC",
+        "hr": "ARC probijanje oklopa",
+        "it": "Penetrazione armature ARC",
+        "ja": "ARC装甲貫通",
+        "ko-KR": "아크 장갑판 관통력",
+        "no": "ARC rustningspenetrering",
+        "pl": "Penetracja pancerza ARC",
+        "pt": "Penetração de armadura ARC",
+        "pt-BR": "Penetração contra blindagem ARC",
+        "ru": "Пробитие брони ARC",
+        "sr": "ARC probijanje oklopa",
+        "tr": "ARC Zırh Delimi",
+        "uk": "Пробиття броні ARC",
+        "zh-CN": "ARC护甲穿透",
+        "zh-TW": "ARC裝甲穿透"
+      },
+      "Critical Hit Multiplier": {
+        "value": "2.5x",
+        "da": "Kritisk Træffer Multiplikator",
+        "de": "Kritischer-Treffer-Multiplikator",
+        "en": "Critical Hit Multiplier",
+        "es": "Multiplicador de golpe crítico",
+        "fr": "Multiplicateur de coup critique",
+        "he": "מכפיל מכה קריטית",
+        "hr": "Množitelj kritičnog pogotka",
+        "it": "Moltiplicatore colpi critici",
+        "ja": "クリティカルヒット倍率",
+        "ko-KR": "치명타 배수",
+        "no": "Kritisk treff-multiplikator",
+        "pl": "Mnożnik obrażeń krytycznych",
+        "pt": "Multiplicador de Dano Crítico",
+        "pt-BR": "Multiplicador de acerto crítico",
+        "ru": "Множитель критического урона",
+        "sr": "Množilac kritičnog pogotka",
+        "tr": "Kritik Vuruş Çarpanı",
+        "uk": "Множник критичного удару",
+        "zh-CN": "暴击系数",
+        "zh-TW": "爆擊倍率"
+      },
+      "Damage Falloff Range": {
+        "value": "130-150 m",
+        "da": "Skadesfald-afstand",
+        "de": "Schadensabfall-Reichweite",
+        "en": "Damage Falloff Range",
+        "es": "Alcance de pérdida de daño",
+        "fr": "Portée de perte de dégâts",
+        "he": "טווח דעיכת נזק",
+        "hr": "Domet opadanja štete",
+        "it": "Raggio di calo del danno",
+        "ja": "ダメージ減衰距離",
+        "ko-KR": "피해 감소 거리",
+        "no": "Skadefall-rekkevidde",
+        "pl": "Zasięg spadku obrażeń",
+        "pt": "Alcance da queda de dano",
+        "pt-BR": "Alcance da queda de dano",
+        "ru": "Дистанция спада урона",
+        "sr": "Domet opadanja štete",
+        "tr": "Hasar Azalma Menzili",
+        "uk": "Дистанція спаду шкоди",
+        "zh-CN": "伤害衰减距离",
+        "zh-TW": "傷害衰減距離"
+      },
+      "Firing Mode": {
+        "value": "Semi-Automatic",
+        "da": "Skydningstilstand",
+        "de": "Feuermodus",
+        "en": "Firing Mode",
+        "es": "Modo de disparo",
+        "fr": "Mode de tir",
+        "he": "מצב ירי",
+        "hr": "Način pucanja",
+        "it": "Modalità di fuoco",
+        "ja": "射撃モード",
+        "ko-KR": "발사 모드",
+        "no": "Skytemodus",
+        "pl": "Tryb strzału",
+        "pt": "Modo de disparo",
+        "pt-BR": "Modo de disparo",
+        "ru": "Режим стрельбы",
+        "sr": "Način pucanja",
+        "tr": "Ateş Modu",
+        "uk": "Режим стрільби",
+        "zh-CN": "射击模式",
+        "zh-TW": "射擊模式"
+      },
+      "Increased Bullet Velocity": {
+        "value": "75%",
+        "da": "Øget kuglehastighed",
+        "de": "Erhöhte Geschossgeschwindigkeit",
+        "en": "Increased Bullet Velocity",
+        "es": "Velocidad de bala aumentada",
+        "fr": "Vélocité des balles augmentée",
+        "he": "מהירות קליע מוגברת",
+        "hr": "Povećana brzina metka",
+        "it": "Velocità proiettile aumentata",
+        "ja": "弾速増加",
+        "ko-KR": "탄환 속도 증가",
+        "no": "Økt kulehastighet",
+        "pl": "Zwiększona prędkość pocisku",
+        "pt": "Velocidade de bala aumentada",
+        "pt-BR": "Aumento da Velocidade do Projétil",
+        "ru": "Увеличенная скорость пули",
+        "sr": "Povećana brzina metka",
+        "tr": "Artırılmış Mermi Hızı",
+        "uk": "Збільшена швидкість кулі",
+        "zh-CN": "子弹速度提升",
+        "zh-TW": "子彈速度提升"
+      },
+      "Reduced Reload Time": {
+        "value": "40%",
+        "da": "Reduceret genindlæsningstid",
+        "de": "Verringerte Nachladezeit",
+        "en": "Reduced Reload Time",
+        "es": "Tiempo de recarga reducido",
+        "fr": "Temps de rechargement réduit",
+        "he": "זמן טעינה מופחת",
+        "hr": "Smanjeno vrijeme punjenja",
+        "it": "Tempo di ricarica ridotto",
+        "ja": "リロード時間短縮",
+        "ko-KR": "재장전 시간 감소",
+        "no": "Redusert ladetid",
+        "pl": "Skrócony czas przeładowania",
+        "pt": "Tempo de recarga reduzido",
+        "pt-BR": "Tempo de Recarga Reduzido",
+        "ru": "Сокращённое время перезарядки",
+        "sr": "Smanjeno vrijeme punjenja",
+        "tr": "Azaltılmış yeniden doldurma süresi",
+        "uk": "Скорочений час перезаряджання",
+        "zh-CN": "装弹时间缩短",
+        "zh-TW": "降低換彈時間"
+      }
+    },
+    "recyclesInto": {
+      "amplified_fragments": 4
+    },
+    "salvagesInto": {
+      "amplified_fragments": 2
+    },
+    "upgradeCost": {
+      "amplification_module_mk_i": 1
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/kettle_amplified.png",
+    "updatedAt": "10/08/2026",
+    "addedIn": "2.0",
+    "mechanics": {
+      "classification": {
+        "category": "Firearm.AssaultRifle",
+        "itemType": [
+          "Weapon.Firearm"
+        ],
+        "questGroups": [
+          "Items.AllWeapons",
+          "Items.LightAmmoWeapon",
+          "Items.SpecificWeapon.Kettle"
+        ]
+      },
+      "weapon": {
+        "ammoItem": "light_ammo",
+        "arc": {
+          "armorMultiplier": 0.2,
+          "propagationMultiplier": 0.1
+        },
+        "base": {
+          "adsTimeSec": 0.6,
+          "burnRate": 0.001607,
+          "burstSize": 1,
+          "clipSize": 20,
+          "firePower": 40000,
+          "fireRate": 450,
+          "multiShotPattern": {
+            "fromDefault": [
+              "move",
+              "grow",
+              "minSize"
+            ],
+            "grow": 1,
+            "minSize": 0,
+            "move": 0
+          },
+          "physicalDamage": 8.5,
+          "reloadTimeSec": 4.5
+        },
+        "damageFalloff": [
+          [
+            0,
+            1.2
+          ],
+          [
+            5,
+            1.2
+          ],
+          [
+            15,
+            1.001
+          ],
+          [
+            130,
+            1.001
+          ],
+          [
+            150,
+            0.6
+          ]
+        ],
+        "dispersion": {
+          "adsDuration": 1.7,
+          "adsRecoveryMultiplier": 0.725,
+          "adsScale": 0.4,
+          "fireGain": [
+            [
+              0,
+              0.1,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              3,
+              0.1,
+              0.14,
+              0.14,
+              "cubic"
+            ],
+            [
+              5,
+              0.8,
+              0,
+              0,
+              "cubic"
+            ],
+            [
+              20,
+              0.8,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "fireMax": 2,
+          "linearRecovery": true,
+          "max": 6,
+          "min": 0.05,
+          "perStance": {
+            "crouching": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "crouchMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "falling": {
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "adsRecoveryMultiplier",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "sprinting": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "standing": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "standMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "uncontrollable": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            }
+          },
+          "popMax": 0.1,
+          "popRecoverySpeed": 0.05,
+          "recoverySpeed": 3.5,
+          "velocity": 2.5,
+          "velocityMax": 3,
+          "velocityRecovery": 6
+        },
+        "equipTimeSec": 1,
+        "headshotMultiplier": 2.5,
+        "headshotMultiplierFrom": "class",
+        "modifiers": {
+          "bulletVelocity": 16000,
+          "durabilityBurnRate": -0.3,
+          "reloadSpeed": -1
+        },
+        "projectileGravityScale": 0.8,
+        "projectileInitialSpeedMs": 350,
+        "projectileRadiusM": 0.1,
+        "qualityTier": 4,
+        "recoil": {
+          "adsGainMultiplier": 0.6,
+          "lerpSpeed": 0.4,
+          "pitch": [
+            [
+              0,
+              0,
+              2.8229413,
+              0,
+              "linear"
+            ],
+            [
+              2,
+              0.2,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              6,
+              2,
+              0.07372187,
+              0.07372336,
+              "linear"
+            ],
+            [
+              16,
+              7,
+              0.031883117,
+              0.03188288,
+              "linear"
+            ],
+            [
+              27.810873,
+              10,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "pitchProceduralRange": [
+            0,
+            0.1
+          ],
+          "recoverySpeed": 0.6,
+          "sampleCount": 25,
+          "unset": [
+            "proceduralSwingSpeed",
+            "recoveryDelay"
+          ],
+          "yaw": [
+            [
+              0,
+              0,
+              -0.009839253,
+              -0.009840206,
+              "cubic"
+            ],
+            [
+              7.903513,
+              -0.12433219,
+              -0.24865048,
+              -0.24865021,
+              "cubic"
+            ],
+            [
+              15.802044,
+              0.6794237,
+              -0.017511474,
+              -0.017511474,
+              "cubic"
+            ],
+            [
+              21.71209,
+              -0.36614072,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              27.98605,
+              0.30393875,
+              0,
+              0.14261085,
+              "cubic"
+            ]
+          ],
+          "yawProceduralRange": [
+            -0.7,
+            0.7
+          ]
+        },
+        "unequipTimeSec": 0.4
+      }
+    },
+    "modSlots": {
+      "grip": [
+        "angled_grip_i",
+        "angled_grip_ii",
+        "angled_grip_iii",
+        "horizontal_grip",
+        "vertical_grip_i",
+        "vertical_grip_ii",
+        "vertical_grip_iii"
+      ],
+      "magazine": [
+        "extended_light_mag_i",
+        "extended_light_mag_ii",
+        "extended_light_mag_iii"
+      ],
+      "muzzle": [
+        "compensator_i",
+        "compensator_ii",
+        "compensator_iii",
+        "extended_barrel_i",
+        "extended_barrel_ii",
+        "extended_barrel_iii",
+        "muzzle_brake_i",
+        "muzzle_brake_ii",
+        "muzzle_brake_iii",
+        "silencer_i",
+        "silencer_ii",
+        "silencer_iii"
+      ],
+      "stock": [
+        "kinetic_converter",
+        "lightweight_stock",
+        "padded_stock",
+        "stable_stock_i",
+        "stable_stock_ii",
+        "stable_stock_iii"
+      ]
+    },
+    "repairCost": {
+      "amplified_fragments": 7
+    },
+    "repairDurability": 0.5,
+    "upgrades": [
+      {
+        "cost": {
+          "pneumatic_actuator": 3
+        },
+        "to": "kettle_amplified_full_auto"
+      },
+      {
+        "cost": {
+          "fossilized_lightning": 3
+        },
+        "requires": [
+          {
+            "itemId": "embedded_blast_engineering"
+          }
+        ],
+        "to": "kettle_amplified_x_rounds"
+      },
+      {
+        "cost": {
+          "assessor_matrix": 3
+        },
+        "requires": [
+          {
+            "itemId": "shield_stress_testing"
+          }
+        ],
+        "to": "kettle_amplified_anti_shield"
+      }
+    ]
+  },
+  {
+    "id": "kettle_i",
+    "name": {
+      "da": "Kedel I",
+      "de": "Kettle I",
+      "en": "Kettle I",
+      "es": "Caldero I",
+      "fr": "Fondoir I",
+      "he": "קטל I",
+      "hr": "Kotlić I",
+      "it": "Stormo I",
+      "ja": "ケトル I",
+      "ko-KR": "케틀 I",
+      "no": "Kjele I",
+      "pl": "Kociołek I",
+      "pt": "Chaleira I",
+      "pt-BR": "Chaleira I",
+      "ru": "Чайник I",
+      "sr": "Čajnik I",
+      "tr": "Isıtıcı I",
+      "uk": "Казан I",
+      "zh-CN": "水壶 I",
+      "zh-TW": "水壺 I"
+    },
+    "description": {
+      "da": "Halvautomatisk stormgevær. Hurtigt og præcist, men har lav projektilhastighed og tager lang tid at genlade.",
+      "de": "Ein halbautomatisches Sturmgewehr. Es ist schnell und präzise, doch die Kugeln fliegen recht langsam und das Nachladen dauert lange.",
+      "en": "Semi-automatic assault rifle. Quick and accurate, but has low bullet velocity and takes a long time to reload.",
+      "es": "Fusil de asalto semiautomático. Es rápido y preciso, pero cuenta con una velocidad de las balas baja y se tarda mucho en recargar.",
+      "fr": "Fusil d'assaut semi-automatique. Rapide et précis, mais la vitesse de ses balles est faible et son rechargement est long.",
+      "he": "רובה סער חצי-אוטומטי. מהיר ומדויק, אך בעל מהירות קליע נמוכה ולוקח זמן רב לטעון אותו מחדש.",
+      "hr": "Poluautomatska jurišna puška. Brza i precizna, ali ima malu brzinu metka i dugo se ponovno puni.",
+      "it": "Fucile d'assalto semiautomatico. È rapido e preciso, ma ha una velocità dei proiettili ridotta e richiede molto tempo per essere ricaricato.",
+      "ja": "セミオートのアサルトライフル。素早くて正確だが弾速は遅く、リロードに時間がかかる。",
+      "ko-KR": "빠르고 정확하게 발사하지만 탄속이 느리고 재장전 시간이 오래 걸리는 반자동 돌격 소총입니다.",
+      "no": "Halvautomatisk automatgevær. Raskt og presist, men har lav kulehastighet og tar lang tid å lade om.",
+      "pl": "Szturmowy karabin samopowtarzalny. Szybki i celny, ale wystrzeliwuje pociski z małą prędkością, a przeładowywanie go zajmuje dużo czasu.",
+      "pt": "Fuzil de assalto semiautomático. Rápido e preciso, mas possui baixa velocidade de projétil e demora muito para recarregar.",
+      "pt-BR": "Fuzil de assalto semiautomático. Veloz e preciso, mas tem baixa velocidade de projétil e demora muito tempo para recarregar.",
+      "ru": "Полуавтоматическая штурмовая винтовка. Быстрая и точная, но отличается низкой скоростью пуль и требует много времени на перезарядку.",
+      "sr": "Poluautomatska jurišna puška. Brza i precizna, ali ima malu brzinu metka i dugo se puni.",
+      "tr": "Yarı otomatik taarruz tüfeği. Hızlı ve isabetlidir ancak mermi hızı düşük ve yeniden doldurma süresi uzundur.",
+      "uk": "Самозарядна штурмова гвинтівка. Має високі точність і скорострільність, але низьку швидкість кулі і повільно перезаряджається.",
+      "zh-CN": "半自动射击的突击步枪，射速快，精准度高，但子弹初速较低，且装弹时间长。",
+      "zh-TW": "半自動突擊步槍。快速而準確，但子彈速度較低且裝填時間較長。"
+    },
+    "type": "Assault Rifle",
+    "rarity": "Common",
+    "value": 840,
+    "weightKg": 7,
+    "stackSize": 1,
+    "isWeapon": true,
+    "effects": {
+      "Ammo Type": {
+        "value": "Light Ammo",
+        "da": "Ammunitionstype",
+        "de": "Munitionstyp",
+        "en": "Ammo Type",
+        "es": "Tipo de munición",
+        "fr": "Type de munitions",
+        "he": "סוג תחמושת",
+        "hr": "Vrsta streljiva",
+        "it": "Tipo di munizioni",
+        "ja": "弾薬タイプ",
+        "ko-KR": "탄약 유형",
+        "no": "Ammunisjonstype",
+        "pl": "Typ amunicji",
+        "pt": "Tipo de munição",
+        "pt-BR": "Tipo de munição",
+        "ru": "Тип патронов",
+        "sr": "Vrsta municije",
+        "tr": "Mermi Tipi",
+        "uk": "Тип патронів",
+        "zh-CN": "弹药类型",
+        "zh-TW": "彈藥類型"
+      },
+      "ARC Armor Penetration": {
+        "value": "Very Weak",
+        "da": "ARC-rustningspenetration",
+        "de": "ARC-Panzerungsdurchdringung",
+        "en": "ARC Armor Penetration",
+        "es": "Penetración de armadura ARC",
+        "fr": "Pénétration d'armure ARC",
+        "he": "חדירת שריון ARC",
+        "hr": "ARC probijanje oklopa",
+        "it": "Penetrazione armature ARC",
+        "ja": "ARC装甲貫通",
+        "ko-KR": "아크 장갑판 관통력",
+        "no": "ARC-rustningspenetrasjon",
+        "pl": "Przebicie pancerza ARC",
+        "pt": "Penetração de armadura ARC",
+        "pt-BR": "Penetração contra blindagem ARC",
+        "ru": "Бронепробитие ARC",
+        "sr": "ARC probijanje oklopa",
+        "tr": "ARC Zırh Delme",
+        "uk": "Бронепробиття ARC",
+        "zh-CN": "ARC 护甲穿透",
+        "zh-TW": "ARC 護甲穿透"
+      },
+      "Critical Hit Multiplier": {
+        "value": "2.5x",
+        "da": "Kritisk Træffer Multiplikator",
+        "de": "Kritischer-Treffer-Multiplikator",
+        "en": "Critical Hit Multiplier",
+        "es": "Multiplicador de golpe crítico",
+        "fr": "Multiplicateur de coup critique",
+        "he": "מכפיל מכה קריטית",
+        "hr": "Množitelj kritičnog pogotka",
+        "it": "Moltiplicatore colpi critici",
+        "ja": "クリティカルヒット倍率",
+        "ko-KR": "치명타 배수",
+        "no": "Kritisk treff-multiplikator",
+        "pl": "Mnożnik obrażeń krytycznych",
+        "pt": "Multiplicador de Dano Crítico",
+        "pt-BR": "Multiplicador de acerto crítico",
+        "ru": "Множитель критического урона",
+        "sr": "Množilac kritičnog pogotka",
+        "tr": "Kritik Vuruş Çarpanı",
+        "uk": "Множник критичного удару",
+        "zh-CN": "暴击系数",
+        "zh-TW": "爆擊倍率"
+      },
+      "Damage Falloff Range": {
+        "value": "130-150 m",
+        "da": "Skadesfald-afstand",
+        "de": "Schadensabfall-Reichweite",
+        "en": "Damage Falloff Range",
+        "es": "Alcance de pérdida de daño",
+        "fr": "Portée de perte de dégâts",
+        "he": "טווח דעיכת נזק",
+        "hr": "Domet opadanja štete",
+        "it": "Raggio di calo del danno",
+        "ja": "ダメージ減衰距離",
+        "ko-KR": "피해 감소 거리",
+        "no": "Skadefall-rekkevidde",
+        "pl": "Zasięg spadku obrażeń",
+        "pt": "Alcance da queda de dano",
+        "pt-BR": "Alcance da queda de dano",
+        "ru": "Дистанция спада урона",
+        "sr": "Domet opadanja štete",
+        "tr": "Hasar Azalma Menzili",
+        "uk": "Дистанція спаду шкоди",
+        "zh-CN": "伤害衰减距离",
+        "zh-TW": "傷害衰減距離"
+      },
+      "Durability": {
+        "value": "100/100",
+        "da": "Holdbarhed",
+        "de": "Haltbarkeit",
+        "en": "Durability",
+        "es": "Durabilidad",
+        "fr": "Durabilité",
+        "he": "עמידות",
+        "hr": "Izdržljivost",
+        "it": "Tenuta",
+        "ja": "耐久性",
+        "ko-KR": "내구도",
+        "no": "Holdbarhet",
+        "pl": "Wytrzymałość",
+        "pt": "Durabilidade",
+        "pt-BR": "Durabilidade",
+        "ru": "Прочность",
+        "sr": "Izdržljivost",
+        "tr": "Dayanıklılık",
+        "uk": "Міцність",
+        "zh-CN": "耐久度",
+        "zh-TW": "耐久度"
+      },
+      "Firing Mode": {
+        "value": "Semi-Automatic",
+        "da": "Skydningstilstand",
+        "de": "Feuermodus",
+        "en": "Firing Mode",
+        "es": "Modo de disparo",
+        "fr": "Mode de tir",
+        "he": "מצב ירי",
+        "hr": "Način pucanja",
+        "it": "Modalità di fuoco",
+        "ja": "射撃モード",
+        "ko-KR": "발사 모드",
+        "no": "Skyttemodus",
+        "pl": "Tryb ognia",
+        "pt": "Modo de disparo",
+        "pt-BR": "Modo de disparo",
+        "ru": "Режим стрельбы",
+        "sr": "Režim paljbe",
+        "tr": "Atış Modu",
+        "uk": "Режим стрільби",
+        "zh-CN": "射击模式",
+        "zh-TW": "射擊模式"
+      },
+      "Magazine Size": {
+        "value": 20,
+        "da": "Magasinstørrelse",
+        "de": "Magazingröße",
+        "en": "Magazine Size",
+        "es": "Tamaño del cargador",
+        "fr": "Taille du chargeur",
+        "he": "גודל מחסנית",
+        "hr": "Veličina spremnika",
+        "it": "Capacità caricatore",
+        "ja": "マガジンサイズ",
+        "ko-KR": "탄창 크기",
+        "no": "Magasinstørrelse",
+        "pl": "Pojemność magazynka",
+        "pt": "Tamanho do carregador",
+        "pt-BR": "Tamanho do Pente",
+        "ru": "Размер магазина",
+        "sr": "Veličina okvira",
+        "tr": "Şarjör Boyutu",
+        "uk": "Розмір магазину",
+        "zh-CN": "弹匣容量",
+        "zh-TW": "彈匣容量"
+      }
+    },
+    "craftBench": [
+      "weapon_bench",
+      "workbench"
+    ],
+    "stationLevelRequired": 1,
+    "recipe": {
+      "metal_parts": 6,
+      "rubber_parts": 8
+    },
+    "recyclesInto": {
+      "metal_parts": 3,
+      "rubber_parts": 2
+    },
+    "salvagesInto": {
+      "metal_parts": 3
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/kettle_i.png",
+    "updatedAt": "03/17/2026",
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Firearm.AssaultRifle",
+        "dropType": [
+          "Equipment.Weapon.Firearm.LightAmmo"
+        ],
+        "itemType": [
+          "Weapon.Firearm"
+        ],
+        "questGroups": [
+          "Items.AllWeapons",
+          "Items.LightAmmoWeapon",
+          "Items.SpecificWeapon.Kettle"
+        ]
+      },
+      "weapon": {
+        "ammoItem": "light_ammo",
+        "arc": {
+          "armorMultiplier": 0.2,
+          "propagationMultiplier": 0.1
+        },
+        "base": {
+          "adsTimeSec": 0.6,
+          "burnRate": 0.001607,
+          "burstSize": 1,
+          "clipSize": 20,
+          "firePower": 40000,
+          "fireRate": 450,
+          "multiShotPattern": {
+            "fromDefault": [
+              "move",
+              "grow",
+              "minSize"
+            ],
+            "grow": 1,
+            "minSize": 0,
+            "move": 0
+          },
+          "physicalDamage": 8.5,
+          "reloadTimeSec": 4.5
+        },
+        "damageFalloff": [
+          [
+            0,
+            1.2
+          ],
+          [
+            5,
+            1.2
+          ],
+          [
+            15,
+            1.001
+          ],
+          [
+            130,
+            1.001
+          ],
+          [
+            150,
+            0.6
+          ]
+        ],
+        "dispersion": {
+          "adsDuration": 1.7,
+          "adsRecoveryMultiplier": 0.725,
+          "adsScale": 0.4,
+          "fireGain": [
+            [
+              0,
+              0.1,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              3,
+              0.1,
+              0.14,
+              0.14,
+              "cubic"
+            ],
+            [
+              5,
+              0.8,
+              0,
+              0,
+              "cubic"
+            ],
+            [
+              20,
+              0.8,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "fireMax": 2,
+          "linearRecovery": true,
+          "max": 6,
+          "min": 0.05,
+          "perStance": {
+            "crouching": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "crouchMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "falling": {
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "adsRecoveryMultiplier",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "sprinting": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "standing": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "standMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "uncontrollable": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            }
+          },
+          "popMax": 0.1,
+          "popRecoverySpeed": 0.05,
+          "recoverySpeed": 3.5,
+          "velocity": 2.5,
+          "velocityMax": 3,
+          "velocityRecovery": 6
+        },
+        "equipTimeSec": 1,
+        "headshotMultiplier": 2.5,
+        "modifiers": {
+          "bulletVelocity": -8000,
+          "durabilityBurnRate": 0,
+          "reloadSpeed": 0.5
+        },
+        "projectileGravityScale": 0.8,
+        "projectileInitialSpeedMs": 350,
+        "projectileRadiusM": 0.1,
+        "recoil": {
+          "adsGainMultiplier": 0.6,
+          "lerpSpeed": 0.4,
+          "pitch": [
+            [
+              0,
+              0,
+              2.8229413,
+              0,
+              "linear"
+            ],
+            [
+              2,
+              0.2,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              6,
+              2,
+              0.07372187,
+              0.07372336,
+              "linear"
+            ],
+            [
+              16,
+              7,
+              0.031883117,
+              0.03188288,
+              "linear"
+            ],
+            [
+              27.810873,
+              10,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "pitchProceduralRange": [
+            0,
+            0.1
+          ],
+          "recoverySpeed": 0.6,
+          "sampleCount": 25,
+          "unset": [
+            "proceduralSwingSpeed",
+            "recoveryDelay"
+          ],
+          "yaw": [
+            [
+              0,
+              0,
+              -0.009839253,
+              -0.009840206,
+              "cubic"
+            ],
+            [
+              7.903513,
+              -0.12433219,
+              -0.24865048,
+              -0.24865021,
+              "cubic"
+            ],
+            [
+              15.802044,
+              0.6794237,
+              -0.017511474,
+              -0.017511474,
+              "cubic"
+            ],
+            [
+              21.71209,
+              -0.36614072,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              27.98605,
+              0.30393875,
+              0,
+              0.14261085,
+              "cubic"
+            ]
+          ],
+          "yawProceduralRange": [
+            -0.7,
+            0.7
+          ]
+        },
+        "statBarOffsets": {
+          "range": -5
+        },
+        "tier": 1,
+        "unequipTimeSec": 0.4
+      }
+    },
+    "modSlots": {
+      "grip": [
+        "angled_grip_i",
+        "angled_grip_ii",
+        "angled_grip_iii",
+        "horizontal_grip",
+        "vertical_grip_i",
+        "vertical_grip_ii",
+        "vertical_grip_iii"
+      ],
+      "magazine": [
+        "extended_light_mag_i",
+        "extended_light_mag_ii",
+        "extended_light_mag_iii"
+      ],
+      "muzzle": [
+        "compensator_i",
+        "compensator_ii",
+        "compensator_iii",
+        "extended_barrel_i",
+        "extended_barrel_ii",
+        "extended_barrel_iii",
+        "muzzle_brake_i",
+        "muzzle_brake_ii",
+        "muzzle_brake_iii",
+        "silencer_i",
+        "silencer_ii",
+        "silencer_iii"
+      ],
+      "stock": [
+        "kinetic_converter",
+        "lightweight_stock",
+        "padded_stock",
+        "stable_stock_i",
+        "stable_stock_ii",
+        "stable_stock_iii"
+      ]
+    },
+    "repairCost": {
+      "metal_parts": 3,
+      "rubber_parts": 2
+    },
+    "repairDurability": 0.5,
+    "upgrades": [
+      {
+        "cost": {
+          "metal_parts": 8,
+          "plastic_parts": 10
+        },
+        "to": "kettle_ii"
+      }
+    ],
+    "upgradesTo": "kettle_ii",
+    "vendors": [
+      {
+        "cost": {
+          "coins": 2520
+        },
+        "trader": "Tian Wen"
+      }
+    ]
+  },
+  {
+    "id": "kettle_ii",
+    "name": {
+      "da": "Kedel II",
+      "de": "Kettle II",
+      "en": "Kettle II",
+      "es": "Caldero II",
+      "fr": "Fondoir II",
+      "he": "קטל II",
+      "hr": "Kotlić II",
+      "it": "Stormo II",
+      "ja": "ケトル II",
+      "ko-KR": "케틀 II",
+      "no": "Kjele II",
+      "pl": "Kociołek II",
+      "pt": "Chaleira II",
+      "pt-BR": "Chaleira II",
+      "ru": "Чайник II",
+      "sr": "Čajnik II",
+      "tr": "Isıtıcı II",
+      "uk": "Казан II",
+      "zh-CN": "水壶 II",
+      "zh-TW": "水壺 II"
+    },
+    "description": {
+      "da": "Halvautomatisk stormgevær. Hurtigt og præcist, men har lav projektilhastighed og tager lang tid at genlade.",
+      "de": "Ein halbautomatisches Sturmgewehr. Es ist schnell und präzise, doch die Kugeln fliegen recht langsam und das Nachladen dauert lange.",
+      "en": "Semi-automatic assault rifle. Quick and accurate, but has low bullet velocity and takes a long time to reload.",
+      "es": "Fusil de asalto semiautomático. Es rápido y preciso, pero cuenta con una velocidad de las balas baja y se tarda mucho en recargar.",
+      "fr": "Fusil d'assaut semi-automatique. Rapide et précis, mais la vitesse de ses balles est faible et son rechargement est long.",
+      "he": "רובה סער חצי-אוטומטי. מהיר ומדויק, אך בעל מהירות קליע נמוכה ולוקח זמן רב לטעון אותו מחדש.",
+      "hr": "Poluautomatska jurišna puška. Brza i precizna, ali ima malu brzinu metka i dugo se ponovno puni.",
+      "it": "Fucile d'assalto semiautomatico. È rapido e preciso, ma ha una velocità dei proiettili ridotta e richiede molto tempo per essere ricaricato.",
+      "ja": "セミオートのアサルトライフル。素早くて正確だが弾速は遅く、リロードに時間がかかる。",
+      "ko-KR": "빠르고 정확하게 발사하지만 탄속이 느리고 재장전 시간이 오래 걸리는 반자동 돌격 소총입니다.",
+      "no": "Halvautomatisk automatgevær. Raskt og presist, men har lav kulehastighet og tar lang tid å lade om.",
+      "pl": "Szturmowy karabin samopowtarzalny. Szybki i celny, ale wystrzeliwuje pociski z małą prędkością, a przeładowywanie go zajmuje dużo czasu.",
+      "pt": "Fuzil de assalto semiautomático. Rápido e preciso, mas possui baixa velocidade de projétil e demora muito para recarregar.",
+      "pt-BR": "Fuzil de assalto semiautomático. Veloz e preciso, mas tem baixa velocidade de projétil e demora muito tempo para recarregar.",
+      "ru": "Полуавтоматическая штурмовая винтовка. Быстрая и точная, но отличается низкой скоростью пуль и требует много времени на перезарядку.",
+      "sr": "Poluautomatska jurišna puška. Brza i precizna, ali ima malu brzinu metka i dugo se puni.",
+      "tr": "Yarı otomatik taarruz tüfeği. Hızlı ve isabetlidir ancak mermi hızı düşük ve yeniden doldurma süresi uzundur.",
+      "uk": "Самозарядна штурмова гвинтівка. Має високі точність і скорострільність, але низьку швидкість кулі і повільно перезаряджається.",
+      "zh-CN": "半自动射击的突击步枪，射速快，精准度高，但子弹初速较低，且装弹时间长。",
+      "zh-TW": "半自動突擊步槍。快速而準確，但子彈速度較低且裝填時間較長。"
+    },
+    "type": "Assault Rifle",
+    "rarity": "Common",
+    "value": 2000,
+    "weightKg": 7,
+    "stackSize": 1,
+    "isWeapon": true,
+    "effects": {
+      "Ammo Type": {
+        "value": "Light Ammo",
+        "da": "Ammunitionstype",
+        "de": "Munitionstyp",
+        "en": "Ammo Type",
+        "es": "Tipo de munición",
+        "fr": "Type de munitions",
+        "he": "סוג תחמושת",
+        "hr": "Vrsta streljiva",
+        "it": "Tipo di munizioni",
+        "ja": "弾薬タイプ",
+        "ko-KR": "탄약 유형",
+        "no": "Ammunisjonstype",
+        "pl": "Typ amunicji",
+        "pt": "Tipo de munição",
+        "pt-BR": "Tipo de munição",
+        "ru": "Тип патронов",
+        "sr": "Vrsta streljiva",
+        "tr": "Mermi Türü",
+        "uk": "Тип патронів",
+        "zh-CN": "弹药类型",
+        "zh-TW": "彈藥類型"
+      },
+      "ARC Armor Penetration": {
+        "value": "Very Weak",
+        "da": "ARC rustningspenetrering",
+        "de": "ARC-Panzerungsdurchdringung",
+        "en": "ARC Armor Penetration",
+        "es": "Penetración del blindaje de las ARC",
+        "fr": "Perforation du blindage ARC",
+        "he": "חדירת שריון ARC",
+        "hr": "ARC probijanje oklopa",
+        "it": "Penetrazione armature ARC",
+        "ja": "ARC装甲貫通",
+        "ko-KR": "아크 장갑판 관통력",
+        "no": "ARC rustningspenetrering",
+        "pl": "Penetracja pancerza ARC",
+        "pt": "Penetração de armadura ARC",
+        "pt-BR": "Penetração contra blindagem ARC",
+        "ru": "Пробитие брони ARC",
+        "sr": "ARC probijanje oklopa",
+        "tr": "ARC Zırh Delimi",
+        "uk": "Пробиття броні ARC",
+        "zh-CN": "ARC护甲穿透",
+        "zh-TW": "ARC裝甲穿透"
+      },
+      "Critical Hit Multiplier": {
+        "value": "2.5x",
+        "da": "Kritisk Træffer Multiplikator",
+        "de": "Kritischer-Treffer-Multiplikator",
+        "en": "Critical Hit Multiplier",
+        "es": "Multiplicador de golpe crítico",
+        "fr": "Multiplicateur de coup critique",
+        "he": "מכפיל מכה קריטית",
+        "hr": "Množitelj kritičnog pogotka",
+        "it": "Moltiplicatore colpi critici",
+        "ja": "クリティカルヒット倍率",
+        "ko-KR": "치명타 배수",
+        "no": "Kritisk treff-multiplikator",
+        "pl": "Mnożnik obrażeń krytycznych",
+        "pt": "Multiplicador de Dano Crítico",
+        "pt-BR": "Multiplicador de acerto crítico",
+        "ru": "Множитель критического урона",
+        "sr": "Množilac kritičnog pogotka",
+        "tr": "Kritik Vuruş Çarpanı",
+        "uk": "Множник критичного удару",
+        "zh-CN": "暴击系数",
+        "zh-TW": "爆擊倍率"
+      },
+      "Damage Falloff Range": {
+        "value": "130-150 m",
+        "da": "Skadesfald-afstand",
+        "de": "Schadensabfall-Reichweite",
+        "en": "Damage Falloff Range",
+        "es": "Alcance de pérdida de daño",
+        "fr": "Portée de perte de dégâts",
+        "he": "טווח דעיכת נזק",
+        "hr": "Domet opadanja štete",
+        "it": "Raggio di calo del danno",
+        "ja": "ダメージ減衰距離",
+        "ko-KR": "피해 감소 거리",
+        "no": "Skadefall-rekkevidde",
+        "pl": "Zasięg spadku obrażeń",
+        "pt": "Alcance da queda de dano",
+        "pt-BR": "Alcance da queda de dano",
+        "ru": "Дистанция спада урона",
+        "sr": "Domet opadanja štete",
+        "tr": "Hasar Azalma Menzili",
+        "uk": "Дистанція спаду шкоди",
+        "zh-CN": "伤害衰减距离",
+        "zh-TW": "傷害衰減距離"
+      },
+      "Firing Mode": {
+        "value": "Semi-Automatic",
+        "da": "Skydningstilstand",
+        "de": "Feuermodus",
+        "en": "Firing Mode",
+        "es": "Modo de disparo",
+        "fr": "Mode de tir",
+        "he": "מצב ירי",
+        "hr": "Način pucanja",
+        "it": "Modalità di fuoco",
+        "ja": "射撃モード",
+        "ko-KR": "발사 모드",
+        "no": "Skytemodus",
+        "pl": "Tryb strzału",
+        "pt": "Modo de disparo",
+        "pt-BR": "Modo de disparo",
+        "ru": "Режим стрельбы",
+        "sr": "Način pucanja",
+        "tr": "Ateş Modu",
+        "uk": "Режим стрільби",
+        "zh-CN": "射击模式",
+        "zh-TW": "射擊模式"
+      },
+      "Increased Bullet Velocity": {
+        "value": "25%",
+        "da": "Øget kuglehastighed",
+        "de": "Erhöhte Geschossgeschwindigkeit",
+        "en": "Increased Bullet Velocity",
+        "es": "Velocidad de bala aumentada",
+        "fr": "Vélocité des balles augmentée",
+        "he": "מהירות קליע מוגברת",
+        "hr": "Povećana brzina metka",
+        "it": "Velocità proiettile aumentata",
+        "ja": "弾速増加",
+        "ko-KR": "탄환 속도 증가",
+        "no": "Økt kulehastighet",
+        "pl": "Zwiększona prędkość pocisku",
+        "pt": "Velocidade de bala aumentada",
+        "pt-BR": "Aumento da Velocidade do Projétil",
+        "ru": "Увеличенная скорость пули",
+        "sr": "Povećana brzina metka",
+        "tr": "Artırılmış Mermi Hızı",
+        "uk": "Збільшена швидкість кулі",
+        "zh-CN": "子弹速度提升",
+        "zh-TW": "子彈速度提升"
+      },
+      "Reduced Reload Time": {
+        "value": "13%",
+        "da": "Reduceret genindlæsningstid",
+        "de": "Verringerte Nachladezeit",
+        "en": "Reduced Reload Time",
+        "es": "Tiempo de recarga reducido",
+        "fr": "Temps de rechargement réduit",
+        "he": "זמן טעינה מופחת",
+        "hr": "Smanjeno vrijeme punjenja",
+        "it": "Tempo di ricarica ridotto",
+        "ja": "リロード時間短縮",
+        "ko-KR": "재장전 시간 감소",
+        "no": "Redusert ladetid",
+        "pl": "Skrócony czas przeładowania",
+        "pt": "Tempo de recarga reduzido",
+        "pt-BR": "Tempo de Recarga Reduzido",
+        "ru": "Сокращённое время перезарядки",
+        "sr": "Smanjeno vrijeme punjenja",
+        "tr": "Azaltılmış yeniden doldurma süresi",
+        "uk": "Скорочений час перезаряджання",
+        "zh-CN": "装弹时间缩短",
+        "zh-TW": "降低換彈時間"
+      }
+    },
+    "craftBench": "weapon_bench",
+    "recyclesInto": {
+      "metal_parts": 6,
+      "rubber_parts": 6
+    },
+    "salvagesInto": {
+      "metal_parts": 6
+    },
+    "upgradeCost": {
+      "metal_parts": 8,
+      "plastic_parts": 10
+    },
+    "imageFilename": "https://cdn.arctracker.io/items/v2/kettle_ii.png",
+    "updatedAt": "03/17/2026",
+    "addedIn": "base",
+    "mechanics": {
+      "classification": {
+        "category": "Firearm.AssaultRifle",
+        "dropType": [
+          "Equipment.Weapon.Firearm.LightAmmo"
+        ],
+        "itemType": [
+          "Weapon.Firearm"
+        ],
+        "questGroups": [
+          "Items.AllWeapons",
+          "Items.LightAmmoWeapon",
+          "Items.SpecificWeapon.Kettle"
+        ]
+      },
+      "weapon": {
+        "ammoItem": "light_ammo",
+        "arc": {
+          "armorMultiplier": 0.2,
+          "propagationMultiplier": 0.1
+        },
+        "base": {
+          "adsTimeSec": 0.6,
+          "burnRate": 0.001607,
+          "burstSize": 1,
+          "clipSize": 20,
+          "firePower": 40000,
+          "fireRate": 450,
+          "multiShotPattern": {
+            "fromDefault": [
+              "move",
+              "grow",
+              "minSize"
+            ],
+            "grow": 1,
+            "minSize": 0,
+            "move": 0
+          },
+          "physicalDamage": 8.5,
+          "reloadTimeSec": 4.5
+        },
+        "damageFalloff": [
+          [
+            0,
+            1.2
+          ],
+          [
+            5,
+            1.2
+          ],
+          [
+            15,
+            1.001
+          ],
+          [
+            130,
+            1.001
+          ],
+          [
+            150,
+            0.6
+          ]
+        ],
+        "dispersion": {
+          "adsDuration": 1.7,
+          "adsRecoveryMultiplier": 0.725,
+          "adsScale": 0.4,
+          "fireGain": [
+            [
+              0,
+              0.1,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              3,
+              0.1,
+              0.14,
+              0.14,
+              "cubic"
+            ],
+            [
+              5,
+              0.8,
+              0,
+              0,
+              "cubic"
+            ],
+            [
+              20,
+              0.8,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "fireMax": 2,
+          "linearRecovery": true,
+          "max": 6,
+          "min": 0.05,
+          "perStance": {
+            "crouching": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "crouchMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.7,
+              "adsRecoveryMultiplier": 0.625,
+              "adsScale": 0.1,
+              "dispersion": 1.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "falling": {
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "adsRecoveryMultiplier",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "sprinting": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            },
+            "standing": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed"
+              ]
+            },
+            "standMoving": {
+              "adsDuration": 1.7,
+              "adsFireDispersionMultiplier": 0.8,
+              "adsRecoveryMultiplier": 0.725,
+              "adsScale": 0.1,
+              "dispersion": 2.5,
+              "overrideAdsDispersion": true,
+              "recoverySpeed": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed"
+              ]
+            },
+            "uncontrollable": {
+              "adsRecoveryMultiplier": 0.725,
+              "dispersion": 3,
+              "unset": [
+                "fireDispersionMultiplier",
+                "overrideRecoverySpeed",
+                "recoverySpeed",
+                "overrideAdsDispersion",
+                "adsScale",
+                "adsDuration",
+                "adsFireDispersionMultiplier"
+              ]
+            }
+          },
+          "popMax": 0.1,
+          "popRecoverySpeed": 0.05,
+          "recoverySpeed": 3.5,
+          "velocity": 2.5,
+          "velocityMax": 3,
+          "velocityRecovery": 6
+        },
+        "equipTimeSec": 1,
+        "headshotMultiplier": 2.5,
+        "modifiers": {
+          "bulletVelocity": 0,
+          "durabilityBurnRate": -0.1,
+          "reloadSpeed": 0
+        },
+        "projectileGravityScale": 0.8,
+        "projectileInitialSpeedMs": 350,
+        "projectileRadiusM": 0.1,
+        "recoil": {
+          "adsGainMultiplier": 0.6,
+          "lerpSpeed": 0.4,
+          "pitch": [
+            [
+              0,
+              0,
+              2.8229413,
+              0,
+              "linear"
+            ],
+            [
+              2,
+              0.2,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              6,
+              2,
+              0.07372187,
+              0.07372336,
+              "linear"
+            ],
+            [
+              16,
+              7,
+              0.031883117,
+              0.03188288,
+              "linear"
+            ],
+            [
+              27.810873,
+              10,
+              0,
+              0,
+              "linear"
+            ]
+          ],
+          "pitchProceduralRange": [
+            0,
+            0.1
+          ],
+          "recoverySpeed": 0.6,
+          "sampleCount": 25,
+          "unset": [
+            "proceduralSwingSpeed",
+            "recoveryDelay"
+          ],
+          "yaw": [
+            [
+              0,
+              0,
+              -0.009839253,
+              -0.009840206,
+              "cubic"
+            ],
+            [
+              7.903513,
+              -0.12433219,
+              -0.24865048,
+              -0.24865021,
+              "cubic"
+            ],
+            [
+              15.802044,
+              0.6794237,
+              -0.017511474,
+              -0.017511474,
+              "cubic"
+            ],
+            [
+              21.71209,
+              -0.36614072,
+              0,
+              0,
+              "linear"
+            ],
+            [
+              27.98605,
+              0.30393875,
+              0,
+              0.14261085,
+              "cubic"
+            ]
+          ],
+          "yawProceduralRange": [
+            -0.7,
+            0.7
+          ]
+        },
+        "tier": 2,
+        "unequipTimeSec": 0.4
+      }
+    },
+    "modSlots": {
+      "grip": [
+        "angled_grip_i",
+        "angled_grip_ii",
+        "angled_grip_iii",
+        "horizontal_grip",
+        "vertical_grip_i",
+        "vertical_grip_ii",
+        "vertical_grip_iii"
+      ],
+      "magazine": [
+        "extended_light_mag_i",
+        "extended_light_mag_ii",
+        "extended_light_mag_iii"
+      ],
+      "muzzle": [
+        "compensator_i",
+        "compensator_ii",
+        "compensator_iii",
+        "extended_barrel_i",
+        "extended_barrel_ii",
+        "extended_barrel_iii",
+        "muzzle_brake_i",
+        "muzzle_brake_ii",
+        "muzzle_brake_iii",
+        "silencer_i",
+        "silencer_ii",
+        "silencer_iii"
+      ],
+      "stock": [
+        "kinetic_converter",
+        "lightweight_stock",
+        "padded_stock",
+        "stable_stock_i",
+        "stable_stock_ii",
+        "stable_stock_iii"
+      ]
+    },
+    "repairCost": {
+      "metal_parts": 6,
+      "rubber_parts": 6
+    },
+    "repairDurability": 0.5,
+    "upgrades": [
+      {
+        "cost": {
+          "metal_parts": 10,
+          "simple_gun_parts": 1
+        },
+        "to": "kettle_iii"
+      }
+    ],
+    "upgradesTo": "kettle_iii"
+  },
+  {
     "id": "kettle_iii",
     "name": {
       "da": "Kedel III",
@@ -6477,13 +8279,25 @@
     "id": "malocchio",
     "name": {
       "da": "Malocchio",
+      "de": "Malocchio",
       "en": "Malocchio",
+      "es": "Malocchio",
+      "fr": "Malocchio",
       "he": "מלוקיו",
       "hr": "Malocchio",
+      "it": "Malocchio",
+      "ja": "マロッキオ",
+      "ko-KR": "말로키오",
       "no": "Malocchio",
+      "pl": "Malocchio",
       "pt": "Malocchio",
+      "pt-BR": "Malocchio",
+      "ru": "Дурной глаз",
       "sr": "Malocchio",
-      "uk": "Мальоккйо"
+      "tr": "Malocchio",
+      "uk": "Лихе око",
+      "zh-CN": "邪眼",
+      "zh-TW": "邪眼"
     },
     "type": "Stencil",
     "rarity": "Epic",
@@ -13176,1189 +14990,6 @@
           }
         ],
         "to": "osprey_amplified_tracker_rounds_straight_bolt"
-      }
-    ]
-  },
-  {
-    "id": "osprey_amplified",
-    "name": {
-      "da": "Forstærket Osprey",
-      "de": "Verstärkter Osprey",
-      "en": "Amplified Osprey",
-      "es": "Halieto amplificado",
-      "fr": "Balbuzard amplifié",
-      "he": "Osprey מוגבר",
-      "hr": "Pojačani Osprey",
-      "it": "Falco pescatore amplificato",
-      "ja": "強化版オスプレー",
-      "ko-KR": "증폭된 오스프레이",
-      "no": "Forsterket Osprey",
-      "pl": "Wzmocniony Rybołów",
-      "pt": "Osprey Amplificada",
-      "pt-BR": "Osprey Amplificada",
-      "ru": "Усовершенствованный Ястреб",
-      "sr": "Pojačani Osprey",
-      "tr": "Güçlendirilmiş Kartal",
-      "uk": "Посилений Оспрей",
-      "zh-CN": "增强型“鱼鹰”",
-      "zh-TW": "增幅魚鷹"
-    },
-    "description": {
-      "da": "En forstærket variant af Osprey.",
-      "de": "Eine verstärkte Variante des Osprey.",
-      "en": "An amplified variant of the Osprey.",
-      "es": "Una variante amplificada del Halieto.",
-      "fr": "Une variante amplifiée du Balbuzard.",
-      "he": "גרסה מוגברת של ה-Osprey.",
-      "hr": "Pojačana varijanta Ospreya.",
-      "it": "Una variante amplificata del Falco pescatore.",
-      "ja": "オスプレーの強化版。",
-      "ko-KR": "증폭된 오스프레이입니다.",
-      "no": "En forsterket variant av Osprey.",
-      "pl": "Wzmocniony wariant Rybołowa.",
-      "pt": "Uma variante amplificada da Osprey.",
-      "pt-BR": "Uma variante amplificada de Osprey.",
-      "ru": "Усовершенствованная версия Ястреба.",
-      "sr": "Pojačana varijanta Osprey-a.",
-      "tr": "Kartal'ın güçlendirilmiş bir çeşidi.",
-      "uk": "Посилений варіант Оспрея.",
-      "zh-CN": "“鱼鹰”的增强型变体。",
-      "zh-TW": "魚鷹的增幅版。"
-    },
-    "type": "Sniper Rifle",
-    "rarity": "Legendary",
-    "value": 20800,
-    "weightKg": 7,
-    "stackSize": 1,
-    "isWeapon": true,
-    "effects": {
-      "Ammo Type": {
-        "value": "Medium Ammo",
-        "da": "Ammunitionstype",
-        "de": "Munitionstyp",
-        "en": "Ammo Type",
-        "es": "Tipo de munición",
-        "fr": "Type de munitions",
-        "he": "סוג תחמושת",
-        "hr": "Vrsta streljiva",
-        "it": "Tipo di munizioni",
-        "ja": "弾薬タイプ",
-        "ko-KR": "탄약 유형",
-        "no": "Ammunisjonstype",
-        "pl": "Typ amunicji",
-        "pt": "Tipo de munição",
-        "pt-BR": "Tipo de munição",
-        "ru": "Тип патронов",
-        "sr": "Vrsta streljiva",
-        "tr": "Mermi Türü",
-        "uk": "Тип патронів",
-        "zh-CN": "弹药类型",
-        "zh-TW": "彈藥類型"
-      },
-      "ARC Armor Penetration": {
-        "value": "Moderate",
-        "da": "ARC rustningspenetrering",
-        "de": "ARC-Panzerungsdurchdringung",
-        "en": "ARC Armor Penetration",
-        "es": "Penetración del blindaje de las ARC",
-        "fr": "Perforation du blindage ARC",
-        "he": "חדירת שריון ARC",
-        "hr": "ARC probijanje oklopa",
-        "it": "Penetrazione armature ARC",
-        "ja": "ARC装甲貫通",
-        "ko-KR": "아크 장갑판 관통력",
-        "no": "ARC rustningspenetrering",
-        "pl": "Penetracja pancerza ARC",
-        "pt": "Penetração de armadura ARC",
-        "pt-BR": "Penetração contra blindagem ARC",
-        "ru": "Пробитие брони ARC",
-        "sr": "ARC probijanje oklopa",
-        "tr": "ARC Zırh Delimi",
-        "uk": "Пробиття броні ARC",
-        "zh-CN": "ARC护甲穿透",
-        "zh-TW": "ARC裝甲穿透"
-      },
-      "Critical Hit Multiplier": {
-        "value": "2x",
-        "da": "Kritisk Træffer Multiplikator",
-        "de": "Kritischer-Treffer-Multiplikator",
-        "en": "Critical Hit Multiplier",
-        "es": "Multiplicador de golpe crítico",
-        "fr": "Multiplicateur de coup critique",
-        "he": "מכפיל מכה קריטית",
-        "hr": "Množitelj kritičnog pogotka",
-        "it": "Moltiplicatore colpi critici",
-        "ja": "クリティカルヒット倍率",
-        "ko-KR": "치명타 배수",
-        "no": "Kritisk treff-multiplikator",
-        "pl": "Mnożnik obrażeń krytycznych",
-        "pt": "Multiplicador de Dano Crítico",
-        "pt-BR": "Multiplicador de acerto crítico",
-        "ru": "Множитель критического урона",
-        "sr": "Množilac kritičnog pogotka",
-        "tr": "Kritik Vuruş Çarpanı",
-        "uk": "Множник критичного удару",
-        "zh-CN": "暴击系数",
-        "zh-TW": "爆擊倍率"
-      },
-      "Damage Falloff Range": {
-        "value": "150-170 m",
-        "da": "Skadesfald-afstand",
-        "de": "Schadensabfall-Reichweite",
-        "en": "Damage Falloff Range",
-        "es": "Alcance de pérdida de daño",
-        "fr": "Portée de perte de dégâts",
-        "he": "טווח דעיכת נזק",
-        "hr": "Domet opadanja štete",
-        "it": "Raggio di calo del danno",
-        "ja": "ダメージ減衰距離",
-        "ko-KR": "피해 감소 거리",
-        "no": "Skadefall-rekkevidde",
-        "pl": "Zasięg spadku obrażeń",
-        "pt": "Alcance da queda de dano",
-        "pt-BR": "Alcance da queda de dano",
-        "ru": "Дистанция спада урона",
-        "sr": "Domet opadanja štete",
-        "tr": "Hasar Azalma Menzili",
-        "uk": "Дистанція спаду шкоди",
-        "zh-CN": "伤害衰减距离",
-        "zh-TW": "傷害衰減距離"
-      },
-      "Firing Mode": {
-        "value": "Bolt-Action",
-        "da": "Skydningstilstand",
-        "de": "Feuermodus",
-        "en": "Firing Mode",
-        "es": "Modo de disparo",
-        "fr": "Mode de tir",
-        "he": "מצב ירי",
-        "hr": "Način pucanja",
-        "it": "Modalità di fuoco",
-        "ja": "射撃モード",
-        "ko-KR": "발사 모드",
-        "no": "Skytemodus",
-        "pl": "Tryb strzału",
-        "pt": "Modo de disparo",
-        "pt-BR": "Modo de disparo",
-        "ru": "Режим стрельбы",
-        "sr": "Način pucanja",
-        "tr": "Ateş Modu",
-        "uk": "Режим стрільби",
-        "zh-CN": "射击模式",
-        "zh-TW": "射擊模式"
-      },
-      "Reduced Bolt-Action Time": {
-        "value": "60%",
-        "da": "Reduceret Bolt-Action Tid",
-        "de": "Verkürzte Repetierzeit",
-        "en": "Reduced Bolt-Action Time",
-        "es": "Tiempo de cerrojo reducido",
-        "fr": "Temps de réarmement réduit",
-        "he": "זמן פעולת בריח מופחת",
-        "hr": "Smanjeno vrijeme repetiranja",
-        "it": "Ciclo otturatore ridotto",
-        "ja": "ボルトアクション時間短縮",
-        "ko-KR": "볼트액션 시간 감소",
-        "no": "Redusert bolttid",
-        "pl": "Szybsze ryglowanie zamka",
-        "pt": "Tempo de Ferrolho Reduzido",
-        "pt-BR": "Tempo de Ferrolhamento Reduzido",
-        "ru": "Ускорение затвора",
-        "sr": "Smanjeno Vreme Repetiranja",
-        "tr": "Bolt-Aksiyon Süresi Azaltma",
-        "uk": "Зменшений час роботи затвора",
-        "zh-CN": "栓动时间缩短",
-        "zh-TW": "縮短栓動時間"
-      },
-      "Reduced Reload Time": {
-        "value": "37.5%",
-        "da": "Reduceret genindlæsningstid",
-        "de": "Verringerte Nachladezeit",
-        "en": "Reduced Reload Time",
-        "es": "Tiempo de recarga reducido",
-        "fr": "Temps de rechargement réduit",
-        "he": "זמן טעינה מופחת",
-        "hr": "Smanjeno vrijeme punjenja",
-        "it": "Tempo di ricarica ridotto",
-        "ja": "リロード時間短縮",
-        "ko-KR": "재장전 시간 감소",
-        "no": "Redusert ladetid",
-        "pl": "Skrócony czas przeładowania",
-        "pt": "Tempo de recarga reduzido",
-        "pt-BR": "Tempo de Recarga Reduzido",
-        "ru": "Сокращённое время перезарядки",
-        "sr": "Smanjeno vrijeme punjenja",
-        "tr": "Azaltılmış yeniden doldurma süresi",
-        "uk": "Скорочений час перезаряджання",
-        "zh-CN": "装弹时间缩短",
-        "zh-TW": "降低換彈時間"
-      }
-    },
-    "recyclesInto": {
-      "amplified_fragments": 7
-    },
-    "salvagesInto": {
-      "amplified_fragments": 5
-    },
-    "upgradeCost": {
-      "amplification_module_mk_iii": 1
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/osprey_amplified.png",
-    "updatedAt": "10/08/2026",
-    "addedIn": "2.0",
-    "mechanics": {
-      "classification": {
-        "category": "Firearm.SniperRifle",
-        "itemType": [
-          "Weapon.Firearm"
-        ],
-        "questGroups": [
-          "Items.AllWeapons",
-          "Items.MediumAmmoWeapon",
-          "Items.SpecificWeapon.Osprey"
-        ]
-      },
-      "weapon": {
-        "ammoItem": "medium_ammo",
-        "arc": {
-          "armorMultiplier": 0.8,
-          "propagationMultiplier": 0.4,
-          "weakSpotMultiplier": 1
-        },
-        "base": {
-          "adsTimeSec": 1,
-          "burnRate": 0.00675,
-          "burstSize": 1,
-          "clipSize": 8,
-          "cooldownSec": 1.5,
-          "firePower": 90000,
-          "fireRate": 45,
-          "multiShotPattern": {
-            "fromDefault": [
-              "move",
-              "grow",
-              "minSize"
-            ],
-            "grow": 1,
-            "minSize": 0,
-            "move": 0
-          },
-          "physicalDamage": 45,
-          "reloadTimeSec": 3.5
-        },
-        "damageFalloff": [
-          [
-            0,
-            1.001
-          ],
-          [
-            15,
-            1.001
-          ],
-          [
-            150,
-            1.001
-          ],
-          [
-            170,
-            0.6
-          ]
-        ],
-        "dispersion": {
-          "adsScale": 0,
-          "fireGain": [
-            [
-              0.196259,
-              5,
-              0,
-              0,
-              "linear"
-            ]
-          ],
-          "fireMax": 8,
-          "max": 30,
-          "perStance": {
-            "crouching": {
-              "dispersion": 5,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "crouchMoving": {
-              "dispersion": 5,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "falling": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "sprinting": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "standing": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "standMoving": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "uncontrollable": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            }
-          },
-          "popMax": 0,
-          "recoverySpeed": 0.8,
-          "unset": [
-            "min",
-            "adsDuration",
-            "adsRecoveryMultiplier",
-            "velocityMax",
-            "velocity",
-            "velocityRecovery",
-            "popRecoverySpeed",
-            "linearRecovery"
-          ]
-        },
-        "equipTimeSec": 1.1,
-        "headshotMultiplier": 2,
-        "headshotMultiplierFrom": "class",
-        "modifiers": {
-          "cooldownTime": -0.3,
-          "durabilityBurnRate": -0.6,
-          "reloadTime": -1
-        },
-        "projectileGravityScale": 0.6,
-        "projectileInitialSpeedMs": 350,
-        "projectileRadiusM": 0.1,
-        "qualityTier": 4,
-        "recoil": {
-          "adsGainMultiplier": 0.45,
-          "lerpSpeed": 0.3,
-          "pitch": [
-            [
-              0,
-              0,
-              24.157364,
-              0,
-              "linear"
-            ],
-            [
-              1,
-              10,
-              0,
-              0,
-              "linear"
-            ]
-          ],
-          "pitchProceduralRange": [
-            -0.1,
-            1
-          ],
-          "recoveryDelay": 0.5,
-          "recoverySpeed": 2,
-          "sampleCount": 5,
-          "unset": [
-            "yawProceduralRange",
-            "proceduralSwingSpeed"
-          ],
-          "yaw": [
-            [
-              0,
-              0,
-              -3.74278,
-              0,
-              "linear"
-            ],
-            [
-              1,
-              -2.5,
-              0,
-              0,
-              "linear"
-            ]
-          ]
-        },
-        "unequipTimeSec": 0.6
-      }
-    },
-    "modSlots": {
-      "grip": [
-        "angled_grip_i",
-        "angled_grip_ii",
-        "angled_grip_iii",
-        "horizontal_grip",
-        "vertical_grip_i",
-        "vertical_grip_ii",
-        "vertical_grip_iii"
-      ],
-      "magazine": [
-        "extended_medium_mag_i",
-        "extended_medium_mag_ii",
-        "extended_medium_mag_iii"
-      ],
-      "muzzle": [
-        "compensator_i",
-        "compensator_ii",
-        "compensator_iii",
-        "extended_barrel_i",
-        "extended_barrel_ii",
-        "extended_barrel_iii",
-        "muzzle_brake_i",
-        "muzzle_brake_ii",
-        "muzzle_brake_iii",
-        "silencer_i",
-        "silencer_ii",
-        "silencer_iii"
-      ],
-      "stock": [
-        "kinetic_converter",
-        "lightweight_stock",
-        "padded_stock",
-        "stable_stock_i",
-        "stable_stock_ii",
-        "stable_stock_iii"
-      ]
-    },
-    "repairCost": {
-      "amplified_fragments": 13
-    },
-    "repairDurability": 0.5,
-    "upgrades": [
-      {
-        "cost": {
-          "assessor_matrix": 2
-        },
-        "requires": [
-          {
-            "itemId": "targeted_component_trial"
-          }
-        ],
-        "to": "osprey_amplified_anti_weak_point"
-      },
-      {
-        "cost": {
-          "matriarch_reactor": 2
-        },
-        "to": "osprey_amplified_tracker_rounds"
-      },
-      {
-        "cost": {
-          "fluted_rotor_core": 3
-        },
-        "requires": [
-          {
-            "itemId": "action_economy"
-          }
-        ],
-        "to": "osprey_amplified_straight_bolt"
-      }
-    ]
-  },
-  {
-    "id": "osprey_blueprint",
-    "name": {
-      "da": "Osprey-tegning",
-      "de": "Bauplan: Osprey",
-      "en": "Osprey Blueprint",
-      "es": "Proyecto del Halieto",
-      "fr": "Schéma de Balbuzard",
-      "he": "שרטוט אוספריי",
-      "hr": "Osprey Nacrt",
-      "it": "Ricetta Falco pescatore",
-      "ja": "オスプレーの設計図",
-      "ko-KR": "오스프레이 설계도",
-      "no": "Osprey-tegning",
-      "pl": "Plan: Rybołów",
-      "pt": "Projeto de Osprey",
-      "pt-BR": "Esquema de Osprey",
-      "ru": "Чертеж — Ястреб",
-      "sr": "Osprey Nacrt",
-      "tr": "Kartal Taslağı",
-      "uk": "Креслення Оспрея",
-      "zh-CN": "鱼鹰蓝图",
-      "zh-TW": "魚鷹藍圖"
-    },
-    "description": {
-      "da": "Lader dig fremstille en Osprey",
-      "de": "Damit stellst du ein Osprey her",
-      "en": "Lets you craft an Osprey",
-      "es": "Te permite fabricar un Halieto.",
-      "fr": "Vous permet de fabriquer un Balbuzard",
-      "he": "מאפשר לך ליצור אוספרי",
-      "hr": "Omogućuje izradu Ospreya",
-      "it": "Ti permette di creare un Falco pescatore",
-      "ja": "オスプレーが製作可能になる",
-      "ko-KR": "오스프레이 제작법입니다.",
-      "no": "Lar deg lage en Osprey",
-      "pl": "Pozwala wytworzyć Rybołowa",
-      "pt": "Permite fabricar uma Osprey",
-      "pt-BR": "Permite fabricar uma Águia-Pescadora",
-      "ru": "Позволяет создать Ястреба.",
-      "sr": "Omogućava izradu oružja Osprey",
-      "tr": "Kartal üretmeni sağlar",
-      "uk": "Дає змогу створити Оспрей",
-      "zh-CN": "可以制作鱼鹰",
-      "zh-TW": "可製作魚鷹"
-    },
-    "type": "Blueprint",
-    "rarity": "Common",
-    "value": 5000,
-    "weightKg": 0,
-    "stackSize": 1,
-    "imageFilename": "https://cdn.arctracker.io/items/v2/osprey_blueprint.png",
-    "updatedAt": "01/13/2026",
-    "addedIn": "base",
-    "mechanics": {
-      "classification": {
-        "category": "Recipe",
-        "dropType": [
-          "Recipe"
-        ],
-        "itemType": [
-          "Recipe"
-        ]
-      }
-    },
-    "research": [
-      {
-        "cost": {
-          "camera_lens": 1,
-          "sentinel_firing_core": 3
-        },
-        "level": 2,
-        "offerId": 737205788,
-        "points": 3000,
-        "station": "research_station"
-      }
-    ]
-  },
-  {
-    "id": "osprey_i",
-    "name": {
-      "da": "Fiskeørn I",
-      "de": "Osprey I",
-      "en": "Osprey I",
-      "es": "Halieto I",
-      "fr": "Balbuzard I",
-      "he": "אוספריי I",
-      "hr": "Bukoč I",
-      "it": "Falco pescatore I",
-      "ja": "オスプレー I",
-      "ko-KR": "오스프레이 I",
-      "no": "Fiskeørn I",
-      "pl": "Rybołów I",
-      "pt": "Águia-Pescadora I",
-      "pt-BR": "Águia-Pescadora I",
-      "ru": "Ястреб I",
-      "sr": "Orao ribar I",
-      "tr": "Kartal I",
-      "uk": "Оспрей I",
-      "zh-CN": "鱼鹰 I",
-      "zh-TW": "魚鷹 I"
-    },
-    "description": {
-      "da": "En bolt-action snigskytteriffel med kikkertsigte, pålidelig skade og præcision.",
-      "de": "Ein Repetier-Scharfschützengewehr mit Zielfernrohr, das soliden Schaden anrichtet und gute Genauigkeit bietet.",
-      "en": "A scoped bolt-action sniper rifle with reliable damage output and accuracy.",
-      "es": "Fusil de francotirador de cerrojo con mira que tiene un daño y una precisión fiables.",
-      "fr": "Un fusil de précision à verrou doté d'une lunette. Précision et puissance de feu fiables.",
-      "he": "רובה צלפים בעל פעולת בריח וכוונת, עם תפוקת נזק ודיוק אמינים.",
-      "hr": "Repetirajuća snajperska puška s optikom, pouzdanom štetom i preciznošću.",
-      "it": "Fucile di precisione bolt-action con mirino, con potenza di danno e precisione affidabili.",
-      "ja": "スコープが付いたボルトアクションのスナイパーライフル。ダメージ量と命中率が安定している。",
-      "ko-KR": "피해량과 정확도가 준수하고, 조준경이 달린 볼트 액션 저격 소총입니다.",
-      "no": "En bolt-action snikskytterrifle med kikkertsikte, med pålitelig skade og presisjon.",
-      "pl": "Karabin snajperski typu bolt-action z lunetą. Cechuje się solidnym potencjałem obrażeń i celnością.",
-      "pt": "Um fuzil de precisão com mira telescópica e ação por ferrolho, com dano causado e precisão confiáveis.",
-      "pt-BR": "Fuzil de precisão de ação de ferrolho e luneta, com poder de fogo e precisão confiáveis.",
-      "ru": "Снайперская винтовка с оптический прицелом и скользящим затвором. Стабильно наносит урон и отличается высокой точностью.",
-      "sr": "Snajperska puška repetirka sa optikom, pouzdanom štetom i preciznošću.",
-      "tr": "İyi bir hasar ve isabet oranı sunan sürgülü bir keskin nişancı tüfeği.",
-      "uk": "Несамозарядна снайперська гвинтівка з оптичним прицілом; має стабільно високі показники шкоди й точності.",
-      "zh-CN": "带瞄准镜的栓动式狙击步枪，伤害和精准度均较高。",
-      "zh-TW": "附有瞄準鏡的栓式狙擊槍，具有穩定的傷害輸出和精準度。"
-    },
-    "type": "Sniper Rifle",
-    "rarity": "Rare",
-    "value": 7000,
-    "weightKg": 7,
-    "stackSize": 1,
-    "isWeapon": true,
-    "blueprintLocked": true,
-    "effects": {
-      "Ammo Type": {
-        "value": "Medium Ammo",
-        "da": "Ammunitionstype",
-        "de": "Munitionstyp",
-        "en": "Ammo Type",
-        "es": "Tipo de munición",
-        "fr": "Type de munitions",
-        "he": "סוג תחמושת",
-        "hr": "Vrsta Streljiva",
-        "it": "Tipo di munizioni",
-        "ja": "弾薬タイプ",
-        "ko-KR": "탄약 유형",
-        "no": "Ammunisjonstype",
-        "pl": "Typ amunicji",
-        "pt": "Tipo de munição",
-        "pt-BR": "Tipo de munição",
-        "ru": "Тип боеприпасов",
-        "sr": "Vrsta Streljiva",
-        "tr": "Mermi Türü",
-        "uk": "Тип боєприпасів",
-        "zh-CN": "弹药类型",
-        "zh-TW": "彈藥類型"
-      },
-      "ARC Armor Penetration": {
-        "value": "Moderate",
-        "da": "ARC-rustningspenetration",
-        "de": "ARC-Rüstungsdurchdringung",
-        "en": "ARC Armor Penetration",
-        "es": "Penetración de armadura ARC",
-        "fr": "Pénétration d'armure ARC",
-        "he": "חדירת שריון ARC",
-        "hr": "Probijanje ARC Oklopa",
-        "it": "Penetrazione armature ARC",
-        "ja": "ARC装甲貫通",
-        "ko-KR": "아크 장갑판 관통력",
-        "no": "ARC-rustningspenetrering",
-        "pl": "Przebicie pancerza ARC",
-        "pt": "Penetração de armadura ARC",
-        "pt-BR": "Penetração contra blindagem ARC",
-        "ru": "Пробитие брони ARC",
-        "sr": "Probijanje ARC Oklopa",
-        "tr": "ARC Zırh Delme",
-        "uk": "Пробиття броні ARC",
-        "zh-CN": "ARC装甲穿透",
-        "zh-TW": "ARC裝甲穿透"
-      },
-      "Critical Hit Multiplier": {
-        "value": "2x",
-        "da": "Kritisk Træffer Multiplikator",
-        "de": "Kritischer-Treffer-Multiplikator",
-        "en": "Critical Hit Multiplier",
-        "es": "Multiplicador de golpe crítico",
-        "fr": "Multiplicateur de coup critique",
-        "he": "מכפיל מכה קריטית",
-        "hr": "Množitelj kritičnog pogotka",
-        "it": "Moltiplicatore colpi critici",
-        "ja": "クリティカルヒット倍率",
-        "ko-KR": "치명타 배수",
-        "no": "Kritisk treff-multiplikator",
-        "pl": "Mnożnik obrażeń krytycznych",
-        "pt": "Multiplicador de Dano Crítico",
-        "pt-BR": "Multiplicador de acerto crítico",
-        "ru": "Множитель критического урона",
-        "sr": "Množilac kritičnog pogotka",
-        "tr": "Kritik Vuruş Çarpanı",
-        "uk": "Множник критичного удару",
-        "zh-CN": "暴击系数",
-        "zh-TW": "爆擊倍率"
-      },
-      "Damage Falloff Range": {
-        "value": "150-170 m",
-        "da": "Skadesfald-afstand",
-        "de": "Schadensabfall-Reichweite",
-        "en": "Damage Falloff Range",
-        "es": "Alcance de pérdida de daño",
-        "fr": "Portée de perte de dégâts",
-        "he": "טווח דעיכת נזק",
-        "hr": "Domet opadanja štete",
-        "it": "Raggio di calo del danno",
-        "ja": "ダメージ減衰距離",
-        "ko-KR": "피해 감소 거리",
-        "no": "Skadefall-rekkevidde",
-        "pl": "Zasięg spadku obrażeń",
-        "pt": "Alcance da queda de dano",
-        "pt-BR": "Alcance da queda de dano",
-        "ru": "Дистанция спада урона",
-        "sr": "Domet opadanja štete",
-        "tr": "Hasar Azalma Menzili",
-        "uk": "Дистанція спаду шкоди",
-        "zh-CN": "伤害衰减距离",
-        "zh-TW": "傷害衰減距離"
-      },
-      "Durability": {
-        "value": "100/100",
-        "da": "Holdbarhed",
-        "de": "Haltbarkeit",
-        "en": "Durability",
-        "es": "Durabilidad",
-        "fr": "Durabilité",
-        "he": "עמידות",
-        "hr": "Izdržljivost",
-        "it": "Tenuta",
-        "ja": "耐久性",
-        "ko-KR": "내구도",
-        "no": "Holdbarhet",
-        "pl": "Wytrzymałość",
-        "pt": "Durabilidade",
-        "pt-BR": "Durabilidade",
-        "ru": "Прочность",
-        "sr": "Izdržljivost",
-        "tr": "Dayanıklılık",
-        "uk": "Міцність",
-        "zh-CN": "耐久度",
-        "zh-TW": "耐久度"
-      },
-      "Firing Mode": {
-        "value": "Bolt-Action",
-        "da": "Skydningstilstand",
-        "de": "Feuermodus",
-        "en": "Firing Mode",
-        "es": "Modo de disparo",
-        "fr": "Mode de tir",
-        "he": "מצב ירי",
-        "hr": "Način Pucanja",
-        "it": "Modalità di fuoco",
-        "ja": "射撃モード",
-        "ko-KR": "발사 모드",
-        "no": "Skyttemodus",
-        "pl": "Tryb ognia",
-        "pt": "Modo de disparo",
-        "pt-BR": "Modo de disparo",
-        "ru": "Режим стрельбы",
-        "sr": "Način Pucanja",
-        "tr": "Ateş Modu",
-        "uk": "Режим стрільби",
-        "zh-CN": "射击模式",
-        "zh-TW": "射擊模式"
-      },
-      "Magazine Size": {
-        "value": 8,
-        "da": "Magasinstørrelse",
-        "de": "Magazingröße",
-        "en": "Magazine Size",
-        "es": "Tamaño del cargador",
-        "fr": "Taille du chargeur",
-        "he": "גודל מחסנית",
-        "hr": "Veličina Spremnika",
-        "it": "Dimensioni caricatore",
-        "ja": "マガジンサイズ",
-        "ko-KR": "탄창 크기",
-        "no": "Magasinstørrelse",
-        "pl": "Pojemność magazynka",
-        "pt": "Tamanho do carregador",
-        "pt-BR": "Tamanho do Pente",
-        "ru": "Размер магазина",
-        "sr": "Veličina Spremnika",
-        "tr": "Şarjör Boyutu",
-        "uk": "Розмір магазину",
-        "zh-CN": "弹匣容量",
-        "zh-TW": "彈匣容量"
-      },
-      "Special Trait": {
-        "value": "Scoped",
-        "da": "Særlig egenskab",
-        "de": "Besondere Eigenschaft",
-        "en": "Special Trait",
-        "es": "Rasgo especial",
-        "fr": "Trait spécial",
-        "he": "תכונה מיוחדת",
-        "hr": "Posebna Osobina",
-        "it": "Caratteristica speciale",
-        "ja": "特殊特性",
-        "ko-KR": "특수 특성",
-        "no": "Spesiell egenskap",
-        "pl": "Cecha specjalna",
-        "pt": "Característica especial",
-        "pt-BR": "Característica especial",
-        "ru": "Особая черта",
-        "sr": "Posebna Osobina",
-        "tr": "Özel Özellik",
-        "uk": "Особлива риса",
-        "zh-CN": "特殊特性",
-        "zh-TW": "特殊特性"
-      }
-    },
-    "craftBench": "weapon_bench",
-    "stationLevelRequired": 2,
-    "recipe": {
-      "advanced_mechanical_components": 2,
-      "medium_gun_parts": 3,
-      "wires": 7
-    },
-    "recyclesInto": {
-      "advanced_mechanical_components": 1,
-      "medium_gun_parts": 2
-    },
-    "salvagesInto": {
-      "medium_gun_parts": 2
-    },
-    "imageFilename": "https://cdn.arctracker.io/items/v2/osprey_i.png",
-    "updatedAt": "03/17/2026",
-    "addedIn": "base",
-    "mechanics": {
-      "classification": {
-        "category": "Firearm.SniperRifle",
-        "dropType": [
-          "Equipment.Weapon.Firearm.MediumAmmo"
-        ],
-        "itemType": [
-          "Weapon.Firearm"
-        ],
-        "questGroups": [
-          "Items.AllWeapons",
-          "Items.MediumAmmoWeapon",
-          "Items.SpecificWeapon.Osprey"
-        ]
-      },
-      "weapon": {
-        "ammoItem": "medium_ammo",
-        "arc": {
-          "armorMultiplier": 0.8,
-          "propagationMultiplier": 0.4,
-          "weakSpotMultiplier": 1
-        },
-        "base": {
-          "adsTimeSec": 1,
-          "burnRate": 0.00675,
-          "burstSize": 1,
-          "clipSize": 8,
-          "cooldownSec": 1.5,
-          "firePower": 90000,
-          "fireRate": 45,
-          "multiShotPattern": {
-            "fromDefault": [
-              "move",
-              "grow",
-              "minSize"
-            ],
-            "grow": 1,
-            "minSize": 0,
-            "move": 0
-          },
-          "physicalDamage": 45,
-          "reloadTimeSec": 3.5
-        },
-        "damageFalloff": [
-          [
-            0,
-            1.001
-          ],
-          [
-            15,
-            1.001
-          ],
-          [
-            150,
-            1.001
-          ],
-          [
-            170,
-            0.6
-          ]
-        ],
-        "dispersion": {
-          "adsScale": 0,
-          "fireGain": [
-            [
-              0.196259,
-              5,
-              0,
-              0,
-              "linear"
-            ]
-          ],
-          "fireMax": 8,
-          "max": 30,
-          "perStance": {
-            "crouching": {
-              "dispersion": 5,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "crouchMoving": {
-              "dispersion": 5,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "falling": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "sprinting": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "standing": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "standMoving": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            },
-            "uncontrollable": {
-              "dispersion": 8,
-              "unset": [
-                "fireDispersionMultiplier",
-                "overrideRecoverySpeed",
-                "recoverySpeed",
-                "adsRecoveryMultiplier",
-                "overrideAdsDispersion",
-                "adsScale",
-                "adsDuration",
-                "adsFireDispersionMultiplier"
-              ]
-            }
-          },
-          "popMax": 0,
-          "recoverySpeed": 0.8,
-          "unset": [
-            "min",
-            "adsDuration",
-            "adsRecoveryMultiplier",
-            "velocityMax",
-            "velocity",
-            "velocityRecovery",
-            "popRecoverySpeed",
-            "linearRecovery"
-          ]
-        },
-        "equipTimeSec": 1.1,
-        "headshotMultiplier": 2,
-        "modifiers": {
-          "cooldownTime": 0,
-          "durabilityBurnRate": 0.3,
-          "reloadTime": 0.5
-        },
-        "projectileGravityScale": 0.6,
-        "projectileInitialSpeedMs": 350,
-        "projectileRadiusM": 0.1,
-        "recoil": {
-          "adsGainMultiplier": 0.45,
-          "lerpSpeed": 0.3,
-          "pitch": [
-            [
-              0,
-              0,
-              24.157364,
-              0,
-              "linear"
-            ],
-            [
-              1,
-              10,
-              0,
-              0,
-              "linear"
-            ]
-          ],
-          "pitchProceduralRange": [
-            -0.1,
-            1
-          ],
-          "recoveryDelay": 0.5,
-          "recoverySpeed": 2,
-          "sampleCount": 5,
-          "unset": [
-            "yawProceduralRange",
-            "proceduralSwingSpeed"
-          ],
-          "yaw": [
-            [
-              0,
-              0,
-              -3.74278,
-              0,
-              "linear"
-            ],
-            [
-              1,
-              -2.5,
-              0,
-              0,
-              "linear"
-            ]
-          ]
-        },
-        "statBarOffsets": {
-          "agility": -1.5,
-          "fireRate": -0.5
-        },
-        "tier": 1,
-        "unequipTimeSec": 0.6
-      }
-    },
-    "modSlots": {
-      "grip": [
-        "angled_grip_i",
-        "angled_grip_ii",
-        "angled_grip_iii",
-        "horizontal_grip",
-        "vertical_grip_i",
-        "vertical_grip_ii",
-        "vertical_grip_iii"
-      ],
-      "magazine": [
-        "extended_medium_mag_i",
-        "extended_medium_mag_ii",
-        "extended_medium_mag_iii"
-      ],
-      "muzzle": [
-        "compensator_i",
-        "compensator_ii",
-        "compensator_iii",
-        "extended_barrel_i",
-        "extended_barrel_ii",
-        "extended_barrel_iii",
-        "muzzle_brake_i",
-        "muzzle_brake_ii",
-        "muzzle_brake_iii",
-        "silencer_i",
-        "silencer_ii",
-        "silencer_iii"
-      ],
-      "stock": [
-        "kinetic_converter",
-        "lightweight_stock",
-        "padded_stock",
-        "stable_stock_i",
-        "stable_stock_ii",
-        "stable_stock_iii"
-      ]
-    },
-    "repairCost": {
-      "advanced_mechanical_components": 1,
-      "medium_gun_parts": 1
-    },
-    "repairDurability": 0.5,
-    "upgrades": [
-      {
-        "cost": {
-          "advanced_mechanical_components": 1,
-          "medium_gun_parts": 2
-        },
-        "to": "osprey_ii"
-      }
-    ],
-    "upgradesTo": "osprey_ii",
-    "vendors": [
-      {
-        "cost": {
-          "coins": 21000
-        },
-        "limit": 1,
-        "refreshSeconds": 86400,
-        "requiredLevel": 12,
-        "trader": "Tian Wen"
       }
     ]
   }
