@@ -814,163 +814,164 @@
   "schedule": {
     "blue-gate": {
       "major": {
-        "2": "locked-gate",
-        "4": "locked-gate",
-        "5": "cold-snap",
-        "15": "ceasefire",
-        "17": "ceasefire",
-        "20": "cold-snap",
-        "23": "frigate"
+        "0": "ceasefire",
+        "1": "locked-gate",
+        "5": "ceasefire",
+        "6": "electromagnetic-storm",
+        "7": "cold-snap",
+        "10": "ceasefire",
+        "16": "ceasefire",
+        "18": "ceasefire",
+        "21": "cold-snap"
       },
       "minor": {
-        "3": "prospecting-probes",
-        "5": "uncovered-caches",
-        "6": "harvester",
-        "7": "matriarch",
-        "12": "matriarch",
-        "15": "harvester",
-        "18": "matriarch",
-        "21": "harvester",
+        "3": "lush-blooms",
+        "4": "harvester",
+        "5": "matriarch",
+        "9": "husk-graveyard",
+        "10": "harvester",
+        "13": "matriarch",
+        "16": "harvester",
+        "19": "matriarch",
         "22": "harvester",
         "23": "matriarch"
       }
     },
     "buried-city": {
       "major": {
-        "0": "ceasefire",
-        "1": "cold-snap",
-        "3": "ceasefire",
-        "5": "hurricane",
-        "7": "frigate",
-        "8": "ceasefire",
-        "12": "frigate",
-        "14": "ceasefire",
-        "16": "cold-snap",
-        "17": "night-raid"
+        "7": "ceasefire",
+        "8": "night-raid",
+        "10": "night-raid",
+        "13": "frigate",
+        "15": "ceasefire",
+        "17": "cold-snap",
+        "18": "night-raid"
       },
       "minor": {
         "0": "bird-city",
+        "1": "prospecting-probes",
         "2": "bird-city",
         "4": "bird-city",
         "6": "bird-city",
         "8": "bird-city",
-        "11": "bird-city",
-        "13": "bird-city",
-        "15": "bird-city",
-        "17": "bird-city",
-        "19": "bird-city",
-        "21": "bird-city",
+        "9": "lush-blooms",
+        "10": "bird-city",
+        "12": "bird-city",
+        "14": "bird-city",
+        "16": "bird-city",
+        "18": "bird-city",
+        "20": "bird-city",
         "22": "bird-city"
       }
     },
     "dam-battleground": {
       "major": {
-        "3": "frigate",
+        "0": "night-raid",
+        "2": "hurricane",
         "4": "ceasefire",
-        "6": "night-raid",
-        "8": "close-scrutiny",
-        "9": "electromagnetic-storm",
-        "10": "cold-snap",
-        "11": "ceasefire",
-        "16": "frigate",
-        "17": "close-scrutiny",
-        "18": "electromagnetic-storm",
-        "21": "night-raid",
-        "22": "night-raid"
+        "5": "frigate",
+        "9": "ceasefire",
+        "10": "hurricane",
+        "11": "cold-snap",
+        "12": "ceasefire",
+        "17": "frigate",
+        "18": "close-scrutiny",
+        "19": "electromagnetic-storm",
+        "22": "cold-snap"
       },
       "minor": {
         "0": "harvester",
-        "1": "matriarch",
-        "4": "harvester",
-        "5": "matriarch",
-        "10": "matriarch",
-        "11": "harvester",
-        "12": "uncovered-caches",
-        "14": "matriarch",
-        "17": "harvester",
-        "20": "matriarch"
+        "3": "matriarch",
+        "7": "matriarch",
+        "8": "harvester",
+        "11": "matriarch",
+        "12": "harvester",
+        "13": "uncovered-caches",
+        "15": "matriarch",
+        "18": "harvester",
+        "21": "matriarch",
+        "23": "husk-graveyard"
       }
     },
     "pendola-pass": {
       "major": {
-        "0": "snowblind",
-        "3": "snowblind",
-        "7": "snowblind",
+        "2": "ceasefire",
+        "3": "frigate",
+        "4": "snowblind",
         "9": "snowblind",
-        "10": "snowblind",
-        "12": "snowblind",
-        "14": "frigate",
-        "15": "snowblind",
-        "16": "ceasefire",
-        "18": "ceasefire",
-        "19": "snowblind"
+        "11": "snowblind",
+        "13": "snowblind",
+        "15": "frigate",
+        "16": "snowblind",
+        "17": "ceasefire",
+        "19": "ceasefire",
+        "20": "snowblind"
       },
       "minor": {
         "1": "redirection",
         "3": "redirection",
-        "10": "redirection",
-        "13": "redirection",
-        "18": "redirection",
-        "22": "redirection"
+        "7": "redirection",
+        "11": "redirection",
+        "14": "redirection",
+        "19": "redirection",
+        "23": "redirection"
       }
     },
     "riven-tides": {
       "major": {
-        "1": "ceasefire",
-        "2": "night-raid",
-        "6": "cold-snap",
-        "9": "ceasefire",
-        "12": "ceasefire",
-        "13": "night-raid",
-        "19": "ceasefire",
-        "21": "ceasefire",
+        "3": "ceasefire",
+        "4": "night-raid",
+        "6": "ceasefire",
+        "13": "ceasefire",
+        "14": "night-raid",
+        "20": "ceasefire",
         "22": "ceasefire"
       },
       "minor": {
-        "10": "prospecting-probes",
-        "18": "prospecting-probes"
+        "7": "lush-blooms",
+        "11": "prospecting-probes",
+        "19": "prospecting-probes"
       }
     },
     "stella-montis": {
       "major": {
-        "0": "night-raid",
-        "4": "night-raid",
-        "5": "ceasefire",
-        "7": "ceasefire",
-        "8": "night-raid",
-        "11": "night-raid",
-        "13": "ceasefire",
-        "15": "night-raid",
-        "19": "night-raid",
-        "20": "ceasefire"
+        "2": "night-raid",
+        "6": "night-raid",
+        "8": "ceasefire",
+        "12": "night-raid",
+        "14": "ceasefire",
+        "16": "night-raid",
+        "20": "night-raid",
+        "21": "ceasefire",
+        "22": "night-raid",
+        "23": "ceasefire"
       },
       "minor": {}
     },
     "the-spaceport": {
       "major": {
-        "1": "close-scrutiny",
-        "2": "ceasefire",
-        "6": "ceasefire",
-        "10": "ceasefire",
-        "13": "hidden-bunker",
-        "14": "cold-snap",
-        "18": "frigate",
-        "21": "hidden-bunker",
-        "22": "hidden-bunker",
-        "23": "ceasefire"
+        "0": "hidden-bunker",
+        "1": "ceasefire",
+        "5": "close-scrutiny",
+        "7": "frigate",
+        "8": "hidden-bunker",
+        "11": "ceasefire",
+        "14": "hidden-bunker",
+        "15": "cold-snap",
+        "19": "frigate",
+        "23": "electromagnetic-storm"
       },
       "minor": {
+        "1": "matriarch",
         "2": "harvester",
-        "3": "matriarch",
-        "7": "launch-tower-loot",
-        "8": "harvester",
+        "3": "launch-tower-loot",
+        "6": "harvester",
         "9": "matriarch",
-        "13": "harvester",
-        "14": "launch-tower-loot",
-        "16": "matriarch",
-        "19": "harvester",
-        "20": "launch-tower-loot",
-        "23": "launch-tower-loot"
+        "14": "harvester",
+        "15": "launch-tower-loot",
+        "17": "matriarch",
+        "20": "harvester",
+        "21": "launch-tower-loot"
       }
     }
   }
